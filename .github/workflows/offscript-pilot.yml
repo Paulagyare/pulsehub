@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
-      - run: pip install opencv-python-headless faster-whisper==1.1.1 requests 'huggingface-hub>=0.21,<1.0'
+      - run: pip install opencv-python-headless==4.11.0.86 faster-whisper==1.1.1 requests 'huggingface-hub>=0.21,<1.0'
       - run: python studio/pilot.py
       - uses: actions/upload-artifact@v4
         with:
