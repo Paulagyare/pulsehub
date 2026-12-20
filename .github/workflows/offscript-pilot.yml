@@ -1,6 +1,9 @@
 name: Offscript private review pilot
 on:
   workflow_dispatch:
+  push:
+    branches: [offscript-premium-studio]
+    paths: ['studio/pilot.py', '.github/workflows/offscript-pilot.yml']
 permissions:
   contents: read
 jobs:
