@@ -7,7 +7,20 @@ on:
 permissions:
   contents: read
 jobs:
+  public-safety-check:
+    if: ${{ github.event.repository.private != true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: python studio/pilot.py --self-test
+      - run: echo "Public or unknown repository visibility - review media rendering and artifact upload disabled."
   render:
+    if: ${{ github.event.repository.private == true }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -16,13 +29,19 @@ jobs:
         with:
           python-version: '3.11'
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: python studio/pilot.py --self-test
       - run: pip install opencv-python-headless==4.11.0.86 faster-whisper==1.1.1 requests 'huggingface-hub>=0.21,<1.0'
       - run: python studio/pilot.py
       - uses: actions/upload-artifact@v4
+        if: ${{ github.event.repository.private == true }}
         with:
           name: offscript-review-only
           path: |
             studio-output/pilot.mp4
             studio-output/review.json
             studio-output/captions.ass
+            studio-output/speaker-review.json
+            studio-output/preview.jpg
+            studio-output/SHA256SUMS
           retention-days: 1
+          if-no-files-found: error
