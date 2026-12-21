@@ -30,6 +30,7 @@ TECH = (960, 540)
 TECH_VERT = (540, 960)
 MAX_WORDS = 13
 LICENSES = {"own-original", "public-domain", "cc0", "cc-by-3.0", "cc-by-4.0", "explicit-commercial-license"}
+IMAGE_MOTIONS = (None, "slow-push", "pull-back", "pan-left", "pan-right")
 PIPER_VOICE_SOURCE = "https://huggingface.co/rhasspy/piper-voices/blob/v1.0.0/en/en_US/ljspeech/medium/MODEL_CARD"
 PIPER_MODEL_SHA256 = "6f52a751e2349abe7a76735eb09dc1875298c77ea2342ffd2fef79ff81b87f22"
 PIPER_DATA_SOURCE = "https://keithito.com/LJ-Speech-Dataset/"
@@ -86,7 +87,7 @@ def validate(m, root, smoke=False):
         local(root,s["visual"]);rights(s.get("visual_rights"),f"{i} visual")
         if "vertical_visual" in s:
             local(root,s["vertical_visual"]);rights(s.get("vertical_visual_rights"),f"{i} vertical visual")
-        if s.get("image_motion") not in (None,"slow-push"):raise ValueError("Unknown image motion")
+        if s.get("image_motion") not in IMAGE_MOTIONS:raise ValueError("Unknown image motion")
         if s.get("image_motion") and (s["kind"]!="image" or s["visual_rights"]["license"]!="own-original" or ("vertical_visual" in s and s["vertical_visual_rights"]["license"]!="own-original")):
             raise ValueError("Illustration motion allowed only on own-original stills")
         if "audio" in s:
@@ -103,7 +104,7 @@ def validate(m, root, smoke=False):
         local(root,s["visual"]);rights(s.get("visual_rights"),"outro visual")
         if "vertical_visual" in s:
             local(root,s["vertical_visual"]);rights(s.get("vertical_visual_rights"),"outro vertical visual")
-        if s.get("image_motion") not in (None,"slow-push"):raise ValueError("Unknown outro image motion")
+        if s.get("image_motion") not in IMAGE_MOTIONS:raise ValueError("Unknown outro image motion")
         if s.get("image_motion") and (s["kind"]!="image" or s["visual_rights"]["license"]!="own-original" or ("vertical_visual" in s and s["vertical_visual_rights"]["license"]!="own-original")):
             raise ValueError("Illustration motion allowed only on own-original stills")
         string(s.get("headline"),"outro headline",67);string(s.get("caption"),"outro caption",115)
@@ -139,8 +140,8 @@ def text_lines(draw,lines,f,x,y,fill,step,center=False,width=0):
 def layout(size):
     w,h=size;v=h>w;scale=w/(1080 if v else 1920);margin=int((76 if v else 66)*scale)
     if v:
-        return {"v":v,"scale":scale,"margin":margin,"top":int(118*scale),"headline_y":int(200*scale),
-                "visual_y":int(440*scale),"visual_h":int(850*scale),"caption_y":int(1320*scale),
+        return {"v":v,"scale":scale,"margin":margin,"top":int(104*scale),"headline_y":int(200*scale),
+                "visual_y":int(370*scale),"visual_h":int(920*scale),"caption_y":int(1320*scale),
                 "caption_h":int(310*scale),"right":int(160*scale),"bottom":int(1710*scale)}
     return {"v":v,"scale":scale,"margin":margin,"top":int(42*scale),"headline_y":int(98*scale),
             "visual_y":int(240*scale),"visual_h":int(590*scale),"caption_y":int(855*scale),
@@ -154,7 +155,9 @@ def overlay(scene,manifest,size,output,idx,total,smoke):
     d.rounded_rectangle((m,L["top"],m+int(18*k),L["top"]+int(46*k)),radius=int(5*k),fill=PALETTE["mint"])
     d.text((m+int(34*k),L["top"]), "OFFSCRIPT MEDIA",font=font((36 if v else 36)*k,True),fill=PALETTE["paper"],anchor="lt")
     if v:
-        d.text((m,L["headline_y"]-int(39*k)),manifest["category"].upper(),font=font(26*k,True),fill=PALETTE["mint"],anchor="lt")
+        category=manifest["category"].upper()
+        cf,_=fit_text(d,category,26*k,w-m-L["right"],1,True)
+        d.text((m,L["headline_y"]-int(39*k)),category,font=cf,fill=PALETTE["mint"],anchor="lt")
     else:
         txt=manifest["category"].upper()
         cf,_=fit_text(d,txt,27*k,w*.32,1,True)
@@ -177,19 +180,35 @@ def overlay(scene,manifest,size,output,idx,total,smoke):
     by=L["bottom"];width=w-m-L["right"];d.rounded_rectangle((m,by,m+width,by+int(6*k)),radius=int(3*k),fill="#26354e")
     d.rounded_rectangle((m,by,m+int(width*(idx+1)/total),by+int(6*k)),radius=int(3*k),fill=PALETTE["mint"])
     if smoke:
-        d.text((m,by-int(39*k)),"TECHNICAL TEST — DO NOT PUBLISH",font=font(22*k,True),fill="#ffd49c",anchor="lt")
+        d.text((m,by-int((39 if v else 25)*k)),"TECHNICAL TEST — DO NOT PUBLISH",font=font(22*k,True),fill="#ffd49c",anchor="lt")
     im.save(output)
 
-def picture_canvas(path, size, dst, motion=False):
+def picture_canvas(path, size, dst, motion=None):
     w,h=size
     im=ImageOps.exif_transpose(Image.open(path)).convert("RGB")
     # A solid newsroom backdrop prevents duplicate ghost imagery from a blurred
     # image, and preserves the complete credited source.
     bg=Image.new("RGB",(w,h),"#0c1426")
-    safe=(int(w*.955),int(h*.955)) if motion else (w,h)
+    # Pan and pull-back start at a 4.5% digital zoom. The 4.5% border
+    # on every side exceeds the maximum total crop (1 - 1/1.045).
+    factor=.955 if motion=="slow-push" else (.91 if motion else 1.)
+    safe=(int(w*factor),int(h*factor))
     fg=ImageOps.contain(im,safe,Image.Resampling.LANCZOS)
     bg.paste(fg,((w-fg.width)//2,(h-fg.height)//2))
     bg.save(dst)
+
+def illustration_motion(motion, w, h, frames):
+    """Safe camera motion for original padded illustrations only."""
+    p=f"min(on/{max(1,frames)},1)"
+    center_x="(iw-iw/zoom)/2"
+    y="(ih-ih/zoom)/2"
+    if motion=="slow-push":z=f"1+0.02*{p}";x=center_x
+    elif motion=="pull-back":z=f"1.045-0.045*{p}";x=center_x
+    elif motion=="pan-left":z="1.045";x=f"(iw-iw/zoom)*(1-{p})"
+    elif motion=="pan-right":z="1.045";x=f"(iw-iw/zoom)*{p}"
+    else:raise ValueError("Unknown image motion")
+    return (f"scale={w*2}:{h*2},zoompan=z='{z}':x='{x}':y='{y}':"
+            f"d=1:s={w}x{h}:fps={FPS},setsar=1,format=yuv420p")
 
 def synth(scene,root,out,model,smoke):
     if scene.get("audio"):
@@ -223,21 +242,24 @@ def render_scene(scene,m,root,tmp,size,audio,sec,idx,total,smoke):
     vid=local(root,scene["visual"]);path=tmp/f"scene-{idx:03}.mp4"
     args=[]
     if scene["kind"]=="image":
-        pic=tmp/f"visual-{idx}.jpg";motion=scene.get("image_motion")=="slow-push"
+        pic=tmp/f"visual-{idx}.jpg";motion=scene.get("image_motion")
         picture_canvas(vid,(w,vh),pic,motion)
         args=["-loop","1","-framerate",str(FPS),"-i",pic]
         if motion:
-            # Restrained 2% animated push, using padded original artwork so no labels
-            # or visual information are lost. Never modify third-party evidence.
+            # Original padded artwork only; no crop of labels or data, and no
+            # artificial motion applied to third-party evidence.
             frames=max(1,round(sec*FPS)-1)
-            source=f"[0:v]scale={w*2}:{vh*2},zoompan=z='1+0.02*min(on/{frames},1)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={w}x{vh}:fps={FPS},setsar=1,format=yuv420p[v];"
+            source=f"[0:v]{illustration_motion(motion,w,vh,frames)}[v];"
         else:source=f"[0:v]scale={w}:{vh},setsar=1,format=yuv420p[v];"
     else:
         start=float(scene.get("start",0));available=duration(vid)-start
         if available+0.04<sec:raise ValueError(f"Video scene {scene['id']} exceeds authorized source interval")
         args=["-ss",str(start),"-i",vid]
-        source=(f"[0:v]fps={FPS},split=2[base][fg];[base]scale={w}:{vh}:force_original_aspect_ratio=increase,crop={w}:{vh},boxblur=16:2[bg];"
-             f"[fg]scale={w}:{vh}:force_original_aspect_ratio=decrease[front];[bg][front]overlay=(W-w)/2:(H-h)/2,setsar=1,format=yuv420p[v];")
+        # Keep the complete original clip, no ghosted duplicate background,
+        # no stretch or cropped labels. Portrait sources can be supplied
+        # separately via vertical_visual with their own verified rights.
+        source=(f"[0:v]fps={FPS},scale={w}:{vh}:force_original_aspect_ratio=decrease:force_divisible_by=2,"
+                f"pad={w}:{vh}:(ow-iw)/2:(oh-ih)/2:color=0x0c1426,setsar=1,format=yuv420p[v];")
     graph=source+f"[v]pad={w}:{h}:0:{vy}:color=0x0c1426[canvas];[canvas][1:v]overlay=0:0:shortest=1,format=yuv420p[out];[2:a]apad[a]"
     ff(*args,"-loop","1","-framerate",str(FPS),"-i",cover,"-i",audio,
        "-filter_complex_threads","2","-filter_complex",graph,"-map","[out]","-map","[a]",
@@ -274,7 +296,7 @@ def smoke_fixture(root):
         im.save(root/f"visual-{i}.png")
     caps=["This is a mechanical test of the original report renderer.","Each scene has synchronized captions and a separate visual.","The vertical version preserves the complete image and credits.","Watch the complete report on YouTube after publication."]
     r={"license":"own-original","credit":"Offscript original test graphic","commercial_use_verified":True}
-    scenes=[{"id":f"test-{i}","headline":h,"caption":caps[i],"kind":"image","visual":f"visual-{i}.png","visual_rights":r,"image_motion":"slow-push"}
+    scenes=[{"id":f"test-{i}","headline":h,"caption":caps[i],"kind":"image","visual":f"visual-{i}.png","visual_rights":r,"image_motion":("slow-push","pull-back","pan-right","pan-left")[i]}
         for i,h in enumerate(["Original report","Context and evidence","Designed for vertical viewing","Full report on YouTube"])]
     # Example URLs are deliberately restricted to this synthetic fixture; never use in production.
     return {"story_id":"technical-smoke","title":"Offscript Technical Smoke Test","category":"TEST / NOT FOR PUBLICATION",
@@ -289,7 +311,15 @@ def main():
     if any((out/x).exists() for x in ("full.mp4","teaser.mp4","review.json")):raise FileExistsError("Use new output folder to avoid duplicate/stale media")
     with tempfile.TemporaryDirectory(prefix="offscript-news-") as d:
         tmp=Path(d)
-        if p.smoke:root=tmp/"fixture";m=smoke_fixture(root)
+        if p.smoke:
+            root=tmp/"fixture";m=smoke_fixture(root)
+            # CI also exercises real moving-video framing. Synthetic testsrc2
+            # is generated locally; no third-party media is fetched or posted.
+            ff("-f","lavfi","-i","testsrc2=size=960x540:rate=30","-t","10","-c:v","libx264","-preset","ultrafast","-pix_fmt","yuv420p",root/"motion-fixture.mp4")
+            m["scenes"].append({"id":"test-moving-video","kind":"video","visual":"motion-fixture.mp4",
+                "headline":"Original moving test pattern","caption":"The moving clip retains its original aspect ratio and separate credits.",
+                "visual_rights":m["scenes"][0]["visual_rights"]})
+            m["teaser_scene_ids"].append("test-moving-video")
         else:root=p.manifest.resolve().parent;m=json.loads(p.manifest.read_text())
         validate(m,root,p.smoke)
         if p.piper_model:

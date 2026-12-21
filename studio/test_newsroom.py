@@ -50,4 +50,32 @@ class ManifestTests(unittest.TestCase):
         self.m["facts_verified"]=False
         with self.assertRaises(ValueError):newsroom.validate(self.m,self.root,True)
 
+    def test_all_safe_motion_options(self):
+        for motion in newsroom.IMAGE_MOTIONS:
+            with self.subTest(motion=motion):
+                self.m["scenes"][0]["image_motion"]=motion
+                newsroom.validate(self.m,self.root,True)
+
+    def test_motion_not_allowed_for_third_party_visuals(self):
+        s=self.m["scenes"][0]
+        s["visual_rights"]={"license":"cc-by-4.0","commercial_use_verified":True,
+                           "credit":"Fixture","source":"https://example.com/license"}
+        for motion in ("slow-push","pull-back","pan-left","pan-right"):
+            with self.subTest(motion=motion):
+                s["image_motion"]=motion
+                with self.assertRaises(ValueError):newsroom.validate(self.m,self.root,True)
+
+    def test_motion_invalid_for_video(self):
+        self.m["scenes"][0]["kind"]="video"
+        with self.assertRaises(ValueError):newsroom.validate(self.m,self.root,True)
+
+    def test_unknown_motion_rejected(self):
+        self.m["scenes"][0]["image_motion"]="unsupported"
+        with self.assertRaises(ValueError):newsroom.validate(self.m,self.root,True)
+
+    def test_motion_padding_retains_complete_artwork(self):
+        # The largest possible one-sided crop cannot reach the artwork.
+        self.assertLess(1-1/1.045,(1-.91)/2)
+        self.assertLess(1-1/1.02,(1-.955)/2)
+
 if __name__=="__main__":unittest.main()
