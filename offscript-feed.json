@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T22:57:25.315Z",
+  "updatedAt": "2026-12-21T23:58:28.632Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T22:57:25.315Z"
+    "checkedAt": "2026-12-21T23:58:28.632Z"
   },
   "connections": [
     {
@@ -148,17 +148,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T22:57:25.315Z",
+  "trendsCheckedAt": "2026-12-21T23:58:28.632Z",
   "trends": [
     {
       "id": "starship-flight-16-launch-2026-12-21",
-      "title": "SpaceX launches Starship in a bid for the first full spacecraft recovery",
+      "title": "SpaceX catches Starship’s booster after its 16th test-flight launch",
       "publisher": "Reuters",
       "date": "2026-12-21",
       "category": "Science, space & technology",
       "url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/",
-      "summary": "SpaceX launched Starship’s 16th test flight from Texas, aiming to recover both stages at the launch site. The upper stage is expected to complete a multi-orbit mission before its return attempt, so the final outcome remains unverified.",
-      "evidence": "Reuters reported the launch and planned recovery sequence; Associated Press coverage corroborated the preceding launch preparations. This is reported mission status, not measured social virality or a claim that recovery succeeded."
+      "summary": "SpaceX launched Starship’s 16th test flight and caught the returning first-stage booster with the launch tower’s mechanical arms. The upper-stage spacecraft remained in orbit for a later return attempt, so the mission had not yet achieved a full two-stage recovery.",
+      "evidence": "Reuters imagery and Associated Press reporting confirmed the booster catch and the planned later upper-stage return. This is reported mission status, not measured social virality or proof that the complete recovery succeeded."
     },
     {
       "id": "frankie-valli-tribute-2026-12-21",
@@ -279,9 +279,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T22:57:25.315Z",
+  "pagesCheckedAt": "2026-12-21T23:58:28.632Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T22:57:25.315Z",
+    "checkedAt": "2026-12-21T23:58:28.632Z",
     "scheduledCount": 0,
     "nextAt": null
   },
