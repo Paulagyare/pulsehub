@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T11:58:58Z",
+  "updatedAt": "2026-12-21T12:59:14Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T11:58:58Z"
+    "checkedAt": "2026-12-21T12:59:14Z"
   },
   "connections": [
     {
@@ -148,7 +148,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T11:58:58Z",
+  "trendsCheckedAt": "2026-12-21T12:59:14Z",
   "trends": [
     {
       "id": "solstice-2026",
@@ -161,24 +161,34 @@
       "evidence": "Official astronomical calculation, corroborated by NOAA/NWS. Event date is verified; page publication date and social velocity are not."
     },
     {
-      "id": "ghana-5g-live-test-2026-12-19",
-      "title": "Ghana’s 5G testing plans put rural coverage in focus",
-      "publisher": "Graphic Online",
+      "id": "starship-flight-16-delay-2026-12-20",
+      "title": "Starship Flight 16 targets a new launch attempt after Sunday’s scrub",
+      "publisher": "Associated Press",
       "date": "2026-12-20",
+      "category": "Science & space",
+      "url": "https://apnews.com/article/f585cfb6b1850622b7a9dac5c770d985",
+      "summary": "A ground-equipment propellant leak stopped the Dec. 20 launch countdown. SpaceX is targeting Dec. 21, subject to repairs and conditions. Explain why launches can be delayed and the mission’s planned recovery of both stages, without predicting success.",
+      "evidence": "AP, Space.com and the City of Brownsville corroborate the delay and planned retry; no launch outcome or measured viral performance yet."
+    },
+    {
+      "id": "ghana-ecg-powerapp-2026-12-21",
+      "title": "Ghana electricity app update: what affected customers need to know",
+      "publisher": "Graphic Online",
+      "date": "2026-12-21",
       "category": "Technology & Ghana",
-      "url": "https://www.graphic.com.gh/news/general-news/president-mahama-urges-nca-telcos-to-extend-5g-benefits-to-underserved-communities.html",
-      "summary": "President John Dramani Mahama called on telecommunications providers and the regulator to extend 5G benefits to areas beyond major cities. The separate ministerial directive calls for a month-long live test. Explain coverage, compatible devices and why test availability is not a full commercial launch.",
-      "evidence": "Graphic Online reports the president's remarks and separate testing directive on Dec. 19–20; no measured social velocity."
+      "url": "https://www.graphic.com.gh/news/general-news/ecg-announces-powerapp-update-issues-steps-to-resolve-error-messages.html",
+      "summary": "The Electricity Company of Ghana has announced a PowerApp update that may cause credit-purchase errors for some users. Its notice advises affected customers to sign out and verify their account again inside the official app. Explain the update and direct viewers to the official guidance.",
+      "evidence": "Graphic Online and Radio Tamale report the Dec. 21 ECG notice; no measured social virality."
     },
     {
       "id": "ai-export-controls",
-      "title": "U.S. Senate passes advanced-chip export legislation",
+      "title": "What the Senate’s proposed chip-export rules could change",
       "publisher": "Reuters",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "category": "Technology & world",
-      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
-      "summary": "Senators approved a proposal addressing advanced chip exports and tracking requirements. House consideration was expected Monday. Explain the distinction between proposed restrictions and enacted law.",
-      "evidence": "Reuters reporting on Senate passage and next step; corroborated by AP coverage and Reuters Dec. 21 market reporting. No measured viral data."
+      "url": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
+      "summary": "The Senate approved legislation Sunday that would tighten control and tracking of some advanced AI chip exports. House consideration was expected Monday. Explain how export-license restrictions differ from an enacted law and why chip capabilities matter.",
+      "evidence": "Reuters Dec. 21 explainer corroborated by AP’s Dec. 20 report; proposal status, not measured viral data."
     },
     {
       "id": "mohamed-mounir-tribute-2026-12-21",
@@ -192,23 +202,23 @@
     },
     {
       "id": "avengers-opening",
-      "title": "Avengers and Dune drive a record cinema weekend",
-      "publisher": "Los Angeles Times",
+      "title": "Avengers and Dune combine for a record cinema weekend",
+      "publisher": "Reuters",
       "date": "2026-12-20",
       "category": "Movies & culture",
-      "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-20/avengers-doomsday-dune-part-three-box-office-numbers",
-      "summary": "Two major franchise debuts helped set a domestic box-office weekend record. Studio estimates put Avengers: Doomsday at $365 million in the U.S. and Canada; explore why competing releases can increase overall cinema attendance.",
-      "evidence": "LA Times and Reuters report the same Avengers opening estimate and record overall weekend. Dollar figures are preliminary box-office data, not social viral data."
+      "url": "https://www.reuters.com/lifestyle/dunesday-movie-battle-sets-hollywood-record-2026-12-20/",
+      "summary": "Studio estimates put Avengers: Doomsday at $365 million and Dune: Part Three at $78 million across U.S. and Canadian cinemas for their opening weekend. Compare the preliminary figures using original graphics; avoid copyrighted movie footage.",
+      "evidence": "Reuters, Los Angeles Times and Box Office Mojo’s weekend estimates corroborate the record opening. Estimated ticket revenue is not social virality."
     },
     {
-      "id": "buffalo-bills-afc-east-2026-12-20",
-      "title": "Buffalo Bills win AFC East after comeback against Chicago",
-      "publisher": "Buffalo Bills",
+      "id": "lions-vikings-nfc-2026-12-20",
+      "title": "Detroit edges Minnesota in a pivotal NFC North game",
+      "publisher": "Detroit Lions",
       "date": "2026-12-20",
       "category": "Sports",
-      "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights",
-      "summary": "The Bills overcame a two-touchdown deficit to beat the Bears 34–28 on Saturday and win their sixth division title in seven seasons. Use original statistics and tactical graphics instead of broadcast clips.",
-      "evidence": "Official team recap corroborated by AP's Dec. 20 sports reporting; match statistics are not social virality."
+      "url": "https://www.detroitlions.com/news/recap-lions-at-vikings-goff-gibbs-reed",
+      "summary": "Detroit won 27–24 on Sunday Night Football, completing a regular-season sweep of Minnesota and improving to 11–3. Explain the division implications and use original score graphics rather than game footage.",
+      "evidence": "Both teams’ official recaps and CBS Sports schedule results corroborate the score; no measured social virality."
     },
     {
       "id": "global-markets-2026-12-21",
@@ -221,24 +231,14 @@
       "evidence": "Reuters and AP report the broad market direction on Dec. 21; intraday moves can change, no viral measure."
     },
     {
-      "id": "fda-clinical-trials-proposal-2026-12-18",
-      "title": "FDA proposes updated rules for clinical trials",
-      "publisher": "U.S. Food and Drug Administration",
+      "id": "ghana-lordina-holiday-support-2026-12",
+      "title": "Christmas assistance reaches six Ghanaian children’s homes and a women’s camp",
+      "publisher": "Ghana News Agency",
       "date": "2026-12-18",
-      "category": "Health & science",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "summary": "The agency announced a proposed revision to clinical-trial regulations and nine sponsor–research institution pairs for a separate pilot. Explain what a proposed rule is and how clinical research oversight works, without predicting treatment outcomes.",
-      "evidence": "FDA's own Dec. 18 announcement verifies the proposal and pilot selections. Not enacted requirements, treatment advice or measured virality."
-    },
-    {
-      "id": "eisenkot-trump-meeting-2026-12-22",
-      "title": "Israel's prime minister heads to U.S. ahead of planned talks",
-      "publisher": "Associated Press",
-      "date": "2026-12-21",
-      "category": "World news",
-      "url": "https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7",
-      "summary": "AP reported Monday that Gadi Eisenkot was set to travel to Florida before his planned first meeting with Donald Trump since taking office. Explain the diplomatic context and distinguish anticipated talks from actual outcomes.",
-      "evidence": "AP's Dec. 21 update and Reuters' earlier reporting confirm the planned meeting; no verified outcomes or social viral measure."
+      "category": "Human interest & Ghana",
+      "url": "https://gna.org.gh/2026/12/lordina-foundation-supports-six-orphanages-gambaga-womens-camp/",
+      "summary": "The Lordina Foundation reported donations of food, household supplies and financial assistance to seven institutions in four regions during Dec. 14–16. Recent coverage highlights community support over the holidays; focus on the programme rather than identifying vulnerable recipients.",
+      "evidence": "GNA’s Dec. 18 report cites the foundation’s release; Graphic Online reported the initiative again Dec. 21. No measured viral performance."
     }
   ],
   "pages": [
@@ -277,9 +277,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T11:58:58Z",
+  "pagesCheckedAt": "2026-12-21T12:59:14Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T11:58:58Z",
+    "checkedAt": "2026-12-21T12:59:14Z",
     "scheduledCount": 0,
     "nextAt": null
   },
