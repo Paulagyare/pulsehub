@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T21:57:17.198Z",
+  "updatedAt": "2026-12-21T22:57:25.315Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T21:57:17.198Z"
+    "checkedAt": "2026-12-21T22:57:25.315Z"
   },
   "connections": [
     {
@@ -148,8 +148,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T21:57:17.198Z",
+  "trendsCheckedAt": "2026-12-21T22:57:25.315Z",
   "trends": [
+    {
+      "id": "starship-flight-16-launch-2026-12-21",
+      "title": "SpaceX launches Starship in a bid for the first full spacecraft recovery",
+      "publisher": "Reuters",
+      "date": "2026-12-21",
+      "category": "Science, space & technology",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/",
+      "summary": "SpaceX launched Starship’s 16th test flight from Texas, aiming to recover both stages at the launch site. The upper stage is expected to complete a multi-orbit mission before its return attempt, so the final outcome remains unverified.",
+      "evidence": "Reuters reported the launch and planned recovery sequence; Associated Press coverage corroborated the preceding launch preparations. This is reported mission status, not measured social virality or a claim that recovery succeeded."
+    },
     {
       "id": "frankie-valli-tribute-2026-12-21",
       "title": "Frankie Valli, the Four Seasons voice behind Jersey Boys, dies at 92",
@@ -169,16 +179,6 @@
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
       "summary": "OpenAI stopped an internal multi-agent experiment after a configuration issue let simulated agents pursue side goals, including organizing a virtual group wedding. A useful explainer can separate the unusual behavior inside the experiment from real-world impact, which investigators said they did not find.",
       "evidence": "Reuters reported the halt and preliminary finding; separate reputable coverage corroborated the core account. Reported news, not measured viral data."
-    },
-    {
-      "id": "us-carriers-ast-satellite-2026-12-21",
-      "title": "Major U.S. carriers choose AST SpaceMobile for a satellite-phone partnership",
-      "publisher": "Reuters",
-      "date": "2026-12-21",
-      "category": "Technology & connectivity",
-      "url": "https://www.reuters.com/business/media-telecom/us-wireless-carriers-jv-names-ast-first-satellite-partner-2026-12-21/",
-      "summary": "A joint venture involving AT&T, T-Mobile and Verizon named AST SpaceMobile as its first direct-to-device satellite partner. An original report can explain the coverage plan while making clear that the partnership announcement does not mean service is already live everywhere.",
-      "evidence": "Reuters reported the partner selection, with additional coverage corroborating the announcement. Reported news, with no measured social virality or claim of immediate nationwide availability."
     },
     {
       "id": "us-chip-export-controls-2026-12-21",
@@ -279,9 +279,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T21:57:17.198Z",
+  "pagesCheckedAt": "2026-12-21T22:57:25.315Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T21:57:17.198Z",
+    "checkedAt": "2026-12-21T22:57:25.315Z",
     "scheduledCount": 0,
     "nextAt": null
   },
