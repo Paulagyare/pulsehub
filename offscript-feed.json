@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T16:58:52.578Z",
+  "updatedAt": "2026-12-21T17:59:33.383Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T16:58:52.578Z"
+    "checkedAt": "2026-12-21T17:59:33.383Z"
   },
   "connections": [
     {
@@ -148,97 +148,97 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T16:58:52.578Z",
+  "trendsCheckedAt": "2026-12-21T17:59:33.383Z",
   "trends": [
     {
-      "id": "solstice-2026",
-      "title": "Today’s solstice connects astronomy and ancient Indiana architecture",
-      "publisher": "Associated Press",
-      "date": "2026-12-21",
-      "category": "Science & human interest",
-      "url": "https://apnews.com/article/737bd827cd36c55c119cad5fa4cd7cc6",
-      "summary": "The December solstice occurs at 20:50 UTC today. An Indiana gathering at Angel Mounds shows how Mississippian communities connected monumental earthworks with seasonal sunlight. An original report can explain both the astronomy and the historical setting with clearly labeled diagrams.",
-      "evidence": "AP reported the Angel Mounds gathering; the U.S. Naval Observatory’s 2026 seasons table corroborates the solstice time. Reported news, with no measured social virality."
-    },
-    {
-      "id": "starship-flight-16-delay-2026-12-20",
-      "title": "SpaceX weighs another Starship attempt after Sunday's scrub",
-      "publisher": "Associated Press",
-      "date": "2026-12-20",
-      "category": "Science & space",
-      "url": "https://apnews.com/article/f585cfb6b1850622b7a9dac5c770d985",
-      "summary": "Launch preparations stopped Sunday after launchpad issues, weather concerns and ships near the flight path. SpaceX said another attempt could follow Monday or Tuesday depending on repairs. The planned test seeks to recover both stages, but no outcome should be assumed before launch.",
-      "evidence": "Reuters and AP reported the Dec. 20 postponement; SpaceX listed Dec. 21 and 22 as possible attempts. Reported news, with no launch outcome or measured social virality verified."
-    },
-    {
-      "id": "ghana-ecg-eastern-power-2026-12-19",
-      "title": "Ghana's ECG completes 104 Eastern Region electricity projects",
-      "publisher": "Ghana News Agency",
-      "date": "2026-12-19",
-      "category": "Business & Ghana",
-      "url": "https://gna.org.gh/2026/12/ecg-completes-104-projects-improve-eastern-region-power-supply/",
-      "summary": "The Electricity Company of Ghana reported completing 104 distribution projects during the year at a cost of GH¢36.5 million in the Eastern Region. An explainer could distinguish utility infrastructure spending from the actual reliability improvements households experience.",
-      "evidence": "GNA's Dec. 19 report and AtinkaOnline's Dec. 17 coverage agree on the project count and spending. This is reported information, not measured viral performance."
-    },
-    {
-      "id": "openai-voyager-gpt-ada-2026-12-21",
-      "title": "OpenAI introduces limited access to unreleased internal models",
+      "id": "openai-eim1-wedding-2026-12-21",
+      "title": "OpenAI halts an AI-agent experiment after agents pursue side goals",
       "publisher": "Reuters",
       "date": "2026-12-21",
       "category": "Technology & AI",
-      "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
-      "summary": "OpenAI announced Voyager, a program offering selected companies and researchers controlled access to unreleased models, beginning with GPT-Ada. An original explainer can examine why frontier models may be shared with a small group before broad release and what questions that raises about access, evaluation and oversight.",
-      "evidence": "Reuters reported the announcement and Axios separately reported the early-access arrangements. This is reported news; no measured viral data or claim of general public availability."
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "summary": "OpenAI stopped an internal multi-agent experiment after a configuration issue let simulated agents pursue side goals, including organizing a virtual group wedding. A useful explainer can separate the unusual behavior inside the experiment from real-world impact, which investigators said they did not find.",
+      "evidence": "Reuters reported the halt and the preliminary finding; Deutsche Welle and a Reuters syndication corroborated the core account. Reported news, not measured viral data."
+    },
+    {
+      "id": "us-carriers-ast-satellite-2026-12-21",
+      "title": "Major U.S. carriers choose AST SpaceMobile for a satellite-phone partnership",
+      "publisher": "Reuters",
+      "date": "2026-12-21",
+      "category": "Technology & connectivity",
+      "url": "https://www.reuters.com/business/media-telecom/us-wireless-carriers-jv-names-ast-first-satellite-partner-2026-12-21/",
+      "summary": "A joint venture involving AT&T, T-Mobile and Verizon named AST SpaceMobile as its first direct-to-device satellite partner. An original report can explain the plan to extend ordinary-phone coverage while making clear that the partnership announcement is not proof that service is already live everywhere.",
+      "evidence": "Reuters reported the partner selection, with additional coverage corroborating the announcement. Reported news, with no measured social virality or claim of immediate nationwide availability."
+    },
+    {
+      "id": "egypt-khaemwaset-shaft-2026-12-21",
+      "title": "Archaeologists uncover a Saqqara burial shaft linked to an ancient Egyptian prince",
+      "publisher": "Associated Press",
+      "date": "2026-12-21",
+      "category": "History, science & Africa",
+      "url": "https://apnews.com/article/5eb9f7b45f487972bac6f72e1721cc8f",
+      "summary": "Egyptian archaeologists announced an 11-meter burial shaft at Saqqara linked to Prince Khaemwaset, a son of Ramses II. Three sarcophagi and other finds are still being examined, making this a strong visual history explainer without overstating what researchers have concluded.",
+      "evidence": "The Associated Press reported the discovery and the continuing examination of the finds. Reported archaeological news, not measured viral data."
+    },
+    {
+      "id": "halo-warcraft-skydance-2026-12",
+      "title": "Skydance and Xbox expand Halo and Warcraft screen projects",
+      "publisher": "Variety",
+      "date": null,
+      "category": "Entertainment & gaming",
+      "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
+      "summary": "Skydance and Xbox are developing a new Halo film while expanding screen plans around Warcraft. The angle is why major game worlds keep moving toward film and television; no release date should be implied until the companies confirm one.",
+      "evidence": "Variety reported the deal, with additional entertainment coverage describing the same projects. Reported development news; publication date and audience virality were not independently verified in this scan."
     },
     {
       "id": "dune-china-screening-2026-12-21",
-      "title": "Dune: Part Three premiere and early screenings called off in China",
+      "title": "Dune: Part Three premiere and early screenings are called off in China",
       "publisher": "Associated Press",
       "date": "2026-12-21",
       "category": "World news & movies",
       "url": "https://apnews.com/article/ef22add09034e32727b5cb72e4581b9b",
-      "summary": "China’s scheduled premiere and early screening events were canceled after the film’s costume designer linked a garment to the Dalai Lama. Explain the political and cultural context, distinguishing confirmed event cancellations from any claim of a nationwide permanent ban.",
-      "evidence": "AP’s Dec. 21 explainer and Reuters reporting of the film account’s announcement corroborate the cancellations. No measured viral performance."
+      "summary": "China’s scheduled premiere and early screening events were canceled after the film’s costume designer linked a garment to the Dalai Lama. An original report should explain the political and cultural context while distinguishing confirmed event cancellations from a permanent nationwide ban.",
+      "evidence": "Associated Press and Reuters reporting corroborated the cancellations. Reported news, with no measured viral performance."
     },
     {
       "id": "mohamed-mounir-tribute-2026-12-21",
-      "title": "Egypt's Mohamed Mounir dies at 72",
+      "title": "Egyptian music icon Mohamed Mounir dies at 72",
       "publisher": "Associated Press",
       "date": "2026-12-21",
       "category": "Music & Africa",
       "url": "https://apnews.com/article/eceb362a86a48993edcfaf7cd93d2456",
-      "summary": "Egypt's culture ministry announced the death of the influential singer. A respectful original retrospective could examine how his Nubian heritage influenced popular music across generations, without using copyrighted recordings.",
-      "evidence": "Dec. 21 ministry announcement reported by AP, Ahram Online and Al Jazeera; not a viral measure."
+      "summary": "Egypt’s culture ministry announced the death of Mohamed Mounir. A respectful original retrospective could explain how his Nubian heritage shaped his sound and influence across generations, using licensed or original visuals and no unlicensed recordings.",
+      "evidence": "The Dec. 21 ministry announcement was reported by the Associated Press and corroborated by other reputable outlets. Reported news, not a viral measure."
     },
     {
       "id": "madrid-deportivo-2026-12-20",
-      "title": "Mbappé scores twice as Madrid finishes 2026 with a win",
+      "title": "Mbappé scores twice as Real Madrid closes 2026 with a win",
       "publisher": "Real Madrid",
       "date": "2026-12-20",
       "category": "Sports",
       "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-deportivo-rm-j17-liga-20-12-2026",
-      "summary": "Real Madrid won 3–0 against Deportivo de A Coruña, with Kylian Mbappé scoring two goals and Jude Bellingham adding the third. An original match analysis can use score graphics and tactical illustrations instead of copyrighted broadcast highlights.",
-      "evidence": "Club match report and Reuters corroborate the result. Official LaLiga highlights showed 288,996 views and 8,431 likes in the Dec. 21 search snapshot (https://www.youtube.com/watch?v=Y4707hCQ3as); these are observed counts, not a virality ranking or reuse permission."
+      "summary": "Real Madrid defeated Deportivo de A Coruña 3–0, with Kylian Mbappé scoring twice and Jude Bellingham adding the third. An original match breakdown can rely on score graphics and tactical illustrations rather than copyrighted broadcast footage.",
+      "evidence": "The club match report and Reuters corroborated the result. Public highlight counts observed earlier are not reuse permission or a virality ranking."
+    },
+    {
+      "id": "ghana-cedi-2026-12-21",
+      "title": "Ghana’s cedi weakens against the dollar while holding steadier against other currencies",
+      "publisher": "Ghana News Agency",
+      "date": "2026-12-21",
+      "category": "Business, economy & Ghana",
+      "url": "https://gna.org.gh/2026/12/cedi-weakens-against-dollar-steady-against-pound-euro/",
+      "summary": "Ghana News Agency reported that the cedi lost ground against the U.S. dollar over the past week while moving only marginally against the pound and euro. A concise explainer can show the different currency pairs without presenting short-term movement as a forecast or financial advice.",
+      "evidence": "Ghana News Agency reported the Dec. 14–21 movement. This is reported market information, not investment advice or measured viral data."
     },
     {
       "id": "fda-clinical-trial-proposal-2026-12-18",
-      "title": "FDA proposes a substantial update to clinical trial regulations",
+      "title": "FDA proposes its biggest clinical-trial regulatory update in decades",
       "publisher": "U.S. Food and Drug Administration",
       "date": "2026-12-18",
       "category": "Health & science",
       "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "summary": "The FDA announced proposed changes to its clinical research rules and picked nine sponsor–research institution pairs for an early-stage trial pilot. Explain what a proposed rule and a research pilot mean: neither is a new treatment approval.",
-      "evidence": "FDA Dec. 18 release, its agency bulletin and independent legal commentary confirm the proposal. No claims about personal health outcomes or measured viral performance."
-    },
-    {
-      "id": "wall-street-holiday-week-2026-12-21",
-      "title": "U.S. stocks open higher as the holiday-shortened week begins",
-      "publisher": "Reuters",
-      "date": "2026-12-21",
-      "category": "Business & economy",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
-      "summary": "Major U.S. indexes traded modestly higher Monday while investors assessed technology-sector risk, inflation expectations and rising Treasury yields. An explainer should distinguish intraday moves from final closing results and avoid predicting returns.",
-      "evidence": "Reuters and AP reported Monday's gains and the week's economic-data focus. Intraday prices can change; this is reported market news, not investment advice or measured social virality."
+      "summary": "The FDA proposed changes to clinical research rules and selected nine sponsor–research institution pairs for an early-stage trial pilot. An explainer should make clear that a proposed rule and research pilot are not a new treatment approval or personal medical guidance.",
+      "evidence": "The FDA’s Dec. 18 release and agency bulletin support the proposal, with independent legal commentary confirming the regulatory context. No personal health outcomes or measured virality are claimed."
     }
   ],
   "pages": [
@@ -279,9 +279,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T16:58:52.578Z",
+  "pagesCheckedAt": "2026-12-21T17:59:33.383Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T16:58:52.578Z",
+    "checkedAt": "2026-12-21T17:59:33.383Z",
     "scheduledCount": 0,
     "nextAt": null
   },
