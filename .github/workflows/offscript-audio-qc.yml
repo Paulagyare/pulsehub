@@ -1,0 +1,45 @@
+name: Offscript offline audio QC dependencies
+on:
+  push:
+    branches: [offscript-premium-studio]
+    paths:
+      - .github/workflows/offscript-audio-qc.yml
+permissions:
+  contents: read
+jobs:
+  bundle:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 12
+    steps:
+      - name: Build pinned public Whisper.cpp CPU CLI
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch v1.7.6 https://github.com/ggml-org/whisper.cpp.git /tmp/whisper-cpp
+          cmake -S /tmp/whisper-cpp -B /tmp/whisper-cpp/build -DBUILD_SHARED_LIBS=OFF -DGGML_NATIVE=OFF -DGGML_OPENMP=OFF -DWHISPER_BUILD_TESTS=OFF -DWHISPER_BUILD_EXAMPLES=ON
+          cmake --build /tmp/whisper-cpp/build --target whisper-cli --config Release -j 2
+          mkdir -p /tmp/offscript-qc
+          cp /tmp/whisper-cpp/build/bin/whisper-cli /tmp/offscript-qc/
+          cp /tmp/whisper-cpp/LICENSE /tmp/offscript-qc/WHISPER-CPP-LICENSE
+          git -C /tmp/whisper-cpp rev-parse HEAD > /tmp/offscript-qc/source-commit.txt
+      - name: Download pinned public speech recognition model
+        run: |
+          curl --fail --location --retry 2 --output /tmp/offscript-qc/ggml-tiny.en.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/0b364b566045a405be7225ee1e415a073e04da77/ggml-tiny.en.bin
+          echo '921e4cf8686fdd993dcd081a5da5b6c365bfde1162e72b08d75ac75289920b1f  /tmp/offscript-qc/ggml-tiny.en.bin' | sha256sum -c -
+          printf '%s\n' 'Public software/model only; no private Offscript assets.' 'https://github.com/ggml-org/whisper.cpp/tree/v1.7.6' 'https://github.com/openai/whisper' 'https://huggingface.co/ggerganov/whisper.cpp/tree/0b364b566045a405be7225ee1e415a073e04da77' > /tmp/offscript-qc/NOTICE.txt
+          cd /tmp/offscript-qc && sha256sum whisper-cli ggml-tiny.en.bin > SHA256SUMS
+      - name: Test local transcription on synthetic fixture
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y ffmpeg
+          ffmpeg -hide_banner -loglevel error -f lavfi -i "flite=text='This is a test of speech recognition.':voice=slt" -ar 16000 -ac 1 /tmp/recognition-test.wav
+          /tmp/offscript-qc/whisper-cli -m /tmp/offscript-qc/ggml-tiny.en.bin -f /tmp/recognition-test.wav -t 2 -otxt -of /tmp/qc-test
+          test -s /tmp/qc-test.txt
+          grep -Ei 'test|speech|recognition' /tmp/qc-test.txt
+      - name: Package public software only
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-offline-audio-qc-x64
+          path: /tmp/offscript-qc/
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
