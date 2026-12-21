@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T18:58:00.027Z",
+  "updatedAt": "2026-12-21T19:57:22.637Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T18:58:00.027Z"
+    "checkedAt": "2026-12-21T19:57:22.637Z"
   },
   "connections": [
     {
@@ -148,7 +148,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T18:58:00.027Z",
+  "trendsCheckedAt": "2026-12-21T19:57:22.637Z",
   "trends": [
     {
       "id": "openai-eim1-wedding-2026-12-21",
@@ -279,9 +279,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T18:58:00.027Z",
+  "pagesCheckedAt": "2026-12-21T19:57:22.637Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T18:58:00.027Z",
+    "checkedAt": "2026-12-21T19:57:22.637Z",
     "scheduledCount": 0,
     "nextAt": null
   },
