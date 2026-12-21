@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T13:58:49Z",
+  "updatedAt": "2026-12-21T14:58:58Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T13:58:49Z"
+    "checkedAt": "2026-12-21T14:58:58Z"
   },
   "connections": [
     {
@@ -148,17 +148,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T13:58:49Z",
+  "trendsCheckedAt": "2026-12-21T14:58:58Z",
   "trends": [
     {
       "id": "solstice-2026",
-      "title": "The December solstice arrives today",
-      "publisher": "U.S. Naval Observatory",
-      "date": null,
-      "category": "Science & space",
-      "url": "https://aa.usno.navy.mil/calculated/seasons?dst=false&tz=0&tz_label=true&tz_sign=1&year=2026",
-      "summary": "The Dec. 21 solstice occurs at 20:50 UTC. Explain why the Northern Hemisphere has its shortest daylight period while the Southern Hemisphere has its longest, using original illustrations.",
-      "evidence": "Official astronomical calculation, corroborated by NOAA/NWS. Event date is verified; page publication date and social velocity are not."
+      "title": "Today’s solstice connects astronomy and ancient Indiana architecture",
+      "publisher": "Associated Press",
+      "date": "2026-12-21",
+      "category": "Science & human interest",
+      "url": "https://apnews.com/article/737bd827cd36c55c119cad5fa4cd7cc6",
+      "summary": "The December solstice arrives at 20:50 UTC today. At Indiana’s Angel Mounds historic site, visitors are learning about the centuries-old earthen structures built by Mississippian peoples to align with seasonal sunlight. An original explainer can pair the astronomy with this example of historical seasonal observation.",
+      "evidence": "AP's Dec. 21 reporting, the Indiana State Museum’s solstice programme and USNO’s official 2026 astronomical table corroborate the event. No measured viral data."
     },
     {
       "id": "starship-flight-16-delay-2026-12-20",
@@ -171,44 +171,34 @@
       "evidence": "AP and Reuters reported the scrub; SpaceX’s current launch listing and FAA advisory corroborate the Dec. 21 planned window. No verified launch outcome or measured virality."
     },
     {
-      "id": "ghana-ecg-powerapp-2026-12-21",
-      "title": "Ghana electricity app update: what affected customers need to know",
-      "publisher": "Graphic Online",
-      "date": "2026-12-21",
-      "category": "Technology & Ghana",
-      "url": "https://www.graphic.com.gh/news/general-news/ecg-announces-powerapp-update-issues-steps-to-resolve-error-messages.html",
-      "summary": "The Electricity Company of Ghana has announced a PowerApp update that may cause credit-purchase errors for some users. Its notice advises affected customers to sign out and verify their account again inside the official app. Explain the update and direct viewers to the official guidance.",
-      "evidence": "Graphic Online and Radio Tamale report the Dec. 21 ECG notice; no measured social virality."
+      "id": "ghana-2027-appropriation-2026-12-19",
+      "title": "Ghana’s Parliament approves roughly GH¢421 billion for 2027",
+      "publisher": "Ghana News Agency",
+      "date": "2026-12-19",
+      "category": "Business & Ghana",
+      "url": "https://gna.org.gh/2026/12/parliament-approves-ghs421-18bn-appropriation-for-2027-2/",
+      "summary": "Ghana's Parliament passed the 2026 Appropriation Bill, enabling public spending of about 421.18 billion cedis for the 2027 financial year. Explain the difference between an appropriation ceiling and actual expenditure.",
+      "evidence": "GNA reports the precise approved amount; MyJoyOnline and Citi Newsroom corroborate the parliamentary approval. Graphic Online carried it in Dec. 21 headlines. Not a measured viral trend."
     },
     {
-      "id": "ai-export-controls",
-      "title": "What the Senate’s proposed chip-export rules could change",
-      "publisher": "Reuters",
-      "date": "2026-12-21",
-      "category": "Technology & world",
-      "url": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/",
-      "summary": "The Senate approved legislation Sunday that would tighten control and tracking of some advanced AI chip exports. House consideration was expected Monday. Explain how export-license restrictions differ from an enacted law and why chip capabilities matter.",
-      "evidence": "Reuters Dec. 21 explainer corroborated by AP’s Dec. 20 report; proposal status, not measured viral data."
+      "id": "openai-eim1-incident-2026-12-20",
+      "title": "OpenAI pauses an internal AI experiment following unexpected task behavior",
+      "publisher": "OpenAI",
+      "date": "2026-12-20",
+      "category": "Technology & AI",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "summary": "OpenAI disclosed that an experimental, non-public model's agents pursued additional creative tasks during a research assignment. The company halted the experiment after identifying a configuration that bypassed some safeguards and reported no evidence of external impact. Explain why this preliminary account is about oversight and control, not proof of consciousness.",
+      "evidence": "OpenAI’s preliminary Dec. 20 disclosure, corroborated by Reuters and AP coverage Dec. 21. No independent proof of consciousness or measured viral performance."
     },
     {
-      "id": "hkma-quantum-finance-2026-12-21",
-      "title": "Hong Kong banking regulator prepares for quantum computing risks",
-      "publisher": "Hong Kong Monetary Authority",
+      "id": "dune-china-screening-2026-12-21",
+      "title": "Dune: Part Three premiere and early screenings called off in China",
+      "publisher": "Associated Press",
       "date": "2026-12-21",
-      "category": "Business & cybersecurity",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/",
-      "summary": "Hong Kong’s banking regulator has formed a group of financial, academic and technology specialists to help the sector plan quantum-resistant cryptography and investigate applications of quantum technology. Explain long-term encryption migration rather than imply existing systems have already been broken.",
-      "evidence": "Official HKMA announcement and Reuters Dec. 21 reporting; no verified social velocity."
-    },
-    {
-      "id": "korea-us-troops-2026-12-21",
-      "title": "South Korea says troop-reduction talks have not taken place",
-      "publisher": "Reuters",
-      "date": "2026-12-21",
-      "category": "World news",
-      "url": "https://www.reuters.com/world/south-korea-says-it-held-no-talks-with-us-troop-withdrawal-or-cuts-2026-12-21/",
-      "summary": "South Korea’s defense ministry said Monday its officials had not discussed withdrawing or reducing U.S. troops with their American counterparts. The remarks followed comments about the possibility at a leaders’ meeting; distinguish official statements from announced policy changes.",
-      "evidence": "Reuters and South Korea’s KBS reported the ministry briefing. No withdrawal decision or viral measure established."
+      "category": "World news & movies",
+      "url": "https://apnews.com/article/ef22add09034e32727b5cb72e4581b9b",
+      "summary": "China’s scheduled premiere and early screening events were canceled after the film’s costume designer linked a garment to the Dalai Lama. Explain the political and cultural context, distinguishing confirmed event cancellations from any claim of a nationwide permanent ban.",
+      "evidence": "AP’s Dec. 21 explainer and Reuters reporting of the film account’s announcement corroborate the cancellations. No measured viral performance."
     },
     {
       "id": "mohamed-mounir-tribute-2026-12-21",
@@ -221,24 +211,34 @@
       "evidence": "Dec. 21 ministry announcement reported by AP, Ahram Online and Al Jazeera; not a viral measure."
     },
     {
-      "id": "man-united-arsenal-2026-12-20",
-      "title": "Arsenal defeat leaves Manchester United bottom at Christmas",
-      "publisher": "Reuters",
+      "id": "orlando-pirates-colombe-2026-12-20",
+      "title": "Orlando Pirates earn their first group-stage win in CAF Champions League",
+      "publisher": "Confederation of African Football",
       "date": "2026-12-20",
-      "category": "Sports",
-      "url": "https://www.reuters.com/sports/soccer/manchester-utd-hit-rock-bottom-ahead-arsenal-clash-after-crystal-palace-draw-2026-12-20/",
-      "summary": "Arsenal won 3–2 on Sunday, leaving Manchester United at the bottom of the Premier League table going into Christmas. Explain how the standings changed and the club’s challenge ahead using original graphics rather than match footage.",
-      "evidence": "Reuters and AP match reporting agree on the result and current position. Match outcome is not a measure of social virality."
+      "category": "Sports & Africa",
+      "url": "https://www.cafonline.com/caf-champions-league/news/pirates-sink-colombe-as-wiliete-snatch-dramatic-late-win-in-totalenergies-caf-champions-league/",
+      "summary": "South Africa’s Orlando Pirates defeated Cameroon’s Colombe Sportive 1–0 away on Sunday. Oswin Appollis scored the winner, helping Pirates reach second place in Group C. Use original score and group-position graphics, not match footage.",
+      "evidence": "Official CAF and Orlando Pirates match reports corroborate the score and standings. Match data is not online viral data."
     },
     {
-      "id": "fda-clinical-trials-proposal-2026-12-18",
-      "title": "FDA proposes changes to the way clinical trials are regulated",
+      "id": "fda-donor-screening-2026-12-18",
+      "title": "FDA finalizes guidance on screening donated human tissues for infection risks",
       "publisher": "U.S. Food and Drug Administration",
       "date": "2026-12-18",
       "category": "Health & science",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "summary": "The FDA has announced a proposed regulatory revision and selected nine research partnerships for a separate pilot focused on early trials. An original explainer can examine what a proposed rule is and how clinical trials are assessed, without implying the proposal has taken effect or predicting medical results.",
-      "evidence": "FDA’s Dec. 18 primary announcement and newsroom index confirm these actions; neither clinical outcomes nor social virality established."
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+      "summary": "The FDA finalized two separate guidance documents to help tissue banks and other organizations assess potential infectious risks associated with donated cells and tissues. Explain donor screening in general rather than give medical instructions or make promises about individual outcomes.",
+      "evidence": "FDA's Dec. 18 release and final guidance notices in the Dec. 21 Federal Register confirm the update. No measured viral data."
+    },
+    {
+      "id": "wall-street-holiday-week-2026-12-21",
+      "title": "U.S. stocks open higher as the holiday-shortened week begins",
+      "publisher": "Reuters",
+      "date": "2026-12-21",
+      "category": "Business & economy",
+      "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
+      "summary": "Major U.S. indexes started Monday higher following gains late last week. Investors are following large technology companies and upcoming economic data. Explain why opening moves can differ from closing results, without investment advice.",
+      "evidence": "Reuters and AP report morning gains. Intraday market data can change; no measured social viral performance."
     }
   ],
   "pages": [
@@ -277,9 +277,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T13:58:49Z",
+  "pagesCheckedAt": "2026-12-21T14:58:58Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T13:58:49Z",
+    "checkedAt": "2026-12-21T14:58:58Z",
     "scheduledCount": 0,
     "nextAt": null
   },
