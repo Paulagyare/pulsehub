@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:56:34Z",
+  "updatedAt": "2026-12-21T09:00:06.286Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -230,20 +230,24 @@
       "followersLabel": "Followers",
       "followersAsOf": "2026-12-21",
       "postAnalyticsAvailable": false,
-      "url": "https://www.tiktok.com/@offscript_media/video/7721573026373946637"
+      "url": "https://www.tiktok.com/@offscript_media/video/7721573026373946637",
+      "followersSource": "Public TikTok profile",
+      "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     },
     {
       "name": "Instagram Reels",
       "connected": true,
       "published": 1,
-      "followers": 0,
+      "followers": 33,
       "followersLabel": "Followers",
       "followersAsOf": "2026-12-21",
       "postAnalyticsAvailable": false,
-      "url": "https://www.instagram.com/reel/DhMXi8Th5Rd/"
+      "url": "https://www.instagram.com/reel/DhMXi8Th5Rd/",
+      "followersSource": "Public Instagram profile",
+      "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T08:38:31Z",
+  "pagesCheckedAt": "2026-12-21T09:00:06.286Z",
   "upcoming": {
     "checkedAt": "2026-12-21T08:38:31Z",
     "scheduledCount": 0,
@@ -268,7 +272,7 @@
     "watchURL": "https://paulagyare.github.io/pulsehub/watch.html",
     "bioVerified": {
       "instagram": null,
-      "tiktok": null
+      "tiktok": false
     }
   }
 }
