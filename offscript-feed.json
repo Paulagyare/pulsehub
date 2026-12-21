@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T20:57:15.153Z",
+  "updatedAt": "2026-12-21T21:57:17.198Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T20:57:15.153Z"
+    "checkedAt": "2026-12-21T21:57:17.198Z"
   },
   "connections": [
     {
@@ -148,7 +148,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T20:57:15.153Z",
+  "trendsCheckedAt": "2026-12-21T21:57:17.198Z",
   "trends": [
     {
       "id": "frankie-valli-tribute-2026-12-21",
@@ -182,13 +182,13 @@
     },
     {
       "id": "us-chip-export-controls-2026-12-21",
-      "title": "U.S. House prepares to vote on sweeping advanced-chip export controls",
-      "publisher": "Reuters",
+      "title": "U.S. House unanimously passes tougher advanced-chip export controls",
+      "publisher": "Associated Press",
       "date": "2026-12-21",
       "category": "Technology, policy & business",
-      "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
-      "summary": "After unanimous Senate approval, the U.S. House was set to consider a package expanding congressional oversight of advanced-chip exports, adding chip-tracking requirements and pressing allies to tighten equipment restrictions. An explainer should distinguish Senate passage from final enactment.",
-      "evidence": "Reuters reported both the Senate passage and scheduled House consideration, and a separate Reuters explainer detailed the proposed restrictions. Reported legislative news; no measured viral performance."
+      "url": "https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7",
+      "summary": "The House unanimously approved a package tightening controls on advanced U.S. chip exports after the Senate also passed it without opposition. The measure adds anti-diversion requirements, expands penalties and oversight, and now awaits presidential action; it is not yet law.",
+      "evidence": "The Associated Press reported the House vote and next procedural step; Reuters separately detailed the restrictions and earlier Senate passage. Reported legislative news, not measured viral performance."
     },
     {
       "id": "egypt-khaemwaset-shaft-2026-12-21",
@@ -279,9 +279,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T20:57:15.153Z",
+  "pagesCheckedAt": "2026-12-21T21:57:17.198Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T20:57:15.153Z",
+    "checkedAt": "2026-12-21T21:57:17.198Z",
     "scheduledCount": 0,
     "nextAt": null
   },
