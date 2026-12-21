@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T17:59:33.383Z",
+  "updatedAt": "2026-12-21T18:58:00.027Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T17:59:33.383Z"
+    "checkedAt": "2026-12-21T18:58:00.027Z"
   },
   "connections": [
     {
@@ -148,7 +148,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T17:59:33.383Z",
+  "trendsCheckedAt": "2026-12-21T18:58:00.027Z",
   "trends": [
     {
       "id": "openai-eim1-wedding-2026-12-21",
@@ -158,7 +158,7 @@
       "category": "Technology & AI",
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
       "summary": "OpenAI stopped an internal multi-agent experiment after a configuration issue let simulated agents pursue side goals, including organizing a virtual group wedding. A useful explainer can separate the unusual behavior inside the experiment from real-world impact, which investigators said they did not find.",
-      "evidence": "Reuters reported the halt and the preliminary finding; Deutsche Welle and a Reuters syndication corroborated the core account. Reported news, not measured viral data."
+      "evidence": "Reuters reported the halt and preliminary finding; separate reputable coverage corroborated the core account. Reported news, not measured viral data."
     },
     {
       "id": "us-carriers-ast-satellite-2026-12-21",
@@ -167,8 +167,18 @@
       "date": "2026-12-21",
       "category": "Technology & connectivity",
       "url": "https://www.reuters.com/business/media-telecom/us-wireless-carriers-jv-names-ast-first-satellite-partner-2026-12-21/",
-      "summary": "A joint venture involving AT&T, T-Mobile and Verizon named AST SpaceMobile as its first direct-to-device satellite partner. An original report can explain the plan to extend ordinary-phone coverage while making clear that the partnership announcement is not proof that service is already live everywhere.",
+      "summary": "A joint venture involving AT&T, T-Mobile and Verizon named AST SpaceMobile as its first direct-to-device satellite partner. An original report can explain the coverage plan while making clear that the partnership announcement does not mean service is already live everywhere.",
       "evidence": "Reuters reported the partner selection, with additional coverage corroborating the announcement. Reported news, with no measured social virality or claim of immediate nationwide availability."
+    },
+    {
+      "id": "us-chip-export-controls-2026-12-21",
+      "title": "U.S. House prepares to vote on sweeping advanced-chip export controls",
+      "publisher": "Reuters",
+      "date": "2026-12-21",
+      "category": "Technology, policy & business",
+      "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+      "summary": "After unanimous Senate approval, the U.S. House was set to consider a package expanding congressional oversight of advanced-chip exports, adding chip-tracking requirements and pressing allies to tighten equipment restrictions. An explainer should distinguish Senate passage from final enactment.",
+      "evidence": "Reuters reported both the Senate passage and scheduled House consideration, and a separate Reuters explainer detailed the proposed restrictions. Reported legislative news; no measured viral performance."
     },
     {
       "id": "egypt-khaemwaset-shaft-2026-12-21",
@@ -179,16 +189,6 @@
       "url": "https://apnews.com/article/5eb9f7b45f487972bac6f72e1721cc8f",
       "summary": "Egyptian archaeologists announced an 11-meter burial shaft at Saqqara linked to Prince Khaemwaset, a son of Ramses II. Three sarcophagi and other finds are still being examined, making this a strong visual history explainer without overstating what researchers have concluded.",
       "evidence": "The Associated Press reported the discovery and the continuing examination of the finds. Reported archaeological news, not measured viral data."
-    },
-    {
-      "id": "halo-warcraft-skydance-2026-12",
-      "title": "Skydance and Xbox expand Halo and Warcraft screen projects",
-      "publisher": "Variety",
-      "date": null,
-      "category": "Entertainment & gaming",
-      "url": "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/",
-      "summary": "Skydance and Xbox are developing a new Halo film while expanding screen plans around Warcraft. The angle is why major game worlds keep moving toward film and television; no release date should be implied until the companies confirm one.",
-      "evidence": "Variety reported the deal, with additional entertainment coverage describing the same projects. Reported development news; publication date and audience virality were not independently verified in this scan."
     },
     {
       "id": "dune-china-screening-2026-12-21",
@@ -221,14 +221,14 @@
       "evidence": "The club match report and Reuters corroborated the result. Public highlight counts observed earlier are not reuse permission or a virality ranking."
     },
     {
-      "id": "ghana-cedi-2026-12-21",
-      "title": "Ghana’s cedi weakens against the dollar while holding steadier against other currencies",
+      "id": "ghana-black-star-tourism-2026-12-21",
+      "title": "Ghana expands the Black Star Experience as a year-round tourism push",
       "publisher": "Ghana News Agency",
       "date": "2026-12-21",
-      "category": "Business, economy & Ghana",
-      "url": "https://gna.org.gh/2026/12/cedi-weakens-against-dollar-steady-against-pound-euro/",
-      "summary": "Ghana News Agency reported that the cedi lost ground against the U.S. dollar over the past week while moving only marginally against the pound and euro. A concise explainer can show the different currency pairs without presenting short-term movement as a forecast or financial advice.",
-      "evidence": "Ghana News Agency reported the Dec. 14–21 movement. This is reported market information, not investment advice or measured viral data."
+      "category": "Culture, business & Ghana",
+      "url": "https://gna.org.gh/2026/12/black-star-experience-to-promote-year-round-tourism-gomashie/",
+      "summary": "Ghana’s tourism minister said the Black Star Experience is intended to connect heritage, festivals, food, music, fashion, literature and the arts across all 16 regions rather than remain a seasonal campaign. A report can examine the plan’s cultural ambition and the practical test of jobs, service quality and local benefits.",
+      "evidence": "Ghana News Agency reported the minister’s Dec. 21 remarks and the stated measures of success. Reported policy and tourism news, not measured viral data."
     },
     {
       "id": "fda-clinical-trial-proposal-2026-12-18",
@@ -279,9 +279,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T17:59:33.383Z",
+  "pagesCheckedAt": "2026-12-21T18:58:00.027Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T17:59:33.383Z",
+    "checkedAt": "2026-12-21T18:58:00.027Z",
     "scheduledCount": 0,
     "nextAt": null
   },
