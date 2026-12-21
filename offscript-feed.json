@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T09:00:06.286Z",
+  "updatedAt": "2026-12-21T10:58:48Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T08:22:50Z"
+    "checkedAt": "2026-12-21T10:58:48Z"
   },
   "connections": [
     {
@@ -148,67 +148,87 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T08:56:34Z",
+  "trendsCheckedAt": "2026-12-21T10:58:48Z",
   "trends": [
     {
       "id": "solstice-2026",
-      "title": "Today is the Northern Hemisphere's shortest day of the year",
-      "publisher": "Associated Press",
-      "date": "2026-12-15",
+      "title": "The December solstice arrives today",
+      "publisher": "U.S. Naval Observatory",
+      "date": null,
       "category": "Science & space",
-      "url": "https://apnews.com/article/37ffa13088c1abb050daa265940c1022",
-      "summary": "The Dec. 21 winter solstice marks astronomical winter in the Northern Hemisphere. Explain the role of Earth's tilt and why daylight increases afterward.",
-      "evidence": "Upcoming event discussed in a Dec. 15 report; no measured viral velocity."
+      "url": "https://aa.usno.navy.mil/calculated/seasons?dst=false&tz=0&tz_label=true&tz_sign=1&year=2026",
+      "summary": "The Dec. 21 solstice occurs at 20:50 UTC. Explain why the Northern Hemisphere has its shortest daylight period while the Southern Hemisphere has its longest, using original illustrations.",
+      "evidence": "Official astronomical calculation, corroborated by NOAA/NWS. Event date is verified; page publication date and social velocity are not."
+    },
+    {
+      "id": "ghana-5g-live-test-2026-12-19",
+      "title": "Ghana plans a month-long live test of 5G across networks",
+      "publisher": "Graphic Online",
+      "date": "2026-12-19",
+      "category": "Technology & Ghana",
+      "url": "https://www.graphic.com.gh/news/general-news/ghanas-5g-rollout-begins-minister-directs-nca-to-start-live-test-ahead-of-full-launch.html",
+      "summary": "Communications minister Samuel Nartey George directed the National Communications Authority to begin a one-month test before a wider rollout next year. Explain what a live test means for consumers and avoid promising availability.",
+      "evidence": "Reported policy directive corroborated by MyJoyOnline; not a verified launch or viral measure."
     },
     {
       "id": "ai-export-controls",
-      "title": "U.S. Senate advances tighter AI chip export controls",
-      "publisher": "Associated Press",
+      "title": "U.S. Senate passes advanced-chip export legislation",
+      "publisher": "Reuters",
       "date": "2026-12-20",
       "category": "Technology & world",
-      "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
-      "summary": "A package of proposed controls passed the Senate. Explain the technology and distinguish Senate approval from final enactment; verify any subsequent action.",
-      "evidence": "Reported legislative development; not a viral score."
-    },
-    {
-      "id": "college-sports-overhaul",
-      "title": "Congress sends college sports overhaul to the president",
-      "publisher": "Associated Press",
-      "date": "2026-12-20",
-      "category": "Sports",
-      "url": "https://apnews.com/article/97d175c45cdc117b49c986e8622997bf",
-      "summary": "A reported national framework would affect college athlete compensation and transfer rules. Explain what was approved and what remains pending.",
-      "evidence": "Reported legislative development; verify status before production."
+      "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+      "summary": "Senators approved a proposal addressing advanced chip exports and tracking requirements. House consideration was expected Monday. Explain the distinction between proposed restrictions and enacted law.",
+      "evidence": "Reuters reporting on Senate passage and next step; corroborated by AP coverage and Reuters Dec. 21 market reporting. No measured viral data."
     },
     {
       "id": "avengers-opening",
-      "title": "Avengers: Doomsday opens with a record box-office weekend",
+      "title": "Avengers and Dune drive a record cinema weekend",
+      "publisher": "Los Angeles Times",
+      "date": "2026-12-20",
+      "category": "Movies & culture",
+      "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-20/avengers-doomsday-dune-part-three-box-office-numbers",
+      "summary": "Two major franchise debuts helped set a domestic box-office weekend record. Studio estimates put Avengers: Doomsday at $365 million in the U.S. and Canada; explore why competing releases can increase overall cinema attendance.",
+      "evidence": "LA Times and Reuters report the same Avengers opening estimate and record overall weekend. Dollar figures are preliminary box-office data, not social viral data."
+    },
+    {
+      "id": "ghana-kotoko-port-city-2026-12-20",
+      "title": "Asante Kotoko beat Port City 3–0 in Kumasi",
+      "publisher": "Ghana Premier League",
+      "date": "2026-12-20",
+      "category": "Sports & Ghana",
+      "url": "https://www.gpl.com.gh/news/kotoko-ease-relegation-fears-with-crucial-win-over-port-city",
+      "summary": "Kotoko's home victory moved the club to ninth place with 20 points according to the official league report. Cover the team's response to recent pressure and the approach to the holiday fixtures.",
+      "evidence": "Official match report and MyJoyOnline confirm the result. Match result is not social virality."
+    },
+    {
+      "id": "arsenal-man-united-2026-12-20",
+      "title": "Manchester United lose 3–2 at Arsenal and sit bottom of the table",
+      "publisher": "Reuters",
+      "date": "2026-12-20",
+      "category": "Sports",
+      "url": "https://www.reuters.com/sports/soccer/man-united-find-glimmer-hope-despite-christmas-last-place-gloom-2026-12-20/",
+      "summary": "United's loss to Arsenal leaves the club at the bottom of the Premier League heading into Christmas. Compare its performance and league position, without using unlicensed match footage.",
+      "evidence": "Reuters and Manchester United's official match report confirm the score and table position. No social trend velocity verified."
+    },
+    {
+      "id": "global-markets-2026-12-21",
+      "title": "Global stocks rise as markets watch inflation and AI",
+      "publisher": "Reuters",
+      "date": "2026-12-21",
+      "category": "Business & economy",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+      "summary": "Global shares showed gains Monday after last week's U.S. rally, while investors watched upcoming inflation data and uncertainty over AI investment. Explain the market context rather than offer investment advice.",
+      "evidence": "Reuters and AP report the broad market direction on Dec. 21; intraday moves can change, no viral measure."
+    },
+    {
+      "id": "eisenkot-trump-meeting-2026-12-22",
+      "title": "Israel's new prime minister is due to meet Trump on Tuesday",
       "publisher": "Associated Press",
       "date": "2026-12-20",
-      "category": "Movies",
-      "url": "https://apnews.com/article/4549d0e79e1546418144cca71bb7b836",
-      "summary": "AP reports an estimated $365 million opening in the U.S. and Canada and $975 million worldwide, offering a timely look at blockbuster franchise economics.",
-      "evidence": "Reported opening estimates; not social trend velocity."
-    },
-    {
-      "id": "kendrick-film",
-      "title": "Kendrick Lamar and Dave Free depart as film producers",
-      "publisher": "Variety",
-      "date": "2026-12-19",
-      "category": "Music & film",
-      "url": "https://au.variety.com/2026/film/global/kendrick-lamar-dave-free-exit-movie-south-park-trey-parker-matt-stone-43830/",
-      "summary": "Explore the reported change in the film collaboration involving the South Park creators, without speculating about motives.",
-      "evidence": "Entertainment trade reporting; verify updates before recording."
-    },
-    {
-      "id": "holiday-streaming",
-      "title": "A holiday streaming week featuring Rosalía, Justin Timberlake and Brad Pitt",
-      "publisher": "Associated Press",
-      "date": "2026-12-18",
-      "category": "Music & streaming",
-      "url": "https://apnews.com/article/651db5254a23dc1902337115a04b2ab2",
-      "summary": "AP's Dec. 21–27 streaming preview offers several timely entertainment explainer ideas, including concert and documentary releases.",
-      "evidence": "Reported release preview; no verified viral score."
+      "category": "World news",
+      "url": "https://apnews.com/article/17e3e9f318774927f2a19b21ecb55fc3",
+      "summary": "The planned Dec. 22 meeting is the first between Gadi Eisenkot and Donald Trump since Eisenkot took office. Explain the diplomatic context and distinguish reported plans from any actual outcome.",
+      "evidence": "AP and Reuters both report the scheduled meeting; outcomes are not yet known. No social viral measure."
     }
   ],
   "pages": [
@@ -247,9 +267,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T09:00:06.286Z",
+  "pagesCheckedAt": "2026-12-21T10:58:48Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T08:38:31Z",
+    "checkedAt": "2026-12-21T10:58:48Z",
     "scheduledCount": 0,
     "nextAt": null
   },
