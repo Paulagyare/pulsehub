@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T19:57:22.637Z",
+  "updatedAt": "2026-12-21T20:57:15.153Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T19:57:22.637Z"
+    "checkedAt": "2026-12-21T20:57:15.153Z"
   },
   "connections": [
     {
@@ -148,8 +148,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T19:57:22.637Z",
+  "trendsCheckedAt": "2026-12-21T20:57:15.153Z",
   "trends": [
+    {
+      "id": "frankie-valli-tribute-2026-12-21",
+      "title": "Frankie Valli, the Four Seasons voice behind Jersey Boys, dies at 92",
+      "publisher": "Associated Press",
+      "date": "2026-12-21",
+      "category": "Music, celebrity & culture",
+      "url": "https://apnews.com/article/244894932d3d7a257e99e58f7b7415e8",
+      "summary": "Frankie Valli, whose falsetto defined the Four Seasons and whose life inspired the Broadway hit Jersey Boys, died Sunday at 92, his family announced. A respectful original retrospective can focus on his seven-decade career and cultural reach without using copyrighted songs or performance footage.",
+      "evidence": "The Associated Press reported the family’s announcement; NBC, CBS, the Los Angeles Times and other major outlets corroborated his death. Reported news, not measured viral data or permission to reuse music or footage."
+    },
     {
       "id": "openai-eim1-wedding-2026-12-21",
       "title": "OpenAI halts an AI-agent experiment after agents pursue side goals",
@@ -229,16 +239,6 @@
       "url": "https://gna.org.gh/2026/12/black-star-experience-to-promote-year-round-tourism-gomashie/",
       "summary": "Ghana’s tourism minister said the Black Star Experience is intended to connect heritage, festivals, food, music, fashion, literature and the arts across all 16 regions rather than remain a seasonal campaign. A report can examine the plan’s cultural ambition and the practical test of jobs, service quality and local benefits.",
       "evidence": "Ghana News Agency reported the minister’s Dec. 21 remarks and the stated measures of success. Reported policy and tourism news, not measured viral data."
-    },
-    {
-      "id": "fda-clinical-trial-proposal-2026-12-18",
-      "title": "FDA proposes its biggest clinical-trial regulatory update in decades",
-      "publisher": "U.S. Food and Drug Administration",
-      "date": "2026-12-18",
-      "category": "Health & science",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "summary": "The FDA proposed changes to clinical research rules and selected nine sponsor–research institution pairs for an early-stage trial pilot. An explainer should make clear that a proposed rule and research pilot are not a new treatment approval or personal medical guidance.",
-      "evidence": "The FDA’s Dec. 18 release and agency bulletin support the proposal, with independent legal commentary confirming the regulatory context. No personal health outcomes or measured virality are claimed."
     }
   ],
   "pages": [
@@ -279,9 +279,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T19:57:22.637Z",
+  "pagesCheckedAt": "2026-12-21T20:57:15.153Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T19:57:22.637Z",
+    "checkedAt": "2026-12-21T20:57:15.153Z",
     "scheduledCount": 0,
     "nextAt": null
   },
