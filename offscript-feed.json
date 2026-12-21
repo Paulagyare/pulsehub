@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-21T08:22:50Z",
+  "source": "Connector-verified public status snapshot",
+  "posts": [
+    {
+      "id": "jayz-v3",
+      "title": "Jay-Z on Why Vulnerability Takes Strength",
+      "date": "2026-12-20T19:07:00-07:00",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jay-Z_and_Dean_Baquet,_in_Conversation.webm",
+      "platforms": [
+        {"name": "YouTube Shorts", "status": "Published", "url": "https://www.youtube.com/shorts/yGNQbL_OrlE"},
+        {"name": "TikTok", "status": "Published", "url": "https://www.tiktok.com/@offscript_media/video/7721573026373946637"},
+        {"name": "Instagram Reels", "status": "Published", "url": "https://www.instagram.com/reel/DhMXi8Th5Rd/"}
+      ]
+    }
+  ],
+  "analytics": {"status": "Awaiting data", "views": null, "comments": null, "checkedAt": "2026-12-21T08:22:50Z"},
+  "connections": [
+    {"name": "Metricool", "role": "Scheduling and publishing", "status": "Verified", "detail": "Three social accounts; first post confirmed", "url": "https://app.metricool.com/"},
+    {"name": "vidIQ", "role": "Research and direct media transfer", "status": "Verified", "detail": "YouTube connected; MP4 transfer tested", "url": "https://app.vidiq.com/"},
+    {"name": "OpusClip", "role": "Optional clip discovery and editing", "status": "Verified", "detail": "Project access confirmed; free quota only", "url": "https://www.opus.pro/"},
+    {"name": "GitHub Actions", "role": "FFmpeg video production", "status": "Verified", "detail": "V3 render successfully tested", "url": "https://github.com/Paulagyare/pulsehub/actions"},
+    {"name": "YouTube Studio", "role": "Channel management", "status": "External", "detail": "Open native channel dashboard", "url": "https://studio.youtube.com/"},
+    {"name": "Canva", "role": "Design and thumbnails", "status": "External", "detail": "Launch editor; no direct PulseHub API", "url": "https://www.canva.com/"},
+    {"name": "CapCut", "role": "Optional manual editing", "status": "External", "detail": "Launch editor; no direct PulseHub API", "url": "https://www.capcut.com/"},
+    {"name": "Wikimedia Commons", "role": "Source archive and license evidence", "status": "External", "detail": "Check each file's commercial reuse rights", "url": "https://commons.wikimedia.org/"}
+  ],
+  "sources": [
+    {"id":"nas-1993","kind":"Archive","title":"Nas — early-career MTV interview","publisher":"MTV UK","date":"1993","license":"CC BY 3.0 listed","rights":"Check original and third-party audio","url":"https://commons.wikimedia.org/wiki/File:Nas_-_Interview_-_YO!_MTV_Raps_-_MTV_Music.webm","summary":"3m 16s, 1080p. A rare early interview with the hip-hop artist. Strong candidate for a career-context short; confirm source licensing and listen for music before editing."},
+    {"id":"meara-stiller-2012","kind":"Archive","title":"Anne Meara & Jerry Stiller in conversation","publisher":"228 / Kate Brosnan","date":"2012","license":"CC BY 3.0 listed and reviewed","rights":"Check excerpt and third-party content","url":"https://commons.wikimedia.org/wiki/File:An_Interview_with_Iconic_Comedians_Anne_Meara_and_Jerry_Stiller.webm","summary":"13m 05s. A comedy-history interview with an archived license review; use only a contextual excerpt after screening."},
+    {"id":"rollins-sxsw-2015","kind":"Archive","title":"Henry Rollins at SXSW","publisher":"Jim Fouratt's REEL DEAL","date":"2015","license":"CC BY 3.0 listed","rights":"Check original and third-party content","url":"https://commons.wikimedia.org/wiki/File:Henry_Rollins_-_SXSW_In_Conversation,_2015.webm","summary":"9m 55s, 720p. An interview about his first lead film role. A possible culture and career retrospective, not a measured current trend."},
+    {"id":"holiday-tour-news-2026-12-17","kind":"News lead","title":"Hilary Duff's holiday performance cancellation","publisher":"People","date":"2026-12-17","license":"Reporting source only","rights":"Original narration and independently licensed visuals only","url":"https://people.com/hilary-duff-cancels-nashville-jingle-ball-performance-doctor-orders-12387692","summary":"Recent entertainment story. Use verified facts and original analysis rather than reposting the publisher's footage or photos."},
+    {"id":"music-chart-news-2026-12-20","kind":"News lead","title":"Don Toliver and SZA's chart milestone","publisher":"RTTNews","date":"2026-12-20","license":"Reporting source only","rights":"Corroborate chart facts; no unlicensed music","url":"https://www.rttnews.com/list/entertainment-news.aspx?Id=1706796&SM=1&Section=2","summary":"Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."}
+  ]
+}
