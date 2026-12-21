@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T10:58:48Z",
+  "updatedAt": "2026-12-21T11:58:58Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T10:58:48Z"
+    "checkedAt": "2026-12-21T11:58:58Z"
   },
   "connections": [
     {
@@ -148,7 +148,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T10:58:48Z",
+  "trendsCheckedAt": "2026-12-21T11:58:58Z",
   "trends": [
     {
       "id": "solstice-2026",
@@ -162,13 +162,13 @@
     },
     {
       "id": "ghana-5g-live-test-2026-12-19",
-      "title": "Ghana plans a month-long live test of 5G across networks",
+      "title": "Ghana’s 5G testing plans put rural coverage in focus",
       "publisher": "Graphic Online",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "category": "Technology & Ghana",
-      "url": "https://www.graphic.com.gh/news/general-news/ghanas-5g-rollout-begins-minister-directs-nca-to-start-live-test-ahead-of-full-launch.html",
-      "summary": "Communications minister Samuel Nartey George directed the National Communications Authority to begin a one-month test before a wider rollout next year. Explain what a live test means for consumers and avoid promising availability.",
-      "evidence": "Reported policy directive corroborated by MyJoyOnline; not a verified launch or viral measure."
+      "url": "https://www.graphic.com.gh/news/general-news/president-mahama-urges-nca-telcos-to-extend-5g-benefits-to-underserved-communities.html",
+      "summary": "President John Dramani Mahama called on telecommunications providers and the regulator to extend 5G benefits to areas beyond major cities. The separate ministerial directive calls for a month-long live test. Explain coverage, compatible devices and why test availability is not a full commercial launch.",
+      "evidence": "Graphic Online reports the president's remarks and separate testing directive on Dec. 19–20; no measured social velocity."
     },
     {
       "id": "ai-export-controls",
@@ -181,6 +181,16 @@
       "evidence": "Reuters reporting on Senate passage and next step; corroborated by AP coverage and Reuters Dec. 21 market reporting. No measured viral data."
     },
     {
+      "id": "mohamed-mounir-tribute-2026-12-21",
+      "title": "Egypt's Mohamed Mounir dies at 72",
+      "publisher": "Associated Press",
+      "date": "2026-12-21",
+      "category": "Music & Africa",
+      "url": "https://apnews.com/article/eceb362a86a48993edcfaf7cd93d2456",
+      "summary": "Egypt's culture ministry announced the death of the influential singer. A respectful original retrospective could examine how his Nubian heritage influenced popular music across generations, without using copyrighted recordings.",
+      "evidence": "Dec. 21 ministry announcement reported by AP, Ahram Online and Al Jazeera; not a viral measure."
+    },
+    {
       "id": "avengers-opening",
       "title": "Avengers and Dune drive a record cinema weekend",
       "publisher": "Los Angeles Times",
@@ -191,24 +201,14 @@
       "evidence": "LA Times and Reuters report the same Avengers opening estimate and record overall weekend. Dollar figures are preliminary box-office data, not social viral data."
     },
     {
-      "id": "ghana-kotoko-port-city-2026-12-20",
-      "title": "Asante Kotoko beat Port City 3–0 in Kumasi",
-      "publisher": "Ghana Premier League",
-      "date": "2026-12-20",
-      "category": "Sports & Ghana",
-      "url": "https://www.gpl.com.gh/news/kotoko-ease-relegation-fears-with-crucial-win-over-port-city",
-      "summary": "Kotoko's home victory moved the club to ninth place with 20 points according to the official league report. Cover the team's response to recent pressure and the approach to the holiday fixtures.",
-      "evidence": "Official match report and MyJoyOnline confirm the result. Match result is not social virality."
-    },
-    {
-      "id": "arsenal-man-united-2026-12-20",
-      "title": "Manchester United lose 3–2 at Arsenal and sit bottom of the table",
-      "publisher": "Reuters",
+      "id": "buffalo-bills-afc-east-2026-12-20",
+      "title": "Buffalo Bills win AFC East after comeback against Chicago",
+      "publisher": "Buffalo Bills",
       "date": "2026-12-20",
       "category": "Sports",
-      "url": "https://www.reuters.com/sports/soccer/man-united-find-glimmer-hope-despite-christmas-last-place-gloom-2026-12-20/",
-      "summary": "United's loss to Arsenal leaves the club at the bottom of the Premier League heading into Christmas. Compare its performance and league position, without using unlicensed match footage.",
-      "evidence": "Reuters and Manchester United's official match report confirm the score and table position. No social trend velocity verified."
+      "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights",
+      "summary": "The Bills overcame a two-touchdown deficit to beat the Bears 34–28 on Saturday and win their sixth division title in seven seasons. Use original statistics and tactical graphics instead of broadcast clips.",
+      "evidence": "Official team recap corroborated by AP's Dec. 20 sports reporting; match statistics are not social virality."
     },
     {
       "id": "global-markets-2026-12-21",
@@ -221,14 +221,24 @@
       "evidence": "Reuters and AP report the broad market direction on Dec. 21; intraday moves can change, no viral measure."
     },
     {
+      "id": "fda-clinical-trials-proposal-2026-12-18",
+      "title": "FDA proposes updated rules for clinical trials",
+      "publisher": "U.S. Food and Drug Administration",
+      "date": "2026-12-18",
+      "category": "Health & science",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "summary": "The agency announced a proposed revision to clinical-trial regulations and nine sponsor–research institution pairs for a separate pilot. Explain what a proposed rule is and how clinical research oversight works, without predicting treatment outcomes.",
+      "evidence": "FDA's own Dec. 18 announcement verifies the proposal and pilot selections. Not enacted requirements, treatment advice or measured virality."
+    },
+    {
       "id": "eisenkot-trump-meeting-2026-12-22",
-      "title": "Israel's new prime minister is due to meet Trump on Tuesday",
+      "title": "Israel's prime minister heads to U.S. ahead of planned talks",
       "publisher": "Associated Press",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "category": "World news",
-      "url": "https://apnews.com/article/17e3e9f318774927f2a19b21ecb55fc3",
-      "summary": "The planned Dec. 22 meeting is the first between Gadi Eisenkot and Donald Trump since Eisenkot took office. Explain the diplomatic context and distinguish reported plans from any actual outcome.",
-      "evidence": "AP and Reuters both report the scheduled meeting; outcomes are not yet known. No social viral measure."
+      "url": "https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7",
+      "summary": "AP reported Monday that Gadi Eisenkot was set to travel to Florida before his planned first meeting with Donald Trump since taking office. Explain the diplomatic context and distinguish anticipated talks from actual outcomes.",
+      "evidence": "AP's Dec. 21 update and Reuters' earlier reporting confirm the planned meeting; no verified outcomes or social viral measure."
     }
   ],
   "pages": [
@@ -267,9 +277,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T10:58:48Z",
+  "pagesCheckedAt": "2026-12-21T11:58:58Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T10:58:48Z",
+    "checkedAt": "2026-12-21T11:58:58Z",
     "scheduledCount": 0,
     "nextAt": null
   },
