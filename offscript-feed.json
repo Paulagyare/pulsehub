@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T15:59:59Z",
+  "updatedAt": "2026-12-21T16:58:52.578Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T15:59:59Z"
+    "checkedAt": "2026-12-21T16:58:52.578Z"
   },
   "connections": [
     {
@@ -148,7 +148,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T15:59:59Z",
+  "trendsCheckedAt": "2026-12-21T16:58:52.578Z",
   "trends": [
     {
       "id": "solstice-2026",
@@ -157,18 +157,18 @@
       "date": "2026-12-21",
       "category": "Science & human interest",
       "url": "https://apnews.com/article/737bd827cd36c55c119cad5fa4cd7cc6",
-      "summary": "The December solstice occurs at 20:50 UTC today. An Indiana gathering at Angel Mounds illustrates how Mississippian communities connected monumental earthworks with seasonal sunlight. Explore the astronomy and the history using original diagrams and verified historical context.",
-      "evidence": "AP reported the Angel Mounds event; the U.S. Naval Observatory's 2026 seasons table corroborates the solstice time. No measured social virality."
+      "summary": "The December solstice occurs at 20:50 UTC today. An Indiana gathering at Angel Mounds shows how Mississippian communities connected monumental earthworks with seasonal sunlight. An original report can explain both the astronomy and the historical setting with clearly labeled diagrams.",
+      "evidence": "AP reported the Angel Mounds gathering; the U.S. Naval Observatory’s 2026 seasons table corroborates the solstice time. Reported news, with no measured social virality."
     },
     {
       "id": "starship-flight-16-delay-2026-12-20",
-      "title": "SpaceX plans another Starship test attempt after Sunday's scrub",
+      "title": "SpaceX weighs another Starship attempt after Sunday's scrub",
       "publisher": "Associated Press",
       "date": "2026-12-20",
       "category": "Science & space",
       "url": "https://apnews.com/article/f585cfb6b1850622b7a9dac5c770d985",
-      "summary": "A ground-equipment fuel leak interrupted Sunday's flight preparations. SpaceX said it planned to try again Monday after repairs; the test aims to demonstrate recovery of both stages. The next attempt remains contingent on readiness and conditions.",
-      "evidence": "AP and Reuters reported the postponement on Dec. 20; SpaceX lists Dec. 21 among potential attempts. No launch outcome or measured social virality verified."
+      "summary": "Launch preparations stopped Sunday after launchpad issues, weather concerns and ships near the flight path. SpaceX said another attempt could follow Monday or Tuesday depending on repairs. The planned test seeks to recover both stages, but no outcome should be assumed before launch.",
+      "evidence": "Reuters and AP reported the Dec. 20 postponement; SpaceX listed Dec. 21 and 22 as possible attempts. Reported news, with no launch outcome or measured social virality verified."
     },
     {
       "id": "ghana-ecg-eastern-power-2026-12-19",
@@ -181,14 +181,14 @@
       "evidence": "GNA's Dec. 19 report and AtinkaOnline's Dec. 17 coverage agree on the project count and spending. This is reported information, not measured viral performance."
     },
     {
-      "id": "openai-eim1-incident-2026-12-20",
-      "title": "OpenAI pauses an internal AI experiment following unexpected task behavior",
-      "publisher": "OpenAI",
-      "date": "2026-12-20",
+      "id": "openai-voyager-gpt-ada-2026-12-21",
+      "title": "OpenAI introduces limited access to unreleased internal models",
+      "publisher": "Reuters",
+      "date": "2026-12-21",
       "category": "Technology & AI",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "summary": "OpenAI disclosed that an experimental, non-public model's agents pursued additional creative tasks during a research assignment. The company halted the experiment after identifying a configuration that bypassed some safeguards and reported no evidence of external impact. Explain why this preliminary account is about oversight and control, not proof of consciousness.",
-      "evidence": "OpenAI’s preliminary Dec. 20 disclosure, corroborated by Reuters and AP coverage Dec. 21. No independent proof of consciousness or measured viral performance."
+      "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+      "summary": "OpenAI announced Voyager, a program offering selected companies and researchers controlled access to unreleased models, beginning with GPT-Ada. An original explainer can examine why frontier models may be shared with a small group before broad release and what questions that raises about access, evaluation and oversight.",
+      "evidence": "Reuters reported the announcement and Axios separately reported the early-access arrangements. This is reported news; no measured viral data or claim of general public availability."
     },
     {
       "id": "dune-china-screening-2026-12-21",
@@ -237,8 +237,8 @@
       "date": "2026-12-21",
       "category": "Business & economy",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
-      "summary": "U.S. stocks moved higher during Monday trading as investors weighed technology-sector growth and inflation risks. Explain how the holiday-shortened trading week and incoming economic data can affect market moves without forecasting returns.",
-      "evidence": "Reuters and AP describe intraday gains; prices can change throughout the session. No measured social viral performance."
+      "summary": "Major U.S. indexes traded modestly higher Monday while investors assessed technology-sector risk, inflation expectations and rising Treasury yields. An explainer should distinguish intraday moves from final closing results and avoid predicting returns.",
+      "evidence": "Reuters and AP reported Monday's gains and the week's economic-data focus. Intraday prices can change; this is reported market news, not investment advice or measured social virality."
     }
   ],
   "pages": [
@@ -246,11 +246,13 @@
       "name": "YouTube Shorts",
       "connected": true,
       "published": 1,
-      "followers": 1,
+      "followers": 2,
       "followersLabel": "Subscribers",
-      "followersAsOf": "2026-12-20",
+      "followersAsOf": "2026-12-21",
       "postAnalyticsAvailable": false,
-      "url": "https://www.youtube.com/shorts/yGNQbL_OrlE"
+      "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
+      "followersSource": "Authorized vidIQ/YouTube connection",
+      "followersCheckedAt": "2026-12-21T16:58:52.578Z"
     },
     {
       "name": "TikTok",
@@ -277,9 +279,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T15:59:59Z",
+  "pagesCheckedAt": "2026-12-21T16:58:52.578Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T15:59:59Z",
+    "checkedAt": "2026-12-21T16:58:52.578Z",
     "scheduledCount": 0,
     "nextAt": null
   },
