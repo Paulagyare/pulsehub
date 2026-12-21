@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T14:58:58Z",
+  "updatedAt": "2026-12-21T15:59:59Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Awaiting data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T14:58:58Z"
+    "checkedAt": "2026-12-21T15:59:59Z"
   },
   "connections": [
     {
@@ -148,7 +148,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T14:58:58Z",
+  "trendsCheckedAt": "2026-12-21T15:59:59Z",
   "trends": [
     {
       "id": "solstice-2026",
@@ -157,28 +157,28 @@
       "date": "2026-12-21",
       "category": "Science & human interest",
       "url": "https://apnews.com/article/737bd827cd36c55c119cad5fa4cd7cc6",
-      "summary": "The December solstice arrives at 20:50 UTC today. At Indiana’s Angel Mounds historic site, visitors are learning about the centuries-old earthen structures built by Mississippian peoples to align with seasonal sunlight. An original explainer can pair the astronomy with this example of historical seasonal observation.",
-      "evidence": "AP's Dec. 21 reporting, the Indiana State Museum’s solstice programme and USNO’s official 2026 astronomical table corroborate the event. No measured viral data."
+      "summary": "The December solstice occurs at 20:50 UTC today. An Indiana gathering at Angel Mounds illustrates how Mississippian communities connected monumental earthworks with seasonal sunlight. Explore the astronomy and the history using original diagrams and verified historical context.",
+      "evidence": "AP reported the Angel Mounds event; the U.S. Naval Observatory's 2026 seasons table corroborates the solstice time. No measured social virality."
     },
     {
       "id": "starship-flight-16-delay-2026-12-20",
-      "title": "Starship's next test launch is targeting a Monday window",
+      "title": "SpaceX plans another Starship test attempt after Sunday's scrub",
       "publisher": "Associated Press",
       "date": "2026-12-20",
       "category": "Science & space",
       "url": "https://apnews.com/article/f585cfb6b1850622b7a9dac5c770d985",
-      "summary": "SpaceX delayed the Dec. 20 attempt after a propellant-system issue. Its current listing targets a 75-minute window opening at 21:00 UTC on Dec. 21, pending conditions and repairs. Explain what the planned dual-stage recovery would demonstrate, without assuming it will succeed.",
-      "evidence": "AP and Reuters reported the scrub; SpaceX’s current launch listing and FAA advisory corroborate the Dec. 21 planned window. No verified launch outcome or measured virality."
+      "summary": "A ground-equipment fuel leak interrupted Sunday's flight preparations. SpaceX said it planned to try again Monday after repairs; the test aims to demonstrate recovery of both stages. The next attempt remains contingent on readiness and conditions.",
+      "evidence": "AP and Reuters reported the postponement on Dec. 20; SpaceX lists Dec. 21 among potential attempts. No launch outcome or measured social virality verified."
     },
     {
-      "id": "ghana-2027-appropriation-2026-12-19",
-      "title": "Ghana’s Parliament approves roughly GH¢421 billion for 2027",
+      "id": "ghana-ecg-eastern-power-2026-12-19",
+      "title": "Ghana's ECG completes 104 Eastern Region electricity projects",
       "publisher": "Ghana News Agency",
       "date": "2026-12-19",
       "category": "Business & Ghana",
-      "url": "https://gna.org.gh/2026/12/parliament-approves-ghs421-18bn-appropriation-for-2027-2/",
-      "summary": "Ghana's Parliament passed the 2026 Appropriation Bill, enabling public spending of about 421.18 billion cedis for the 2027 financial year. Explain the difference between an appropriation ceiling and actual expenditure.",
-      "evidence": "GNA reports the precise approved amount; MyJoyOnline and Citi Newsroom corroborate the parliamentary approval. Graphic Online carried it in Dec. 21 headlines. Not a measured viral trend."
+      "url": "https://gna.org.gh/2026/12/ecg-completes-104-projects-improve-eastern-region-power-supply/",
+      "summary": "The Electricity Company of Ghana reported completing 104 distribution projects during the year at a cost of GH¢36.5 million in the Eastern Region. An explainer could distinguish utility infrastructure spending from the actual reliability improvements households experience.",
+      "evidence": "GNA's Dec. 19 report and AtinkaOnline's Dec. 17 coverage agree on the project count and spending. This is reported information, not measured viral performance."
     },
     {
       "id": "openai-eim1-incident-2026-12-20",
@@ -211,24 +211,24 @@
       "evidence": "Dec. 21 ministry announcement reported by AP, Ahram Online and Al Jazeera; not a viral measure."
     },
     {
-      "id": "orlando-pirates-colombe-2026-12-20",
-      "title": "Orlando Pirates earn their first group-stage win in CAF Champions League",
-      "publisher": "Confederation of African Football",
+      "id": "madrid-deportivo-2026-12-20",
+      "title": "Mbappé scores twice as Madrid finishes 2026 with a win",
+      "publisher": "Real Madrid",
       "date": "2026-12-20",
-      "category": "Sports & Africa",
-      "url": "https://www.cafonline.com/caf-champions-league/news/pirates-sink-colombe-as-wiliete-snatch-dramatic-late-win-in-totalenergies-caf-champions-league/",
-      "summary": "South Africa’s Orlando Pirates defeated Cameroon’s Colombe Sportive 1–0 away on Sunday. Oswin Appollis scored the winner, helping Pirates reach second place in Group C. Use original score and group-position graphics, not match footage.",
-      "evidence": "Official CAF and Orlando Pirates match reports corroborate the score and standings. Match data is not online viral data."
+      "category": "Sports",
+      "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-deportivo-rm-j17-liga-20-12-2026",
+      "summary": "Real Madrid won 3–0 against Deportivo de A Coruña, with Kylian Mbappé scoring two goals and Jude Bellingham adding the third. An original match analysis can use score graphics and tactical illustrations instead of copyrighted broadcast highlights.",
+      "evidence": "Club match report and Reuters corroborate the result. Official LaLiga highlights showed 288,996 views and 8,431 likes in the Dec. 21 search snapshot (https://www.youtube.com/watch?v=Y4707hCQ3as); these are observed counts, not a virality ranking or reuse permission."
     },
     {
-      "id": "fda-donor-screening-2026-12-18",
-      "title": "FDA finalizes guidance on screening donated human tissues for infection risks",
+      "id": "fda-clinical-trial-proposal-2026-12-18",
+      "title": "FDA proposes a substantial update to clinical trial regulations",
       "publisher": "U.S. Food and Drug Administration",
       "date": "2026-12-18",
       "category": "Health & science",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
-      "summary": "The FDA finalized two separate guidance documents to help tissue banks and other organizations assess potential infectious risks associated with donated cells and tissues. Explain donor screening in general rather than give medical instructions or make promises about individual outcomes.",
-      "evidence": "FDA's Dec. 18 release and final guidance notices in the Dec. 21 Federal Register confirm the update. No measured viral data."
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "summary": "The FDA announced proposed changes to its clinical research rules and picked nine sponsor–research institution pairs for an early-stage trial pilot. Explain what a proposed rule and a research pilot mean: neither is a new treatment approval.",
+      "evidence": "FDA Dec. 18 release, its agency bulletin and independent legal commentary confirm the proposal. No claims about personal health outcomes or measured viral performance."
     },
     {
       "id": "wall-street-holiday-week-2026-12-21",
@@ -236,9 +236,9 @@
       "publisher": "Reuters",
       "date": "2026-12-21",
       "category": "Business & economy",
-      "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
-      "summary": "Major U.S. indexes started Monday higher following gains late last week. Investors are following large technology companies and upcoming economic data. Explain why opening moves can differ from closing results, without investment advice.",
-      "evidence": "Reuters and AP report morning gains. Intraday market data can change; no measured social viral performance."
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-21/",
+      "summary": "U.S. stocks moved higher during Monday trading as investors weighed technology-sector growth and inflation risks. Explain how the holiday-shortened trading week and incoming economic data can affect market moves without forecasting returns.",
+      "evidence": "Reuters and AP describe intraday gains; prices can change throughout the session. No measured social viral performance."
     }
   ],
   "pages": [
@@ -277,9 +277,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T14:58:58Z",
+  "pagesCheckedAt": "2026-12-21T15:59:59Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T14:58:58Z",
+    "checkedAt": "2026-12-21T15:59:59Z",
     "scheduledCount": 0,
     "nextAt": null
   },
