@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:38:31Z",
+  "updatedAt": "2026-12-21T08:56:34Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -148,8 +148,38 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T08:38:31Z",
+  "trendsCheckedAt": "2026-12-21T08:56:34Z",
   "trends": [
+    {
+      "id": "solstice-2026",
+      "title": "Today is the Northern Hemisphere's shortest day of the year",
+      "publisher": "Associated Press",
+      "date": "2026-12-15",
+      "category": "Science & space",
+      "url": "https://apnews.com/article/37ffa13088c1abb050daa265940c1022",
+      "summary": "The Dec. 21 winter solstice marks astronomical winter in the Northern Hemisphere. Explain the role of Earth's tilt and why daylight increases afterward.",
+      "evidence": "Upcoming event discussed in a Dec. 15 report; no measured viral velocity."
+    },
+    {
+      "id": "ai-export-controls",
+      "title": "U.S. Senate advances tighter AI chip export controls",
+      "publisher": "Associated Press",
+      "date": "2026-12-20",
+      "category": "Technology & world",
+      "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac",
+      "summary": "A package of proposed controls passed the Senate. Explain the technology and distinguish Senate approval from final enactment; verify any subsequent action.",
+      "evidence": "Reported legislative development; not a viral score."
+    },
+    {
+      "id": "college-sports-overhaul",
+      "title": "Congress sends college sports overhaul to the president",
+      "publisher": "Associated Press",
+      "date": "2026-12-20",
+      "category": "Sports",
+      "url": "https://apnews.com/article/97d175c45cdc117b49c986e8622997bf",
+      "summary": "A reported national framework would affect college athlete compensation and transfer rules. Explain what was approved and what remains pending.",
+      "evidence": "Reported legislative development; verify status before production."
+    },
     {
       "id": "avengers-opening",
       "title": "Avengers: Doomsday opens with a record box-office weekend",
@@ -225,6 +255,20 @@
     "dailyHour": 6,
     "dailyMinute": 0,
     "hourlyEnabled": true,
-    "dailyEnabled": true
+    "dailyEnabled": true,
+    "productionHours": [
+      6,
+      12,
+      17
+    ]
+  },
+  "workflow": {
+    "mode": "newsroom",
+    "publication": "standing-authorized",
+    "watchURL": "https://paulagyare.github.io/pulsehub/watch.html",
+    "bioVerified": {
+      "instagram": null,
+      "tiktok": null
+    }
   }
 }
