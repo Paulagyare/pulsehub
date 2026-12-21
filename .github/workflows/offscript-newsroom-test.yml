@@ -1,0 +1,46 @@
+name: Offscript Newsroom technical verification
+on:
+  push:
+    branches: [offscript-premium-studio]
+    paths:
+      - studio/newsroom.py
+      - studio/test_newsroom.py
+      - .github/workflows/offscript-newsroom-test.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install free local rendering dependencies
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install Pillow==11.3.0 piper-tts==1.2.0
+      - name: Validate manifest requirements
+        working-directory: studio
+        run: python -m unittest -v test_newsroom.py
+      - name: Download pinned public-domain-dataset voice
+        run: |
+          mkdir -p /tmp/offscript-voice
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/ljspeech/medium
+          curl --fail --location --retry 2 --output /tmp/offscript-voice/en_US-ljspeech-medium.onnx "$base/en_US-ljspeech-medium.onnx"
+          curl --fail --location --retry 2 --output /tmp/offscript-voice/en_US-ljspeech-medium.onnx.json "$base/en_US-ljspeech-medium.onnx.json"
+          echo '6f52a751e2349abe7a76735eb09dc1875298c77ea2342ffd2fef79ff81b87f22  /tmp/offscript-voice/en_US-ljspeech-medium.onnx' | sha256sum -c -
+      - name: Full-resolution synthetic narration and render
+        working-directory: studio
+        run: |
+          python newsroom.py --smoke --smoke-full-res --piper-model /tmp/offscript-voice/en_US-ljspeech-medium.onnx --output /tmp/offscript-ci
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/offscript-ci/review.json'))
+          assert r['technical_pass'] and r['smoke_only'] and not r['publish_ready']
+          assert r['full']['width']==1920 and r['full']['height']==1080
+          assert r['teaser']['width']==1080 and r['teaser']['height']==1920
+          print('PASS: Full and teaser decoded successfully, synthetic test only; no artifacts published')
+          PY
