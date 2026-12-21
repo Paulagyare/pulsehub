@@ -1,0 +1,44 @@
+name: Approved Offscript delivery
+on:
+  workflow_dispatch:
+  push:
+    branches: [offscript-premium-studio]
+    paths: ['.github/workflows/offscript-approved-delivery.yml']
+permissions:
+  contents: write
+concurrency:
+  group: offscript-approved-jayz-v3
+  cancel-in-progress: false
+jobs:
+  deliver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: e34f6cca3c6c01bdef008c17f1356ee60ab07a84
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install opencv-python-headless==4.11.0.86 faster-whisper==1.1.1 requests 'huggingface-hub>=0.21,<1.0'
+      - run: python studio/pilot.py
+      - name: Validate approved source
+        run: |
+          python - <<'PY'
+          import json
+          m=json.load(open('studio-output/review.json'))
+          assert m['license']=='CC BY 3.0'
+          assert m['source_start']==1216 and m['duration']==30
+          PY
+      - name: Stage only approved public clip
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          tag=offscript-approved-jayz-v3
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Existing release retained; no overwrite."
+          else
+            gh release create "$tag" studio-output/pilot.mp4 --target e34f6cca3c6c01bdef008c17f1356ee60ab07a84 --title "Offscript Media - approved archival pilot" --notes "Edited excerpt of Jay-Z and Dean Baquet, in Conversation (2017), The New York Times. CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ Source: https://commons.wikimedia.org/wiki/File:Jay-Z_and_Dean_Baquet,_in_Conversation.webm . Reframed, captioned and audio processed; editorial text added." --prerelease
+          fi
