@@ -1,0 +1,57 @@
+name: Offscript public offline voice dependency bundle
+on:
+  push:
+    branches: [offscript-premium-studio]
+    paths:
+      - .github/workflows/offscript-local-voice.yml
+permissions:
+  contents: read
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Retrieve public software dependencies only
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/offscript-offline/{wheels,models}
+          python -m pip download --only-binary=:all: --dest /tmp/offscript-offline/wheels piper-tts==1.9.2
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/v1.0.0/en/en_US/ljspeech/medium
+          curl --fail --location --retry 2 --output /tmp/offscript-offline/models/en_US-ljspeech-medium.onnx "$base/en_US-ljspeech-medium.onnx"
+          curl --fail --location --retry 2 --output /tmp/offscript-offline/models/en_US-ljspeech-medium.onnx.json "$base/en_US-ljspeech-medium.onnx.json"
+          echo '6f52a751e2349abe7a76735eb09dc1875298c77ea2342ffd2fef79ff81b87f22  /tmp/offscript-offline/models/en_US-ljspeech-medium.onnx' | sha256sum -c -
+          cat > /tmp/offscript-offline/NOTICE.txt <<'NOTICE'
+          Public upstream software/model files only; no Offscript story, audio, draft, credential, or private media.
+          Piper source and license: https://github.com/OHF-Voice/piper1-gpl
+          Exact Piper distribution and source: https://pypi.org/project/piper-tts/1.9.2/
+          Dependency distributions retain their original licenses and metadata; source available at their PyPI project URLs.
+          Voice source and license: https://huggingface.co/rhasspy/piper-voices/tree/v1.0.0/en/en_US/ljspeech/medium
+          Dataset: https://keithito.com/LJ-Speech-Dataset/
+          NOTICE
+          cd /tmp/offscript-offline
+          find wheels models -type f -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+      - name: Test exact offline install and synthesize a nonpublication fixture
+        run: |
+          python -m venv /tmp/offscript-voice-test
+          /tmp/offscript-voice-test/bin/pip install --no-index --find-links /tmp/offscript-offline/wheels piper-tts==1.9.2
+          voice=/tmp/offscript-voice-test/bin/piper
+          if [ ! -x "$voice" ]; then voice=/tmp/offscript-voice-test/bin/piper_tts; fi
+          "$voice" -m /tmp/offscript-offline/models/en_US-ljspeech-medium.onnx -f /tmp/offscript-test.wav -- 'This is a technical voice test only.' 
+          test -s /tmp/offscript-test.wav
+          python - <<'PY'
+          import wave
+          with wave.open('/tmp/offscript-test.wav') as w:
+              assert w.getnframes()/w.getframerate() > 0.5
+              print("PASS: offline dependency voice generated valid PCM")
+          PY
+      - name: Package only public upstream dependencies (one-day retention)
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-offline-voice-python312-x64
+          path: /tmp/offscript-offline/
+          retention-days: 1
+          if-no-files-found: error
+          compression-level: 0
