@@ -84,6 +84,11 @@ def validate(m, root, smoke=False):
         if len(s["caption"].split())>MAX_WORDS: raise ValueError("Caption must be a short, naturally paced phrase (13 words maximum)")
         if s.get("kind") not in ("image","video"): raise ValueError("An original or licensed visual is required for each scene")
         local(root,s["visual"]);rights(s.get("visual_rights"),f"{i} visual")
+        if "vertical_visual" in s:
+            local(root,s["vertical_visual"]);rights(s.get("vertical_visual_rights"),f"{i} vertical visual")
+        if s.get("image_motion") not in (None,"slow-push"):raise ValueError("Unknown image motion")
+        if s.get("image_motion") and (s["kind"]!="image" or s["visual_rights"]["license"]!="own-original" or ("vertical_visual" in s and s["vertical_visual_rights"]["license"]!="own-original")):
+            raise ValueError("Illustration motion allowed only on own-original stills")
         if "audio" in s:
             local(root,s["audio"]);rights(s.get("audio_rights"),f"{i} audio")
         if s.get("kind")=="video":
@@ -96,6 +101,11 @@ def validate(m, root, smoke=False):
         if not isinstance(s.get("id"),str) or not re.fullmatch(r"[a-z0-9-]{1,60}",s["id"]) or s["id"] in ids: raise ValueError("Invalid or duplicate teaser outro ID")
         if s.get("kind")=="video" and (not isinstance(s.get("start",0),(int,float)) or not math.isfinite(s.get("start",0)) or s.get("start",0)<0):raise ValueError("Invalid outro clip start")
         local(root,s["visual"]);rights(s.get("visual_rights"),"outro visual")
+        if "vertical_visual" in s:
+            local(root,s["vertical_visual"]);rights(s.get("vertical_visual_rights"),"outro vertical visual")
+        if s.get("image_motion") not in (None,"slow-push"):raise ValueError("Unknown outro image motion")
+        if s.get("image_motion") and (s["kind"]!="image" or s["visual_rights"]["license"]!="own-original" or ("vertical_visual" in s and s["vertical_visual_rights"]["license"]!="own-original")):
+            raise ValueError("Illustration motion allowed only on own-original stills")
         string(s.get("headline"),"outro headline",67);string(s.get("caption"),"outro caption",115)
         if s.get("kind") not in ("image","video") or len(s["caption"].split())>MAX_WORDS: raise ValueError("Invalid outro")
         if s.get("audio"):local(root,s["audio"]);rights(s.get("audio_rights"),"outro audio")
@@ -170,13 +180,14 @@ def overlay(scene,manifest,size,output,idx,total,smoke):
         d.text((m,by-int(39*k)),"TECHNICAL TEST — DO NOT PUBLISH",font=font(22*k,True),fill="#ffd49c",anchor="lt")
     im.save(output)
 
-def picture_canvas(path, size, dst):
+def picture_canvas(path, size, dst, motion=False):
     w,h=size
     im=ImageOps.exif_transpose(Image.open(path)).convert("RGB")
-    # Blur only the backplate; keep the licensed image intact in the foreground.
-    bg=ImageOps.fit(im,(w,h),Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(max(8,w/42)))
-    bg=Image.blend(bg,Image.new("RGB",(w,h),"#101929"),.52)
-    fg=ImageOps.contain(im,(w,h),Image.Resampling.LANCZOS)
+    # A solid newsroom backdrop prevents duplicate ghost imagery from a blurred
+    # image, and preserves the complete credited source.
+    bg=Image.new("RGB",(w,h),"#0c1426")
+    safe=(int(w*.955),int(h*.955)) if motion else (w,h)
+    fg=ImageOps.contain(im,safe,Image.Resampling.LANCZOS)
     bg.paste(fg,((w-fg.width)//2,(h-fg.height)//2))
     bg.save(dst)
 
@@ -202,15 +213,25 @@ def synth(scene,root,out,model,smoke):
     return math.ceil(sec*FPS)/FPS
 
 def render_scene(scene,m,root,tmp,size,audio,sec,idx,total,smoke):
-    w,h=size;L=layout(size);vh=(L["visual_h"]//2)*2;vy=L["visual_y"]
+    w,h=size;L=layout(size)
+    # Reserve the credit strip separately. Never place it over factual artwork,
+    # labels, lower thirds or footage (verified issue found in the real pilot).
+    vh=((L["visual_h"]-int(42*L["scale"]))//2)*2;vy=L["visual_y"]
+    if L["v"] and scene.get("vertical_visual"):
+        scene={**scene,"visual":scene["vertical_visual"],"visual_rights":scene["vertical_visual_rights"]}
     cover=tmp/f"overlay-{idx}.png";overlay(scene,m,size,cover,idx,total,smoke)
     vid=local(root,scene["visual"]);path=tmp/f"scene-{idx:03}.mp4"
     args=[]
     if scene["kind"]=="image":
-        pic=tmp/f"visual-{idx}.jpg";picture_canvas(vid,(w,vh),pic)
+        pic=tmp/f"visual-{idx}.jpg";motion=scene.get("image_motion")=="slow-push"
+        picture_canvas(vid,(w,vh),pic,motion)
         args=["-loop","1","-framerate",str(FPS),"-i",pic]
-        # Preserve the complete credited image; alternate scenes provide visual variation.
-        source=f"[0:v]scale={w}:{vh},setsar=1,format=yuv420p[v];"
+        if motion:
+            # Restrained 2% animated push, using padded original artwork so no labels
+            # or visual information are lost. Never modify third-party evidence.
+            frames=max(1,round(sec*FPS)-1)
+            source=f"[0:v]scale={w*2}:{vh*2},zoompan=z='1+0.02*min(on/{frames},1)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={w}x{vh}:fps={FPS},setsar=1,format=yuv420p[v];"
+        else:source=f"[0:v]scale={w}:{vh},setsar=1,format=yuv420p[v];"
     else:
         start=float(scene.get("start",0));available=duration(vid)-start
         if available+0.04<sec:raise ValueError(f"Video scene {scene['id']} exceeds authorized source interval")
@@ -253,7 +274,7 @@ def smoke_fixture(root):
         im.save(root/f"visual-{i}.png")
     caps=["This is a mechanical test of the original report renderer.","Each scene has synchronized captions and a separate visual.","The vertical version preserves the complete image and credits.","Watch the complete report on YouTube after publication."]
     r={"license":"own-original","credit":"Offscript original test graphic","commercial_use_verified":True}
-    scenes=[{"id":f"test-{i}","headline":h,"caption":caps[i],"kind":"image","visual":f"visual-{i}.png","visual_rights":r}
+    scenes=[{"id":f"test-{i}","headline":h,"caption":caps[i],"kind":"image","visual":f"visual-{i}.png","visual_rights":r,"image_motion":"slow-push"}
         for i,h in enumerate(["Original report","Context and evidence","Designed for vertical viewing","Full report on YouTube"])]
     # Example URLs are deliberately restricted to this synthetic fixture; never use in production.
     return {"story_id":"technical-smoke","title":"Offscript Technical Smoke Test","category":"TEST / NOT FOR PUBLICATION",
@@ -291,7 +312,7 @@ def main():
         review={"story_id":m["story_id"],"technical_pass":True,"publish_ready":False,"smoke_only":p.smoke,
                 "full":f,"teaser":t,"sources":m["sources"],"narration":("Piper LJ Speech synthetic test only" if model else "flite test only") if p.smoke else "provided licensed narration or Piper LJ Speech",
                 "piper_model_card":PIPER_VOICE_SOURCE,"piper_dataset":PIPER_DATA_SOURCE,
-                "asset_attribution":[{"id":s["id"],"visual":s["visual_rights"],"audio":s.get("audio_rights")} for s in all_scenes],
+                "asset_attribution":[{"id":s["id"],"visual":s["visual_rights"],"vertical_visual":s.get("vertical_visual_rights"),"audio":s.get("audio_rights")} for s in all_scenes],
                 "required_review":["Verify every factual claim and commercial right","Watch full and teaser; inspect framing/captions/attribution","Listen to audio; natural pacing, no distortion, accurate pronunciation","Check descriptions, platform compliance and duplicate posts","Verify full YouTube public URL before releasing teaser"]}
         (out/"review.json").write_text(json.dumps(review,indent=2)+"\n")
         print(json.dumps({k:review[k] for k in ("story_id","technical_pass","publish_ready","smoke_only","full","teaser")},indent=2))
