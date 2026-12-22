@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T07:57:46.566Z",
+  "updatedAt": "2026-12-22T08:57:35.067Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-22T07:57:46.566Z",
+    "checkedAt": "2026-12-22T08:57:35.067Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-22T07:57:46.566Z",
+  "trendsCheckedAt": "2026-12-22T08:57:35.067Z",
   "trends": [
     {
       "id": "starship-flight-16-launch-2026-12-21",
@@ -242,14 +242,14 @@
       "evidence": "Reuters and the Associated Press independently reported the December 22 meeting and expected agenda. This is verified reporting about a scheduled diplomatic meeting, not an outcome, measured viral data or permission to reuse third-party footage."
     },
     {
-      "id": "mohamed-mounir-tribute-2026-12-21",
-      "title": "Egyptian music icon Mohamed Mounir dies at 72",
-      "publisher": "Associated Press",
+      "id": "south-sudan-famine-projection-2026-12-21",
+      "title": "UN agencies warn famine is projected in three South Sudan areas",
+      "publisher": "World Food Programme",
       "date": "2026-12-21",
-      "category": "Music & Africa",
-      "url": "https://apnews.com/article/eceb362a86a48993edcfaf7cd93d2456",
-      "summary": "Egypt’s culture ministry announced the death of Mohamed Mounir. A respectful original retrospective could explain how his Nubian heritage shaped his sound and influence across generations, using licensed or original visuals and no unlicensed recordings.",
-      "evidence": "The Dec. 21 ministry announcement was reported by the Associated Press and corroborated by other reputable outlets. Reported news, not a viral measure."
+      "category": "Africa, humanitarian & health",
+      "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+      "summary": "The World Food Programme, FAO and UNICEF said famine is projected by the end of March 2027 in Nyirol, Uror and Akobo West in South Sudan’s Jonglei State. The agencies called for immediate funding and safe, rapid humanitarian access; the projection is a warning about preventable conditions, not a claim that famine has already been confirmed everywhere.",
+      "evidence": "Official reporting from WFP, FAO and UNICEF was corroborated by Reuters, which cited the UN-backed Famine Review Committee and worsening conflict, displacement, access constraints and aid cuts. Reported humanitarian assessment, not measured social virality or permission to reuse agency photography."
     },
     {
       "id": "madrid-deportivo-2026-12-20",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-22T07:57:46.566Z",
+  "pagesCheckedAt": "2026-12-22T08:57:35.067Z",
   "upcoming": {
-    "checkedAt": "2026-12-22T07:57:46.566Z",
+    "checkedAt": "2026-12-22T08:57:35.067Z",
     "scheduledCount": 0,
     "nextAt": null
   },
