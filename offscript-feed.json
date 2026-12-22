@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T10:57:21.942Z",
+  "updatedAt": "2026-12-22T11:57:27.044Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-22T10:57:21.942Z",
+    "checkedAt": "2026-12-22T11:57:27.044Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-22T10:57:21.942Z",
+  "trendsCheckedAt": "2026-12-22T11:57:27.044Z",
   "trends": [
     {
       "id": "starship-flight-16-launch-2026-12-21",
@@ -202,14 +202,14 @@
       "evidence": "The Associated Press reported the family’s announcement; NBC, CBS, the Los Angeles Times and other major outlets corroborated his death. Reported news, not measured viral data or permission to reuse music or footage."
     },
     {
-      "id": "openai-voyager-model-access-2026-12-21",
-      "title": "OpenAI opens restricted access to advanced chip-design and cybersecurity models",
+      "id": "us-ai-regulation-proposals-2026-12-22",
+      "title": "AI companies press competing U.S. safety-rule proposals ahead of 2027 Congress",
       "publisher": "Reuters",
-      "date": "2026-12-21",
-      "category": "Technology, AI & cybersecurity",
-      "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
-      "summary": "OpenAI said selected companies and approved researchers will receive restricted access to internal models for chip design, robotics and vulnerability research. The cybersecurity model can identify, exploit and repair software flaws, making access controls and safety testing central to the story.",
-      "evidence": "Reuters reported OpenAI’s Voyager and Daybreak Red access programs and the company’s stated safety classifications. This is reported product and research news, not independent performance validation, measured virality or permission to reuse third-party demonstrations."
+      "date": "2026-12-22",
+      "category": "Technology, AI & policy",
+      "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+      "summary": "Microsoft, Anthropic, OpenAI, Meta and Google are advancing proposals that include independent testing of advanced models, faster reporting of serious safety incidents and new oversight structures. Lawmakers in both parties have introduced related ideas, but none of the cited bills has become law and the companies disagree over safeguards for open-weight models.",
+      "evidence": "Reuters reported the proposals and legislative status using statements from companies and lawmakers. This is reported policy advocacy, not enacted regulation, independent proof that any proposal would work or measured social virality."
     },
     {
       "id": "china-us-chip-countermeasures-2026-12-22",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-22T10:57:21.942Z",
+  "pagesCheckedAt": "2026-12-22T11:57:27.044Z",
   "upcoming": {
-    "checkedAt": "2026-12-22T10:57:21.942Z",
+    "checkedAt": "2026-12-22T11:57:27.044Z",
     "scheduledCount": 0,
     "nextAt": null
   },
