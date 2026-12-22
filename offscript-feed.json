@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T06:57:27.324Z",
+  "updatedAt": "2026-12-22T07:57:46.566Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-22T06:57:27.324Z",
+    "checkedAt": "2026-12-22T07:57:46.566Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-22T06:57:27.324Z",
+  "trendsCheckedAt": "2026-12-22T07:57:46.566Z",
   "trends": [
     {
       "id": "starship-flight-16-launch-2026-12-21",
@@ -232,14 +232,14 @@
       "evidence": "Reuters reported USPS’s response and clearly separated the agency’s confirmed incident from the hacking group’s unverified claims. Reported news, not measured viral data or proof that any claimed records were stolen."
     },
     {
-      "id": "egypt-khaemwaset-shaft-2026-12-21",
-      "title": "Archaeologists uncover a Saqqara burial shaft linked to an ancient Egyptian prince",
-      "publisher": "Associated Press",
-      "date": "2026-12-21",
-      "category": "History, science & Africa",
-      "url": "https://apnews.com/article/5eb9f7b45f487972bac6f72e1721cc8f",
-      "summary": "Egyptian archaeologists announced an 11-meter burial shaft at Saqqara linked to Prince Khaemwaset, a son of Ramses II. Three sarcophagi and other finds are still being examined, making this a strong visual history explainer without overstating what researchers have concluded.",
-      "evidence": "The Associated Press reported the discovery and the continuing examination of the finds. Reported archaeological news, not measured viral data."
+      "id": "trump-eisenkot-meeting-2026-12-22",
+      "title": "Trump and Israel’s Eisenkot prepare for first face-to-face talks",
+      "publisher": "Reuters",
+      "date": "2026-12-22",
+      "category": "World & U.S. politics",
+      "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+      "summary": "U.S. President Donald Trump is scheduled to host Israel’s new prime minister, Gadi Eisenkot, at Mar-a-Lago for their first in-person meeting. Iran, Gaza, Syria and Lebanon are expected to dominate the talks; because the meeting had not yet concluded, no agreement or policy outcome should be presented as settled.",
+      "evidence": "Reuters and the Associated Press independently reported the December 22 meeting and expected agenda. This is verified reporting about a scheduled diplomatic meeting, not an outcome, measured viral data or permission to reuse third-party footage."
     },
     {
       "id": "mohamed-mounir-tribute-2026-12-21",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-22T06:57:27.324Z",
+  "pagesCheckedAt": "2026-12-22T07:57:46.566Z",
   "upcoming": {
-    "checkedAt": "2026-12-22T06:57:27.324Z",
+    "checkedAt": "2026-12-22T07:57:46.566Z",
     "scheduledCount": 0,
     "nextAt": null
   },
