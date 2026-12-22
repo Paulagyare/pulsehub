@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T00:57:54.160Z",
+  "updatedAt": "2026-12-22T01:57:25.530Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-22T00:57:54.160Z",
+    "checkedAt": "2026-12-22T01:57:25.530Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-22T00:57:54.160Z",
+  "trendsCheckedAt": "2026-12-22T01:57:25.530Z",
   "trends": [
     {
       "id": "starship-flight-16-launch-2026-12-21",
@@ -262,14 +262,14 @@
       "evidence": "The club match report and Reuters corroborated the result. Public highlight counts observed earlier are not reuse permission or a virality ranking."
     },
     {
-      "id": "ghana-black-star-tourism-2026-12-21",
-      "title": "Ghana expands the Black Star Experience as a year-round tourism push",
+      "id": "ghana-fidelity-bank-ipo-2026-12-21",
+      "title": "Fidelity Bank Ghana raises GHS1.65 billion in a record bank IPO",
       "publisher": "Ghana News Agency",
       "date": "2026-12-21",
-      "category": "Culture, business & Ghana",
-      "url": "https://gna.org.gh/2026/12/black-star-experience-to-promote-year-round-tourism-gomashie/",
-      "summary": "Ghana’s tourism minister said the Black Star Experience is intended to connect heritage, festivals, food, music, fashion, literature and the arts across all 16 regions rather than remain a seasonal campaign. A report can examine the plan’s cultural ambition and the practical test of jobs, service quality and local benefits.",
-      "evidence": "Ghana News Agency reported the minister’s Dec. 21 remarks and the stated measures of success. Reported policy and tourism news, not measured viral data."
+      "category": "Business, economy & Ghana",
+      "url": "https://gna.org.gh/2026/12/fidelity-bank-raises-ghs1-65bn-in-record-ipo/",
+      "summary": "Fidelity Bank Ghana raised GHS1.65 billion in an IPO that the Ghana News Agency described as the largest equity offer by a bank on the Ghana Stock Exchange. Applications exceeded the GHS1.6 billion target, and the shares began trading under the ticker FBG.",
+      "evidence": "Ghana News Agency reported the final allotment, oversubscription and first trading date from the bank’s release. This is reported financial news, not investment advice, measured social virality or permission to reuse third-party media."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-22T00:57:54.160Z",
+  "pagesCheckedAt": "2026-12-22T01:57:25.530Z",
   "upcoming": {
-    "checkedAt": "2026-12-22T00:57:54.160Z",
+    "checkedAt": "2026-12-22T01:57:25.530Z",
     "scheduledCount": 0,
     "nextAt": null
   },
