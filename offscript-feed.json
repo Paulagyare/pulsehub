@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T01:57:25.530Z",
+  "updatedAt": "2026-12-22T02:57:10.297Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-22T01:57:25.530Z",
+    "checkedAt": "2026-12-22T02:57:10.297Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-22T01:57:25.530Z",
+  "trendsCheckedAt": "2026-12-22T02:57:10.297Z",
   "trends": [
     {
       "id": "starship-flight-16-launch-2026-12-21",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-22T01:57:25.530Z",
+  "pagesCheckedAt": "2026-12-22T02:57:10.297Z",
   "upcoming": {
-    "checkedAt": "2026-12-22T01:57:25.530Z",
+    "checkedAt": "2026-12-22T02:57:10.297Z",
     "scheduledCount": 0,
     "nextAt": null
   },
