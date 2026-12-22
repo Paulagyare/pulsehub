@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T23:58:28.632Z",
+  "updatedAt": "2026-12-22T00:57:54.160Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -28,10 +28,41 @@
     }
   ],
   "analytics": {
-    "status": "Awaiting data",
+    "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-21T23:58:28.632Z"
+    "checkedAt": "2026-12-22T00:57:54.160Z",
+    "postMetrics": {
+      "YouTube Shorts": {
+        "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
+        "views": null,
+        "comments": null
+      },
+      "TikTok": {
+        "url": "https://www.tiktok.com/@offscript_media/video/7721573026373946637",
+        "views": 21,
+        "comments": 0
+      },
+      "Instagram Reels": {
+        "url": "https://www.instagram.com/reel/DhMXi8Th5Rd/",
+        "views": null,
+        "comments": null
+      }
+    },
+    "commentCounts": {
+      "YouTube Shorts": {
+        "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
+        "count": null
+      },
+      "TikTok": {
+        "url": "https://www.tiktok.com/@offscript_media/video/7721573026373946637",
+        "count": 0
+      },
+      "Instagram Reels": {
+        "url": "https://www.instagram.com/reel/DhMXi8Th5Rd/",
+        "count": null
+      }
+    }
   },
   "connections": [
     {
@@ -148,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-21T23:58:28.632Z",
+  "trendsCheckedAt": "2026-12-22T00:57:54.160Z",
   "trends": [
     {
       "id": "starship-flight-16-launch-2026-12-21",
@@ -157,8 +188,8 @@
       "date": "2026-12-21",
       "category": "Science, space & technology",
       "url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/",
-      "summary": "SpaceX launched Starship’s 16th test flight and caught the returning first-stage booster with the launch tower’s mechanical arms. The upper-stage spacecraft remained in orbit for a later return attempt, so the mission had not yet achieved a full two-stage recovery.",
-      "evidence": "Reuters imagery and Associated Press reporting confirmed the booster catch and the planned later upper-stage return. This is reported mission status, not measured social virality or proof that the complete recovery succeeded."
+      "summary": "SpaceX launched Starship’s 16th test flight and caught the returning first-stage booster with the launch tower’s robotic arms. The upper-stage spacecraft remained in orbit for a later return attempt, so the mission had not yet achieved a full two-stage recovery.",
+      "evidence": "Reuters and Associated Press reporting confirmed the booster catch and planned later upper-stage return. This is reported mission status, not measured social virality or proof that the complete recovery succeeded."
     },
     {
       "id": "frankie-valli-tribute-2026-12-21",
@@ -191,6 +222,16 @@
       "evidence": "The Associated Press reported the House vote and next procedural step; Reuters separately detailed the restrictions and earlier Senate passage. Reported legislative news, not measured viral performance."
     },
     {
+      "id": "usps-cyber-incident-2026-12-21",
+      "title": "USPS investigates a cyber incident after an unverified data-theft claim",
+      "publisher": "Reuters",
+      "date": "2026-12-21",
+      "category": "Cybersecurity & U.S. news",
+      "url": "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
+      "summary": "The U.S. Postal Service said it is investigating, containing and remediating a cybersecurity incident while services remain operational. A group claimed it stole several databases, but USPS did not confirm data theft and Reuters could not independently verify the claim.",
+      "evidence": "Reuters reported USPS’s response and clearly separated the agency’s confirmed incident from the hacking group’s unverified claims. Reported news, not measured viral data or proof that any claimed records were stolen."
+    },
+    {
       "id": "egypt-khaemwaset-shaft-2026-12-21",
       "title": "Archaeologists uncover a Saqqara burial shaft linked to an ancient Egyptian prince",
       "publisher": "Associated Press",
@@ -199,16 +240,6 @@
       "url": "https://apnews.com/article/5eb9f7b45f487972bac6f72e1721cc8f",
       "summary": "Egyptian archaeologists announced an 11-meter burial shaft at Saqqara linked to Prince Khaemwaset, a son of Ramses II. Three sarcophagi and other finds are still being examined, making this a strong visual history explainer without overstating what researchers have concluded.",
       "evidence": "The Associated Press reported the discovery and the continuing examination of the finds. Reported archaeological news, not measured viral data."
-    },
-    {
-      "id": "dune-china-screening-2026-12-21",
-      "title": "Dune: Part Three premiere and early screenings are called off in China",
-      "publisher": "Associated Press",
-      "date": "2026-12-21",
-      "category": "World news & movies",
-      "url": "https://apnews.com/article/ef22add09034e32727b5cb72e4581b9b",
-      "summary": "China’s scheduled premiere and early screening events were canceled after the film’s costume designer linked a garment to the Dalai Lama. An original report should explain the political and cultural context while distinguishing confirmed event cancellations from a permanent nationwide ban.",
-      "evidence": "Associated Press and Reuters reporting corroborated the cancellations. Reported news, with no measured viral performance."
     },
     {
       "id": "mohamed-mounir-tribute-2026-12-21",
@@ -261,7 +292,7 @@
       "followers": 0,
       "followersLabel": "Followers",
       "followersAsOf": "2026-12-21",
-      "postAnalyticsAvailable": false,
+      "postAnalyticsAvailable": true,
       "url": "https://www.tiktok.com/@offscript_media/video/7721573026373946637",
       "followersSource": "Public TikTok profile",
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
@@ -279,9 +310,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-21T23:58:28.632Z",
+  "pagesCheckedAt": "2026-12-22T00:57:54.160Z",
   "upcoming": {
-    "checkedAt": "2026-12-21T23:58:28.632Z",
+    "checkedAt": "2026-12-22T00:57:54.160Z",
     "scheduledCount": 0,
     "nextAt": null
   },
