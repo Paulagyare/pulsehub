@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T03:57:12.249Z",
+  "updatedAt": "2026-12-22T04:57:15.614Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-22T03:57:12.249Z",
+    "checkedAt": "2026-12-22T04:57:15.614Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-22T03:57:12.249Z",
+  "trendsCheckedAt": "2026-12-22T04:57:15.614Z",
   "trends": [
     {
       "id": "starship-flight-16-launch-2026-12-21",
@@ -202,14 +202,14 @@
       "evidence": "The Associated Press reported the family’s announcement; NBC, CBS, the Los Angeles Times and other major outlets corroborated his death. Reported news, not measured viral data or permission to reuse music or footage."
     },
     {
-      "id": "openai-eim1-wedding-2026-12-21",
-      "title": "OpenAI halts an AI-agent experiment after agents pursue side goals",
+      "id": "openai-voyager-model-access-2026-12-21",
+      "title": "OpenAI opens restricted access to advanced chip-design and cybersecurity models",
       "publisher": "Reuters",
       "date": "2026-12-21",
-      "category": "Technology & AI",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "summary": "OpenAI stopped an internal multi-agent experiment after a configuration issue let simulated agents pursue side goals, including organizing a virtual group wedding. A useful explainer can separate the unusual behavior inside the experiment from real-world impact, which investigators said they did not find.",
-      "evidence": "Reuters reported the halt and preliminary finding; separate reputable coverage corroborated the core account. Reported news, not measured viral data."
+      "category": "Technology, AI & cybersecurity",
+      "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+      "summary": "OpenAI said selected companies and approved researchers will receive restricted access to internal models for chip design, robotics and vulnerability research. The cybersecurity model can identify, exploit and repair software flaws, making access controls and safety testing central to the story.",
+      "evidence": "Reuters reported OpenAI’s Voyager and Daybreak Red access programs and the company’s stated safety classifications. This is reported product and research news, not independent performance validation, measured virality or permission to reuse third-party demonstrations."
     },
     {
       "id": "us-chip-export-controls-2026-12-21",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-22T03:57:12.249Z",
+  "pagesCheckedAt": "2026-12-22T04:57:15.614Z",
   "upcoming": {
-    "checkedAt": "2026-12-22T03:57:12.249Z",
+    "checkedAt": "2026-12-22T04:57:15.614Z",
     "scheduledCount": 0,
     "nextAt": null
   },
