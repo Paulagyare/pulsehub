@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T09:57:15.026Z",
+  "updatedAt": "2026-12-22T10:57:21.942Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-22T09:57:15.026Z",
+    "checkedAt": "2026-12-22T10:57:21.942Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-22T09:57:15.026Z",
+  "trendsCheckedAt": "2026-12-22T10:57:21.942Z",
   "trends": [
     {
       "id": "starship-flight-16-launch-2026-12-21",
@@ -212,14 +212,14 @@
       "evidence": "Reuters reported OpenAI’s Voyager and Daybreak Red access programs and the company’s stated safety classifications. This is reported product and research news, not independent performance validation, measured virality or permission to reuse third-party demonstrations."
     },
     {
-      "id": "us-chip-export-controls-2026-12-21",
-      "title": "U.S. House unanimously passes tougher advanced-chip export controls",
+      "id": "china-us-chip-countermeasures-2026-12-22",
+      "title": "China warns of countermeasures after U.S. Congress passes advanced-chip controls",
       "publisher": "Associated Press",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "category": "Technology, policy & business",
-      "url": "https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7",
-      "summary": "The House unanimously approved a package tightening controls on advanced U.S. chip exports after the Senate also passed it without opposition. The measure adds anti-diversion requirements, expands penalties and oversight, and now awaits presidential action; it is not yet law.",
-      "evidence": "The Associated Press reported the House vote and next procedural step; Reuters separately detailed the restrictions and earlier Senate passage. Reported legislative news, not measured viral performance."
+      "url": "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e",
+      "summary": "China said it may take countermeasures after the U.S. House and Senate approved tighter controls intended to limit China’s access to advanced American chip technology. The package still awaits presidential action, and China had not announced specific retaliatory steps.",
+      "evidence": "The Associated Press reported China’s warning and the legislation’s status; Reuters separately reported market pressure and retaliation concerns tied to the congressional package. Reported policy and market news, not confirmation of a specific countermeasure or measured social virality."
     },
     {
       "id": "usps-cyber-incident-2026-12-21",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-21T09:00:06.286Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-22T09:57:15.026Z",
+  "pagesCheckedAt": "2026-12-22T10:57:21.942Z",
   "upcoming": {
-    "checkedAt": "2026-12-22T09:57:15.026Z",
+    "checkedAt": "2026-12-22T10:57:21.942Z",
     "scheduledCount": 0,
     "nextAt": null
   },
