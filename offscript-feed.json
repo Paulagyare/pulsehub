@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:57:17.820Z",
+  "updatedAt": "2026-12-26T20:57:13.002Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T19:57:17.820Z",
+    "checkedAt": "2026-12-26T20:57:13.002Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T19:57:17.820Z",
+  "trendsCheckedAt": "2026-12-26T20:57:13.002Z",
   "trends": [
     {
-      "id": "aston-villa-leeds-boxing-day-2026-12-26",
-      "title": "Aston Villa beats Leeds 2–0 on Boxing Day",
+      "id": "brighton-fulham-boxing-day-2026-12-26",
+      "title": "Hinshelwood scores twice as Brighton beats Fulham 4–0",
       "publisher": "Reuters",
       "date": "2026-12-26",
       "category": "Sports",
-      "url": "https://www.reuters.com/sports/soccer/villas-deadly-duo-strike-again-2-0-win-over-leeds-2026-12-26/",
-      "summary": "Nicolas Jackson opened the scoring at Villa Park from Johan Manzambi’s pass, and an Ilia Gruev own goal doubled Villa’s lead. The result extended Villa’s Premier League unbeaten run to 13 matches.",
-      "evidence": "Reported match coverage corroborated by Aston Villa’s official match report. No measured viral data."
+      "url": "https://www.reuters.com/sports/soccer/ruthless-brighton-show-they-belong-top-after-4-0-win-over-fulham-2026-12-26/",
+      "summary": "Brighton won at Craven Cottage on Boxing Day. Jack Hinshelwood scored early in each half, and Babis Kostoulas and Yasin Ayari added the other goals.",
+      "evidence": "Reported match coverage corroborated by Brighton and Fulham’s official match reports. No measured viral data."
     },
     {
       "id": "nigeria-bauchi-christmas-crowd-crush-2026-12-26",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T19:57:17.820Z",
+  "pagesCheckedAt": "2026-12-26T20:57:13.002Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T19:57:17.820Z",
+    "checkedAt": "2026-12-26T20:57:13.002Z",
     "scheduledCount": 0,
     "nextAt": null
   },
