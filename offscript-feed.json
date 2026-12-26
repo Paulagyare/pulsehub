@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T17:57:18.890Z",
+  "updatedAt": "2026-12-26T18:57:20.156Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T17:57:18.890Z",
+    "checkedAt": "2026-12-26T18:57:20.156Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T17:57:18.890Z",
+  "trendsCheckedAt": "2026-12-26T18:57:20.156Z",
   "trends": [
+    {
+      "id": "nigeria-bauchi-christmas-crowd-crush-2026-12-26",
+      "title": "Deadly crowd crush at Christmas event in Nigeria’s Bauchi State",
+      "publisher": "Reuters",
+      "date": "2026-12-26",
+      "category": "Africa news",
+      "url": "https://www.reuters.com/world/africa/christmas-crowd-crush-kills-least-20-northern-nigeria-governor-says-2026-12-26/",
+      "summary": "Bauchi’s governor said at least 20 people died at a Christmas gathering on Saturday. Police are investigating. A separate crowd crush in Calabar killed 19 people the previous day.",
+      "evidence": "Reported news from Reuters, corroborated by Associated Press reporting carried by CBS News. No measured viral data."
+    },
     {
       "id": "us-holiday-storm-travel-2026-12-26",
       "title": "Holiday travel gets a break between U.S. storms",
@@ -242,16 +252,6 @@
       "evidence": "The Bank of Ghana published the approval notice, and MyJoyOnline reported on the 2027 list. No measured social virality."
     },
     {
-      "id": "ghana-u20-afcon-venues-2026-12-25",
-      "title": "Ghana names three stadiums for the 2027 Under-20 Africa Cup of Nations",
-      "publisher": "GBC News",
-      "date": "2026-12-25",
-      "category": "Ghana & sports",
-      "url": "https://www.gbcghanaonline.com/news/ghana-confirms-baba-yara-accra-sports-and-essipong-stadiums-for-2027-u-20-afcon/2026/",
-      "summary": "Sports minister Kofi Adams named Accra Sports Stadium, Baba Yara Stadium in Kumasi, and Essipong Stadium in Sekondi-Takoradi. He said refurbishment is the plan for the Accra venue.",
-      "evidence": "GBC News and Modern Ghana reported the minister’s Sporty FM interview. No measured social virality."
-    },
-    {
       "id": "us-chip-bill-signing-intent-2026-12-25",
       "title": "Trump says he will sign bill tightening AI chip export controls",
       "publisher": "Reuters",
@@ -303,16 +303,16 @@
       "published": 1,
       "followers": 33,
       "followersLabel": "Followers",
-      "followersAsOf": "2026-12-24",
+      "followersAsOf": "2026-12-25",
       "postAnalyticsAvailable": true,
       "url": "https://www.instagram.com/reel/DhMXi8Th5Rd/",
       "followersSource": "Metricool account evolution",
-      "followersCheckedAt": "2026-12-26T07:57:22.246Z"
+      "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T17:57:18.890Z",
+  "pagesCheckedAt": "2026-12-26T18:57:20.156Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T17:57:18.890Z",
+    "checkedAt": "2026-12-26T18:57:20.156Z",
     "scheduledCount": 0,
     "nextAt": null
   },
