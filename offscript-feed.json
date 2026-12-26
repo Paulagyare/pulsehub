@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T12:57:12.087Z",
+  "updatedAt": "2026-12-26T03:01:42.618Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -179,97 +179,67 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-22T12:57:12.087Z",
+  "trendsCheckedAt": "2026-12-26T03:01:42.618Z",
   "trends": [
     {
-      "id": "starship-flight-16-launch-2026-12-21",
-      "title": "SpaceX catches Starship’s booster after its 16th test-flight launch",
-      "publisher": "Reuters",
-      "date": "2026-12-21",
-      "category": "Science, space & technology",
-      "url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/",
-      "summary": "SpaceX launched Starship’s 16th test flight and caught the returning first-stage booster with the launch tower’s robotic arms. The upper-stage spacecraft remained in orbit for a later return attempt, so the mission had not yet achieved a full two-stage recovery.",
-      "evidence": "Reuters and Associated Press reporting confirmed the booster catch and planned later upper-stage return. This is reported mission status, not measured social virality or proof that the complete recovery succeeded."
-    },
-    {
-      "id": "frankie-valli-tribute-2026-12-21",
-      "title": "Frankie Valli, the Four Seasons voice behind Jersey Boys, dies at 92",
+      "id": "ukraine-holiday-truce-2026-12-25",
+      "title": "Russia and Ukraine accuse each other of breaking Christmas ceasefire",
       "publisher": "Associated Press",
-      "date": "2026-12-21",
-      "category": "Music, celebrity & culture",
-      "url": "https://apnews.com/article/244894932d3d7a257e99e58f7b7415e8",
-      "summary": "Frankie Valli, whose falsetto defined the Four Seasons and whose life inspired the Broadway hit Jersey Boys, died Sunday at 92, his family announced. A respectful original retrospective can focus on his seven-decade career and cultural reach without using copyrighted songs or performance footage.",
-      "evidence": "The Associated Press reported the family’s announcement; NBC, CBS, the Los Angeles Times and other major outlets corroborated his death. Reported news, not measured viral data or permission to reuse music or footage."
+      "date": "2026-12-25",
+      "category": "World news",
+      "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0",
+      "summary": "Kyiv and Moscow traded accusations of violations during a U.S.-brokered Christmas pause. Officials reported civilian casualties near the front.",
+      "evidence": "AP and AFP reported the competing accusations and attributed the casualty reports to officials. No measured social virality."
     },
     {
-      "id": "us-ai-regulation-proposals-2026-12-22",
-      "title": "AI companies press competing U.S. safety-rule proposals ahead of 2027 Congress",
-      "publisher": "Reuters",
-      "date": "2026-12-22",
-      "category": "Technology, AI & policy",
-      "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
-      "summary": "Microsoft, Anthropic, OpenAI, Meta and Google are advancing proposals that include independent testing of advanced models, faster reporting of serious safety incidents and new oversight structures. Lawmakers in both parties have introduced related ideas, but none of the cited bills has become law and the companies disagree over safeguards for open-weight models.",
-      "evidence": "Reuters reported the proposals and legislative status using statements from companies and lawmakers. This is reported policy advocacy, not enacted regulation, independent proof that any proposal would work or measured social virality."
-    },
-    {
-      "id": "china-us-chip-countermeasures-2026-12-22",
-      "title": "China warns of countermeasures after U.S. Congress passes advanced-chip controls",
-      "publisher": "Associated Press",
-      "date": "2026-12-22",
-      "category": "Technology, policy & business",
-      "url": "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e",
-      "summary": "China said it may take countermeasures after the U.S. House and Senate approved tighter controls intended to limit China’s access to advanced American chip technology. The package still awaits presidential action, and China had not announced specific retaliatory steps.",
-      "evidence": "The Associated Press reported China’s warning and the legislation’s status; Reuters separately reported market pressure and retaliation concerns tied to the congressional package. Reported policy and market news, not confirmation of a specific countermeasure or measured social virality."
-    },
-    {
-      "id": "usps-cyber-incident-2026-12-21",
-      "title": "USPS investigates a cyber incident after an unverified data-theft claim",
-      "publisher": "Reuters",
-      "date": "2026-12-21",
-      "category": "Cybersecurity & U.S. news",
-      "url": "https://www.reuters.com/world/us/us-postal-service-tackles-cyber-incident-wake-hacking-group-claims-2026-12-21/",
-      "summary": "The U.S. Postal Service said it is investigating, containing and remediating a cybersecurity incident while services remain operational. A group claimed it stole several databases, but USPS did not confirm data theft and Reuters could not independently verify the claim.",
-      "evidence": "Reuters reported USPS’s response and clearly separated the agency’s confirmed incident from the hacking group’s unverified claims. Reported news, not measured viral data or proof that any claimed records were stolen."
-    },
-    {
-      "id": "trump-eisenkot-meeting-2026-12-22",
-      "title": "Trump and Israel’s Eisenkot prepare for first face-to-face talks",
-      "publisher": "Reuters",
-      "date": "2026-12-22",
-      "category": "World & U.S. politics",
-      "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
-      "summary": "U.S. President Donald Trump is scheduled to host Israel’s new prime minister, Gadi Eisenkot, at Mar-a-Lago for their first in-person meeting. Iran, Gaza, Syria and Lebanon are expected to dominate the talks; because the meeting had not yet concluded, no agreement or policy outcome should be presented as settled.",
-      "evidence": "Reuters and the Associated Press independently reported the December 22 meeting and expected agenda. This is verified reporting about a scheduled diplomatic meeting, not an outcome, measured viral data or permission to reuse third-party footage."
-    },
-    {
-      "id": "south-sudan-famine-projection-2026-12-21",
-      "title": "UN agencies warn famine is projected in three South Sudan areas",
-      "publisher": "World Food Programme",
-      "date": "2026-12-21",
-      "category": "Africa, humanitarian & health",
-      "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
-      "summary": "The World Food Programme, FAO and UNICEF said famine is projected by the end of March 2027 in Nyirol, Uror and Akobo West in South Sudan’s Jonglei State. The agencies called for immediate funding and safe, rapid humanitarian access; the projection is a warning about preventable conditions, not a claim that famine has already been confirmed everywhere.",
-      "evidence": "Official reporting from WFP, FAO and UNICEF was corroborated by Reuters, which cited the UN-backed Famine Review Committee and worsening conflict, displacement, access constraints and aid cuts. Reported humanitarian assessment, not measured social virality or permission to reuse agency photography."
-    },
-    {
-      "id": "madrid-deportivo-2026-12-20",
-      "title": "Mbappé scores twice as Real Madrid closes 2026 with a win",
-      "publisher": "Real Madrid",
-      "date": "2026-12-20",
+      "id": "wembanyama-christmas-2026-12-25",
+      "title": "Wembanyama scores 41 as Spurs edge Knicks on Christmas",
+      "publisher": "NBA",
+      "date": "2026-12-25",
       "category": "Sports",
-      "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-deportivo-rm-j17-liga-20-12-2026",
-      "summary": "Real Madrid defeated Deportivo de A Coruña 3–0, with Kylian Mbappé scoring twice and Jude Bellingham adding the third. An original match breakdown can rely on score graphics and tactical illustrations rather than copyrighted broadcast footage.",
-      "evidence": "The club match report and Reuters corroborated the result. Public highlight counts observed earlier are not reuse permission or a virality ranking."
+      "url": "https://www.nba.com/game/sas-vs-nyk-0022600010/blueprint",
+      "summary": "San Antonio beat New York 93–91 in a Christmas Day rematch of the 2026 NBA Finals. Victor Wembanyama led the Spurs with 41 points.",
+      "evidence": "The NBA game record and independent coverage agree on the score and point total. No measured social virality."
     },
     {
-      "id": "ghana-fidelity-bank-ipo-2026-12-21",
-      "title": "Fidelity Bank Ghana raises GHS1.65 billion in a record bank IPO",
+      "id": "ghana-decentralisation-2026-12-25",
+      "title": "Ghana launches a plan to strengthen local government",
       "publisher": "Ghana News Agency",
-      "date": "2026-12-21",
-      "category": "Business, economy & Ghana",
-      "url": "https://gna.org.gh/2026/12/fidelity-bank-raises-ghs1-65bn-in-record-ipo/",
-      "summary": "Fidelity Bank Ghana raised GHS1.65 billion in an IPO that the Ghana News Agency described as the largest equity offer by a bank on the Ghana Stock Exchange. Applications exceeded the GHS1.6 billion target, and the shares began trading under the ticker FBG.",
-      "evidence": "Ghana News Agency reported the final allotment, oversubscription and first trading date from the bank’s release. This is reported financial news, not investment advice, measured social virality or permission to reuse third-party media."
+      "date": "2026-12-25",
+      "category": "Ghana & public services",
+      "url": "https://gna.org.gh/2026/12/vice-president-launches-policy-to-strengthen-local-governance-service-delivery/",
+      "summary": "Vice President Jane Naana Opoku-Agyemang launched a 2026–2030 framework to strengthen local government and improve delivery of public services.",
+      "evidence": "Ghana News Agency reported the launch in Aburi. Service improvements are policy goals. No measured social virality."
+    },
+    {
+      "id": "us-chip-bill-signing-intent-2026-12-25",
+      "title": "Trump says he will sign bill tightening AI chip export controls",
+      "publisher": "Reuters",
+      "date": "2026-12-25",
+      "category": "Technology & trade",
+      "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+      "summary": "President Donald Trump said on Christmas Eve that he would sign legislation tightening China’s access to advanced U.S. AI chips after Congress approved it.",
+      "evidence": "Reuters reported Trump’s comments to NBC News. Signing was unconfirmed in that report. No measured social virality."
+    },
+    {
+      "id": "pope-christmas-2026-12-25",
+      "title": "Pope Leo addresses AI and civilian suffering in Christmas messages",
+      "publisher": "Reuters",
+      "date": "2026-12-25",
+      "category": "Culture & religion",
+      "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
+      "summary": "Pope Leo called for moral attention to developments in AI and urged compassion for people affected by war. His Christmas messages drew attention to suffering in Sudan, Ukraine and Gaza.",
+      "evidence": "Reuters reported directly on the Christmas messages and attributed the remarks to the Pope. No measured social virality."
+    },
+    {
+      "id": "us-china-trade-truce-2026-12-23",
+      "title": "U.S. and China extend trade truce for six months",
+      "publisher": "Reuters",
+      "date": "2026-12-23",
+      "category": "Business & economy",
+      "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "summary": "The United States and China agreed to extend their trade truce by six months as tensions over semiconductor export controls continued.",
+      "evidence": "Reuters and The Guardian reported the extension. No measured social virality."
     }
   ],
   "pages": [
