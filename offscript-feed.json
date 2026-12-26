@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T15:57:09.752Z",
+  "updatedAt": "2026-12-26T16:57:39.930Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T15:57:09.752Z",
+    "checkedAt": "2026-12-26T16:57:39.930Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,28 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T15:57:09.752Z",
+  "trendsCheckedAt": "2026-12-26T16:57:39.930Z",
   "trends": [
+    {
+      "id": "ukraine-holiday-truce-2026-12-25",
+      "title": "Missiles hit Kyiv after the Christmas truce ends",
+      "publisher": "Associated Press",
+      "date": "2026-12-26",
+      "category": "World news",
+      "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0",
+      "summary": "Russia resumed missile attacks on Kyiv after the Christmas pause expired. Local officials reported at least one death.",
+      "evidence": "Reported news corroborated by AFP and The Kyiv Independent. No measured viral data."
+    },
+    {
+      "id": "iss-cooling-spacewalk-2026-12-25",
+      "title": "NASA moves second spacewalk for ISS cooling repair to December 27",
+      "publisher": "Agence France-Presse",
+      "date": "2026-12-26",
+      "category": "Science & space",
+      "url": "https://www.afp.com/fr/node/3859633",
+      "summary": "Astronauts are scheduled to continue replacing a failed cooling pump on Sunday, following work that started on Christmas Eve. NASA reported that the station’s other external cooling loop was operating normally.",
+      "evidence": "Reported news based on NASA’s update. SpacePolicyOnline also reports the revised schedule. No measured viral data."
+    },
     {
       "id": "un-somalia-au-mission-renewal-2026-12-24",
       "title": "UN extends African Union mission in Somalia for another year",
@@ -230,26 +250,6 @@
       "url": "https://www.gbcghanaonline.com/news/ghana-confirms-baba-yara-accra-sports-and-essipong-stadiums-for-2027-u-20-afcon/2026/",
       "summary": "Sports minister Kofi Adams named Accra Sports Stadium, Baba Yara Stadium in Kumasi, and Essipong Stadium in Sekondi-Takoradi. He said refurbishment is the plan for the Accra venue.",
       "evidence": "GBC News and Modern Ghana reported the minister’s Sporty FM interview. No measured social virality."
-    },
-    {
-      "id": "iss-cooling-spacewalk-2026-12-25",
-      "title": "NASA reschedules second spacewalk for space station cooling repair",
-      "publisher": "AFP",
-      "date": "2026-12-26",
-      "category": "Science & space",
-      "url": "https://www.afp.com/en/astronauts-take-second-spacewalk-replace-iss-cooling-pump",
-      "summary": "NASA plans a second spacewalk on December 27 to continue replacing a failed cooling pump. A stuck connection delayed the Christmas Eve repair. A separate cooling loop is operating and NASA says the crew is safe.",
-      "evidence": "AFP reported the revised date from NASA, whose December 24 mission update documented the unfinished repair. No measured social virality."
-    },
-    {
-      "id": "ukraine-holiday-truce-2026-12-25",
-      "title": "Russian strikes hit Kyiv after Christmas ceasefire ends",
-      "publisher": "Associated Press",
-      "date": "2026-12-26",
-      "category": "World news",
-      "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0",
-      "summary": "Russian strikes hit Kyiv after the 48-hour Christmas ceasefire expired. Ukrainian authorities reported one death, 13 hospitalisations and disruption to water supplies. Two more holiday pauses are planned.",
-      "evidence": "AP and Reuters corroborated the timing and casualty figures, citing Ukrainian authorities. No measured social virality."
     },
     {
       "id": "us-chip-bill-signing-intent-2026-12-25",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T07:57:22.246Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T15:57:09.752Z",
+  "pagesCheckedAt": "2026-12-26T16:57:39.930Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T15:57:09.752Z",
+    "checkedAt": "2026-12-26T16:57:39.930Z",
     "scheduledCount": 0,
     "nextAt": null
   },
