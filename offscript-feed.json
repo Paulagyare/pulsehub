@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:57:16.830Z",
+  "updatedAt": "2026-12-26T23:57:20.029Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T22:57:16.830Z",
+    "checkedAt": "2026-12-26T23:57:20.029Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T22:57:16.830Z",
+  "trendsCheckedAt": "2026-12-26T23:57:20.029Z",
   "trends": [
+    {
+      "id": "uk-christmas-singles-chart-2026-12-25",
+      "title": "Wham! earns a third UK Christmas No. 1 with “Last Christmas”",
+      "publisher": "Official Charts Company",
+      "date": "2026-12-25",
+      "category": "Music & culture",
+      "url": "https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-2026/",
+      "summary": "Wham! topped the UK Christmas singles chart for a third time with the same recording, after taking the Christmas No. 1 spot in 2023 and 2024.",
+      "evidence": "Measured UK chart rank from Official Charts, based on streams and sales. The chart publisher also reports 662.7 million cumulative UK streams for the song, a lifetime total."
+    },
     {
       "id": "ghana-utility-tariffs-january-2027",
       "title": "Ghana’s electricity and water tariffs rise January 1",
@@ -252,16 +262,6 @@
       "evidence": "Reported news based on NASA’s update. SpacePolicyOnline also reports the revised schedule. No measured viral data."
     },
     {
-      "id": "accra-christmas-deliveries-2026-12-26",
-      "title": "Three Accra maternity facilities record 49 Christmas deliveries",
-      "publisher": "Ghana News Agency",
-      "date": "2026-12-26",
-      "category": "Human Interest",
-      "url": "https://gna.org.gh/2026/12/fourty-nine-babies-delivered-at-three-accra-hospitals-during-christmas/",
-      "summary": "Mamprobi Polyclinic, 37 Military Hospital and Greater Accra Regional Hospital reported 49 deliveries combined during the Christmas Eve and Christmas Day reporting windows.",
-      "evidence": "Reported news based on facility counts gathered by Ghana News Agency. No measured viral data."
-    },
-    {
       "id": "us-chip-bill-signing-intent-2026-12-25",
       "title": "Trump says he will sign bill tightening AI chip export controls",
       "publisher": "Reuters",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T22:57:16.830Z",
+  "pagesCheckedAt": "2026-12-26T23:57:20.029Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T22:57:16.830Z",
+    "checkedAt": "2026-12-26T23:57:20.029Z",
     "scheduledCount": 0,
     "nextAt": null
   },
