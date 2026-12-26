@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T08:57:23.775Z",
+  "updatedAt": "2026-12-26T09:57:07.233Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T08:57:23.775Z",
+    "checkedAt": "2026-12-26T09:57:07.233Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T08:57:23.775Z",
+  "trendsCheckedAt": "2026-12-26T09:57:07.233Z",
   "trends": [
     {
       "id": "ghana-fx-brokers-2027",
@@ -213,13 +213,13 @@
     },
     {
       "id": "ukraine-holiday-truce-2026-12-25",
-      "title": "Russia and Ukraine accuse each other of breaking Christmas ceasefire",
-      "publisher": "Associated Press",
-      "date": "2026-12-25",
+      "title": "Kyiv reports missile attack after Christmas ceasefire expires",
+      "publisher": "The Guardian",
+      "date": "2026-12-26",
       "category": "World news",
-      "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0",
-      "summary": "Kyiv and Moscow traded accusations of violations during a U.S.-brokered Christmas pause. Officials reported civilian casualties near the front.",
-      "evidence": "AP and AFP reported the competing accusations and attributed the casualty reports to officials. No measured social virality."
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "summary": "Kyiv’s mayor reported a missile attack after the first of three planned holiday ceasefires expired. U.S. European Command said it had received no reports of major long-range strikes during the pause. Both sides reported clashes near the front.",
+      "evidence": "The Guardian reported the mayor’s account. AFP reported explosions in Kyiv after the pause, and Reuters reported the U.S. military’s assessment during the ceasefire. No measured social virality."
     },
     {
       "id": "wembanyama-christmas-2026-12-25",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T07:57:22.246Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T08:57:23.775Z",
+  "pagesCheckedAt": "2026-12-26T09:57:07.233Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T08:57:23.775Z",
+    "checkedAt": "2026-12-26T09:57:07.233Z",
     "scheduledCount": 0,
     "nextAt": null
   },
