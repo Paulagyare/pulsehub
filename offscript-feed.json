@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:57:30.207Z",
+  "updatedAt": "2026-12-26T14:57:58.491Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T13:57:30.207Z",
+    "checkedAt": "2026-12-26T14:57:58.491Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T13:57:30.207Z",
+  "trendsCheckedAt": "2026-12-26T14:57:58.491Z",
   "trends": [
     {
-      "id": "afadzato-south-medical-outreach-2026-12-24",
-      "title": "Afadzato South brings free medical screening to residents",
+      "id": "accra-christmas-deliveries-2026-12-26",
+      "title": "Three Accra maternity facilities record 49 Christmas deliveries",
       "publisher": "Ghana News Agency",
-      "date": "2026-12-24",
-      "category": "Health & community",
-      "url": "https://gna.org.gh/2026/12/afadzato-south-assembly-offers-free-medical-screening-for-residents/",
-      "summary": "Ghana’s Afadzato South District Assembly held a free outreach clinic at Liati Datem Basic School. The district chief executive said the event helped address gaps in local access to medical staff and facilities.",
-      "evidence": "Ghana News Agency reported the event and interviewed the district chief executive. No measured social virality."
+      "date": "2026-12-26",
+      "category": "Human Interest",
+      "url": "https://gna.org.gh/2026/12/fourty-nine-babies-delivered-at-three-accra-hospitals-during-christmas/",
+      "summary": "Mamprobi Polyclinic, 37 Military Hospital and Greater Accra Regional Hospital reported 49 deliveries combined during the Christmas Eve and Christmas Day reporting windows.",
+      "evidence": "Reported news based on facility counts gathered by Ghana News Agency. No measured viral data."
     },
     {
       "id": "bears-lions-clinch-2026-12-25",
@@ -291,11 +291,11 @@
       "published": 1,
       "followers": 0,
       "followersLabel": "Followers",
-      "followersAsOf": "2026-12-23",
+      "followersAsOf": "2026-12-25",
       "postAnalyticsAvailable": true,
       "url": "https://www.tiktok.com/@offscript_media/video/7721573026373946637",
       "followersSource": "Metricool account evolution",
-      "followersCheckedAt": "2026-12-26T07:57:22.246Z"
+      "followersCheckedAt": "2026-12-26T14:57:58.491Z"
     },
     {
       "name": "Instagram Reels",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T07:57:22.246Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T13:57:30.207Z",
+  "pagesCheckedAt": "2026-12-26T14:57:58.491Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T13:57:30.207Z",
+    "checkedAt": "2026-12-26T14:57:58.491Z",
     "scheduledCount": 0,
     "nextAt": null
   },
