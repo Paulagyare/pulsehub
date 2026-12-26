@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T14:57:58.491Z",
+  "updatedAt": "2026-12-26T15:57:09.752Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T14:57:58.491Z",
+    "checkedAt": "2026-12-26T15:57:09.752Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T14:57:58.491Z",
+  "trendsCheckedAt": "2026-12-26T15:57:09.752Z",
   "trends": [
+    {
+      "id": "un-somalia-au-mission-renewal-2026-12-24",
+      "title": "UN extends African Union mission in Somalia for another year",
+      "publisher": "Associated Press",
+      "date": "2026-12-24",
+      "category": "World news",
+      "url": "https://apnews.com/article/213804d14b1802d7a07b27e317953207",
+      "summary": "The UN Security Council renewed authorization for the African Union mission in Somalia for another year. The extension gives Somalia more time to plan the handover of security responsibilities while long-term funding remains uncertain.",
+      "evidence": "Reported news corroborated by Ghana News Agency. No measured viral data."
+    },
     {
       "id": "accra-christmas-deliveries-2026-12-26",
       "title": "Three Accra maternity facilities record 49 Christmas deliveries",
@@ -242,16 +252,6 @@
       "evidence": "AP and Reuters corroborated the timing and casualty figures, citing Ukrainian authorities. No measured social virality."
     },
     {
-      "id": "ghana-decentralisation-2026-12-25",
-      "title": "Ghana launches a plan to strengthen local government",
-      "publisher": "Ghana News Agency",
-      "date": "2026-12-25",
-      "category": "Ghana & public services",
-      "url": "https://gna.org.gh/2026/12/vice-president-launches-policy-to-strengthen-local-governance-service-delivery/",
-      "summary": "Vice President Jane Naana Opoku-Agyemang launched a 2026–2030 framework to strengthen local government and improve delivery of public services.",
-      "evidence": "Ghana News Agency reported the launch in Aburi. Service improvements are policy goals. No measured social virality."
-    },
-    {
       "id": "us-chip-bill-signing-intent-2026-12-25",
       "title": "Trump says he will sign bill tightening AI chip export controls",
       "publisher": "Reuters",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T07:57:22.246Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T14:57:58.491Z",
+  "pagesCheckedAt": "2026-12-26T15:57:09.752Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T14:57:58.491Z",
+    "checkedAt": "2026-12-26T15:57:09.752Z",
     "scheduledCount": 0,
     "nextAt": null
   },
