@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T20:57:13.002Z",
+  "updatedAt": "2026-12-26T21:57:16.972Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T20:57:13.002Z",
+    "checkedAt": "2026-12-26T21:57:16.972Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T20:57:13.002Z",
+  "trendsCheckedAt": "2026-12-26T21:57:16.972Z",
   "trends": [
+    {
+      "id": "stonebwoy-bhimfest-accra-2026-12-26",
+      "title": "Stonebwoy headlines the 11th BHIM Festival in Accra",
+      "publisher": "Ghana News Agency",
+      "date": "2026-12-26",
+      "category": "Music & culture",
+      "url": "https://gna.org.gh/2026/12/concert-review-11-years-of-bhimfest-stonebwoy-delivers-another-masterclass/",
+      "summary": "Stonebwoy’s Christmas Eve concert at the University of Ghana Sports Stadium used a central stage so fans could watch from different sides. Other Ghanaian performers joined the festival’s 11th edition.",
+      "evidence": "Ghana News Agency concert coverage. The festival organizer and Graphic Online corroborate the date and venue. No measured viral data."
+    },
     {
       "id": "brighton-fulham-boxing-day-2026-12-26",
       "title": "Hinshelwood scores twice as Brighton beats Fulham 4–0",
@@ -260,16 +270,6 @@
       "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
       "summary": "President Donald Trump said on Christmas Eve that he would sign legislation tightening China’s access to advanced U.S. AI chips after Congress approved it.",
       "evidence": "Reuters reported Trump’s comments to NBC News. Signing was unconfirmed in that report. No measured social virality."
-    },
-    {
-      "id": "pope-christmas-2026-12-25",
-      "title": "Pope Leo addresses AI and civilian suffering in Christmas messages",
-      "publisher": "Reuters",
-      "date": "2026-12-25",
-      "category": "Culture & religion",
-      "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/",
-      "summary": "Pope Leo called for moral attention to developments in AI and urged compassion for people affected by war. His Christmas messages drew attention to suffering in Sudan, Ukraine and Gaza.",
-      "evidence": "Reuters reported directly on the Christmas messages and attributed the remarks to the Pope. No measured social virality."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T20:57:13.002Z",
+  "pagesCheckedAt": "2026-12-26T21:57:16.972Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T20:57:13.002Z",
+    "checkedAt": "2026-12-26T21:57:16.972Z",
     "scheduledCount": 0,
     "nextAt": null
   },
