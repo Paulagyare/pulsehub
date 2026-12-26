@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T07:57:22.246Z",
+  "updatedAt": "2026-12-26T08:57:23.775Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T07:57:22.246Z",
+    "checkedAt": "2026-12-26T08:57:23.775Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T07:57:22.246Z",
+  "trendsCheckedAt": "2026-12-26T08:57:23.775Z",
   "trends": [
+    {
+      "id": "ghana-fx-brokers-2027",
+      "title": "Bank of Ghana publishes its 2027 interbank foreign-exchange approvals",
+      "publisher": "Bank of Ghana",
+      "date": "2026-12-24",
+      "category": "Ghana & business",
+      "url": "https://www.bog.gov.gh/notice/notice-authorised-fx-brokers-and-cross-border-payments-and-financial-services-providers-by-bank-of-ghana/",
+      "summary": "The central bank published its updated list of approved foreign-exchange brokers and cross-border payment providers. Authorisation for the listed brokers to operate in the interbank market runs from January through December 2027.",
+      "evidence": "The Bank of Ghana published the approval notice, and MyJoyOnline reported on the 2027 list. No measured social virality."
+    },
     {
       "id": "ghana-u20-afcon-venues-2026-12-25",
       "title": "Ghana names three stadiums for the 2027 Under-20 Africa Cup of Nations",
@@ -300,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T07:57:22.246Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T07:57:22.246Z",
+  "pagesCheckedAt": "2026-12-26T08:57:23.775Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T07:57:22.246Z",
+    "checkedAt": "2026-12-26T08:57:23.775Z",
     "scheduledCount": 0,
     "nextAt": null
   },
