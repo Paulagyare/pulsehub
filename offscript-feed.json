@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T21:57:16.972Z",
+  "updatedAt": "2026-12-26T22:57:16.830Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T21:57:16.972Z",
+    "checkedAt": "2026-12-26T22:57:16.830Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T21:57:16.972Z",
+  "trendsCheckedAt": "2026-12-26T22:57:16.830Z",
   "trends": [
+    {
+      "id": "ghana-utility-tariffs-january-2027",
+      "title": "Ghana’s electricity and water tariffs rise January 1",
+      "publisher": "Ghana News Agency",
+      "date": "2026-12-24",
+      "category": "Ghana & business",
+      "url": "https://gna.org.gh/2026/12/keta-residents-unhappy-with-new-utility-tariffs/",
+      "summary": "Ghana’s utility regulator approved increases of 3.80% for electricity and 2.35% for water for the first quarter of 2027. Residents interviewed in Keta described how higher utility costs could affect household budgets and the cost of preserving fish.",
+      "evidence": "Reported news. The Public Utilities Regulatory Commission’s tariff decision confirms both increases and their effective date. No measured viral data."
+    },
     {
       "id": "stonebwoy-bhimfest-accra-2026-12-26",
       "title": "Stonebwoy headlines the 11th BHIM Festival in Accra",
@@ -252,16 +262,6 @@
       "evidence": "Reported news based on facility counts gathered by Ghana News Agency. No measured viral data."
     },
     {
-      "id": "ghana-fx-brokers-2027",
-      "title": "Bank of Ghana publishes its 2027 interbank foreign-exchange approvals",
-      "publisher": "Bank of Ghana",
-      "date": "2026-12-24",
-      "category": "Ghana & business",
-      "url": "https://www.bog.gov.gh/notice/notice-authorised-fx-brokers-and-cross-border-payments-and-financial-services-providers-by-bank-of-ghana/",
-      "summary": "The central bank published its updated list of approved foreign-exchange brokers and cross-border payment providers. Authorisation for the listed brokers to operate in the interbank market runs from January through December 2027.",
-      "evidence": "The Bank of Ghana published the approval notice, and MyJoyOnline reported on the 2027 list. No measured social virality."
-    },
-    {
       "id": "us-chip-bill-signing-intent-2026-12-25",
       "title": "Trump says he will sign bill tightening AI chip export controls",
       "publisher": "Reuters",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T21:57:16.972Z",
+  "pagesCheckedAt": "2026-12-26T22:57:16.830Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T21:57:16.972Z",
+    "checkedAt": "2026-12-26T22:57:16.830Z",
     "scheduledCount": 0,
     "nextAt": null
   },
