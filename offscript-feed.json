@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T12:57:08.338Z",
+  "updatedAt": "2026-12-26T13:57:30.207Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T12:57:08.338Z",
+    "checkedAt": "2026-12-26T13:57:30.207Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T12:57:08.338Z",
+  "trendsCheckedAt": "2026-12-26T13:57:30.207Z",
   "trends": [
     {
       "id": "afadzato-south-medical-outreach-2026-12-24",
@@ -223,13 +223,13 @@
     },
     {
       "id": "iss-cooling-spacewalk-2026-12-25",
-      "title": "Astronauts begin space station cooling repair during Christmas Eve spacewalk",
-      "publisher": "Reuters",
-      "date": "2026-12-25",
+      "title": "NASA reschedules second spacewalk for space station cooling repair",
+      "publisher": "AFP",
+      "date": "2026-12-26",
       "category": "Science & space",
-      "url": "https://www.reuters.com/science/astronauts-conduct-6-hour-spacewalk-bid-repair-critical-space-station-cooling-2026-12-25/",
-      "summary": "Two astronauts worked outside the International Space Station for more than six hours to prepare a failed cooling pump for replacement. A stuck clamp prevented them from completing the work. NASA reported that the crew was safe.",
-      "evidence": "NASA’s December 24 mission update and Reuters confirmed the six-hour spacewalk and unfinished repair. No measured social virality."
+      "url": "https://www.afp.com/en/astronauts-take-second-spacewalk-replace-iss-cooling-pump",
+      "summary": "NASA plans a second spacewalk on December 27 to continue replacing a failed cooling pump. A stuck connection delayed the Christmas Eve repair. A separate cooling loop is operating and NASA says the crew is safe.",
+      "evidence": "AFP reported the revised date from NASA, whose December 24 mission update documented the unfinished repair. No measured social virality."
     },
     {
       "id": "ukraine-holiday-truce-2026-12-25",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T07:57:22.246Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T12:57:08.338Z",
+  "pagesCheckedAt": "2026-12-26T13:57:30.207Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T12:57:08.338Z",
+    "checkedAt": "2026-12-26T13:57:30.207Z",
     "scheduledCount": 0,
     "nextAt": null
   },
