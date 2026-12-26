@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T03:01:42.618Z",
+  "updatedAt": "2026-12-26T07:57:22.246Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-22T12:57:12.087Z",
+    "checkedAt": "2026-12-26T07:57:22.246Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -40,13 +40,13 @@
       },
       "TikTok": {
         "url": "https://www.tiktok.com/@offscript_media/video/7721573026373946637",
-        "views": 21,
+        "views": 23,
         "comments": 0
       },
       "Instagram Reels": {
         "url": "https://www.instagram.com/reel/DhMXi8Th5Rd/",
-        "views": null,
-        "comments": null
+        "views": 118,
+        "comments": 0
       }
     },
     "commentCounts": {
@@ -60,7 +60,7 @@
       },
       "Instagram Reels": {
         "url": "https://www.instagram.com/reel/DhMXi8Th5Rd/",
-        "count": null
+        "count": 0
       }
     }
   },
@@ -179,8 +179,28 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T03:01:42.618Z",
+  "trendsCheckedAt": "2026-12-26T07:57:22.246Z",
   "trends": [
+    {
+      "id": "ghana-u20-afcon-venues-2026-12-25",
+      "title": "Ghana names three stadiums for the 2027 Under-20 Africa Cup of Nations",
+      "publisher": "GBC News",
+      "date": "2026-12-25",
+      "category": "Ghana & sports",
+      "url": "https://www.gbcghanaonline.com/news/ghana-confirms-baba-yara-accra-sports-and-essipong-stadiums-for-2027-u-20-afcon/2026/",
+      "summary": "Sports minister Kofi Adams named Accra Sports Stadium, Baba Yara Stadium in Kumasi, and Essipong Stadium in Sekondi-Takoradi. He said refurbishment is the plan for the Accra venue.",
+      "evidence": "GBC News and Modern Ghana reported the minister’s Sporty FM interview. No measured social virality."
+    },
+    {
+      "id": "iss-cooling-spacewalk-2026-12-25",
+      "title": "Astronauts begin space station cooling repair during Christmas Eve spacewalk",
+      "publisher": "Reuters",
+      "date": "2026-12-25",
+      "category": "Science & space",
+      "url": "https://www.reuters.com/science/astronauts-conduct-6-hour-spacewalk-bid-repair-critical-space-station-cooling-2026-12-25/",
+      "summary": "Two astronauts worked outside the International Space Station for more than six hours to prepare a failed cooling pump for replacement. A stuck clamp prevented them from completing the work. NASA reported that the crew was safe.",
+      "evidence": "Reuters reported the spacewalk and cited NASA on crew safety. Earlier reporting corroborated the cooling failure and repair plan. No measured social virality."
+    },
     {
       "id": "ukraine-holiday-truce-2026-12-25",
       "title": "Russia and Ukraine accuse each other of breaking Christmas ceasefire",
@@ -247,13 +267,13 @@
       "name": "YouTube Shorts",
       "connected": true,
       "published": 1,
-      "followers": 2,
+      "followers": 3,
       "followersLabel": "Subscribers",
-      "followersAsOf": "2026-12-21",
+      "followersAsOf": "2026-12-25",
       "postAnalyticsAvailable": false,
       "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
-      "followersSource": "Authorized vidIQ/YouTube connection",
-      "followersCheckedAt": "2026-12-21T16:58:52.578Z"
+      "followersSource": "Metricool account evolution",
+      "followersCheckedAt": "2026-12-26T07:57:22.246Z"
     },
     {
       "name": "TikTok",
@@ -261,11 +281,11 @@
       "published": 1,
       "followers": 0,
       "followersLabel": "Followers",
-      "followersAsOf": "2026-12-21",
+      "followersAsOf": "2026-12-23",
       "postAnalyticsAvailable": true,
       "url": "https://www.tiktok.com/@offscript_media/video/7721573026373946637",
-      "followersSource": "Public TikTok profile",
-      "followersCheckedAt": "2026-12-21T09:00:06.286Z"
+      "followersSource": "Metricool account evolution",
+      "followersCheckedAt": "2026-12-26T07:57:22.246Z"
     },
     {
       "name": "Instagram Reels",
@@ -273,16 +293,16 @@
       "published": 1,
       "followers": 33,
       "followersLabel": "Followers",
-      "followersAsOf": "2026-12-21",
-      "postAnalyticsAvailable": false,
+      "followersAsOf": "2026-12-24",
+      "postAnalyticsAvailable": true,
       "url": "https://www.instagram.com/reel/DhMXi8Th5Rd/",
-      "followersSource": "Public Instagram profile",
-      "followersCheckedAt": "2026-12-21T09:00:06.286Z"
+      "followersSource": "Metricool account evolution",
+      "followersCheckedAt": "2026-12-26T07:57:22.246Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-22T12:57:12.087Z",
+  "pagesCheckedAt": "2026-12-26T07:57:22.246Z",
   "upcoming": {
-    "checkedAt": "2026-12-22T12:57:12.087Z",
+    "checkedAt": "2026-12-26T07:57:22.246Z",
     "scheduledCount": 0,
     "nextAt": null
   },
