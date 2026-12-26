@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T11:57:10.513Z",
+  "updatedAt": "2026-12-26T12:57:08.338Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T11:57:10.513Z",
+    "checkedAt": "2026-12-26T12:57:08.338Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T11:57:10.513Z",
+  "trendsCheckedAt": "2026-12-26T12:57:08.338Z",
   "trends": [
+    {
+      "id": "afadzato-south-medical-outreach-2026-12-24",
+      "title": "Afadzato South brings free medical screening to residents",
+      "publisher": "Ghana News Agency",
+      "date": "2026-12-24",
+      "category": "Health & community",
+      "url": "https://gna.org.gh/2026/12/afadzato-south-assembly-offers-free-medical-screening-for-residents/",
+      "summary": "Ghana’s Afadzato South District Assembly held a free outreach clinic at Liati Datem Basic School. The district chief executive said the event helped address gaps in local access to medical staff and facilities.",
+      "evidence": "Ghana News Agency reported the event and interviewed the district chief executive. No measured social virality."
+    },
     {
       "id": "bears-lions-clinch-2026-12-25",
       "title": "Bears and Lions clinch playoff spots after Chicago’s Christmas win",
@@ -230,16 +240,6 @@
       "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0",
       "summary": "Russian strikes hit Kyiv after the 48-hour Christmas ceasefire expired. Ukrainian authorities reported one death, 13 hospitalisations and disruption to water supplies. Two more holiday pauses are planned.",
       "evidence": "AP and Reuters corroborated the timing and casualty figures, citing Ukrainian authorities. No measured social virality."
-    },
-    {
-      "id": "wembanyama-christmas-2026-12-25",
-      "title": "Wembanyama scores 41 as Spurs edge Knicks on Christmas",
-      "publisher": "NBA",
-      "date": "2026-12-25",
-      "category": "Sports",
-      "url": "https://www.nba.com/game/sas-vs-nyk-0022600010/blueprint",
-      "summary": "San Antonio beat New York 93–91 in a Christmas Day rematch of the 2026 NBA Finals. Victor Wembanyama led the Spurs with 41 points.",
-      "evidence": "The NBA game record and independent coverage agree on the score and point total. No measured social virality."
     },
     {
       "id": "ghana-decentralisation-2026-12-25",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T07:57:22.246Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T11:57:10.513Z",
+  "pagesCheckedAt": "2026-12-26T12:57:08.338Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T11:57:10.513Z",
+    "checkedAt": "2026-12-26T12:57:08.338Z",
     "scheduledCount": 0,
     "nextAt": null
   },
