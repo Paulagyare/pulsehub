@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T16:57:39.930Z",
+  "updatedAt": "2026-12-26T17:57:18.890Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T16:57:39.930Z",
+    "checkedAt": "2026-12-26T17:57:18.890Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T16:57:39.930Z",
+  "trendsCheckedAt": "2026-12-26T17:57:18.890Z",
   "trends": [
+    {
+      "id": "us-holiday-storm-travel-2026-12-26",
+      "title": "Holiday travel gets a break between U.S. storms",
+      "publisher": "Associated Press",
+      "date": "2026-12-26",
+      "category": "U.S. weather & travel",
+      "url": "https://apnews.com/article/629c52aedba8488833bcb722da8a9239",
+      "summary": "Storms disrupted Christmas travel, and forecasters expected a quieter weekend before another round of weather reached parts of the East and West coasts early in the week.",
+      "evidence": "Reported news based on weather advisories and forecast updates. CBS News also reported on the earlier disruptions. No measured viral data."
+    },
     {
       "id": "ukraine-holiday-truce-2026-12-25",
       "title": "Missiles hit Kyiv after the Christmas truce ends",
@@ -200,16 +210,6 @@
       "url": "https://www.afp.com/fr/node/3859633",
       "summary": "Astronauts are scheduled to continue replacing a failed cooling pump on Sunday, following work that started on Christmas Eve. NASA reported that the station’s other external cooling loop was operating normally.",
       "evidence": "Reported news based on NASA’s update. SpacePolicyOnline also reports the revised schedule. No measured viral data."
-    },
-    {
-      "id": "un-somalia-au-mission-renewal-2026-12-24",
-      "title": "UN extends African Union mission in Somalia for another year",
-      "publisher": "Associated Press",
-      "date": "2026-12-24",
-      "category": "World news",
-      "url": "https://apnews.com/article/213804d14b1802d7a07b27e317953207",
-      "summary": "The UN Security Council renewed authorization for the African Union mission in Somalia for another year. The extension gives Somalia more time to plan the handover of security responsibilities while long-term funding remains uncertain.",
-      "evidence": "Reported news corroborated by Ghana News Agency. No measured viral data."
     },
     {
       "id": "accra-christmas-deliveries-2026-12-26",
@@ -279,11 +279,11 @@
       "published": 1,
       "followers": 3,
       "followersLabel": "Subscribers",
-      "followersAsOf": "2026-12-25",
+      "followersAsOf": "2026-12-26",
       "postAnalyticsAvailable": false,
       "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
       "followersSource": "Metricool account evolution",
-      "followersCheckedAt": "2026-12-26T07:57:22.246Z"
+      "followersCheckedAt": "2026-12-26T17:57:18.890Z"
     },
     {
       "name": "TikTok",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T07:57:22.246Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T16:57:39.930Z",
+  "pagesCheckedAt": "2026-12-26T17:57:18.890Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T16:57:39.930Z",
+    "checkedAt": "2026-12-26T17:57:18.890Z",
     "scheduledCount": 0,
     "nextAt": null
   },
