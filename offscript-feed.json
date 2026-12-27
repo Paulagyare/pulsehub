@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T14:57:43.000Z",
+  "updatedAt": "2026-12-27T15:57:35.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T14:57:43.000Z",
+    "checkedAt": "2026-12-27T15:57:35.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T14:57:43.000Z",
+  "trendsCheckedAt": "2026-12-27T15:57:35.000Z",
   "trends": [
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -219,7 +219,7 @@
       "category": "Science & space",
       "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
       "summary": "NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk began a second spacewalk to continue replacing a failed pump on one of the station’s two external cooling loops.",
-      "evidence": "NASA mission update confirms the start. Reuters independently covered the first repair attempt and the need for follow-up work. No measured viral data."
+      "evidence": "NASA confirmed the start of the second spacewalk. Euronews independently reported the astronauts were outside the station continuing work on the pump. No measured viral data used."
     },
     {
       "id": "dakota-38-memorial-run-2026-12-26",
@@ -263,13 +263,13 @@
     },
     {
       "id": "us-holiday-storm-travel-2026-12-26",
-      "title": "Holiday travel gets a break between U.S. storms",
+      "title": "Coastal storm forecast to renew U.S. holiday travel disruptions",
       "publisher": "Associated Press",
       "date": "2026-12-26",
       "category": "U.S. weather & travel",
       "url": "https://apnews.com/article/629c52aedba8488833bcb722da8a9239",
-      "summary": "Storms disrupted Christmas travel, and forecasters expected a quieter weekend before another round of weather reached parts of the East and West coasts early in the week.",
-      "evidence": "Reported news based on weather advisories and forecast updates. CBS News also reported on the earlier disruptions. No measured viral data."
+      "summary": "After a lull between storms, forecasters expect rain and strong winds in parts of the Northeast from late Sunday into Monday. Saturated ground raises the risk of renewed flooding in some areas.",
+      "evidence": "AP reporting corroborated by the National Weather Service’s New York-area forecast. Conditions described are forecast. No measured viral data."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T14:57:43.000Z",
+  "pagesCheckedAt": "2026-12-27T15:57:35.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T14:57:43.000Z",
+    "checkedAt": "2026-12-27T15:57:35.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
