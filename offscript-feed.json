@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:57:30.729Z",
+  "updatedAt": "2026-12-27T09:57:20.258Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T08:57:30.729Z",
+    "checkedAt": "2026-12-27T09:57:20.258Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T08:57:30.729Z",
+  "trendsCheckedAt": "2026-12-27T09:57:20.258Z",
   "trends": [
+    {
+      "id": "ukraine-robot-civilian-evacuation-2026-12-26",
+      "title": "Ground robot helps evacuate four civilians from a Ukrainian village",
+      "publisher": "Associated Press",
+      "date": "2026-12-26",
+      "category": "Human interest",
+      "url": "https://apnews.com/article/b2e6060ae007352edc6ad246608eb213",
+      "summary": "Four civilians left a village in Ukraine’s Kharkiv region on Christmas Eve with the help of a remotely operated ground vehicle. Associated Press journalists observed the evacuation and met the residents after they arrived.",
+      "evidence": "Firsthand reporting by Associated Press journalists who witnessed the evacuation. No measured viral data."
+    },
     {
       "id": "sudan-border-us-diplomacy-2026-12-26",
       "title": "U.S. calls for an end to fighting near Sudan’s border with Ethiopia",
@@ -200,16 +210,6 @@
       "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
       "summary": "NASA cleared Anil Menon and Joshua Kutryk to resume work on a failed cooling pump on December 27. They plan to remove the faulty pump and will install the spare during the outing if time allows.",
       "evidence": "NASA mission update. AFP separately reported the revised date and repair plan. No measured viral data."
-    },
-    {
-      "id": "greater-accra-female-farmer-award-2026-12-27",
-      "title": "Greater Accra recognizes Roseline Delali Ashigbui with regional farming award",
-      "publisher": "Ghana News Agency",
-      "date": "2026-12-27",
-      "category": "Human interest",
-      "url": "https://gna.org.gh/2026/12/ms-roseline-delali-ashigbui-wins-greater-accras-best-female-farmer-award-2/",
-      "summary": "Roseline Delali Ashigbui received Greater Accra’s Best Female Farmer award at Ghana’s 42nd National Farmers’ Day celebration. The regional award recognized her work in agribusiness and efforts to expand opportunities for women in agriculture.",
-      "evidence": "Original reporting by Ghana News Agency on the regional award. No measured viral data."
     },
     {
       "id": "northwestern-virginia-pinstripe-bowl-2026-12-26",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T08:57:30.729Z",
+  "pagesCheckedAt": "2026-12-27T09:57:20.258Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T08:57:30.729Z",
+    "checkedAt": "2026-12-27T09:57:20.258Z",
     "scheduledCount": 0,
     "nextAt": null
   },
