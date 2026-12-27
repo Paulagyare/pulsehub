@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T11:57:39.818Z",
+  "updatedAt": "2026-12-27T12:57:20.721Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T11:57:39.818Z",
+    "checkedAt": "2026-12-27T12:57:20.721Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T11:57:39.818Z",
+  "trendsCheckedAt": "2026-12-27T12:57:20.721Z",
   "trends": [
+    {
+      "id": "south-sudan-warrap-evacuation-crash-2026-12-26",
+      "title": "South Sudan says 15 died in Christmas Day evacuation flight crash",
+      "publisher": "Associated Press",
+      "date": "2026-12-26",
+      "category": "Africa news",
+      "url": "https://apnews.com/article/8d81d097a5812f5a2069399f34bc0d43",
+      "summary": "South Sudan’s military said a helicopter carrying wounded servicemen and civilians crashed in Warrap State on Christmas Day, killing everyone aboard. The UN peacekeeping mission sent a helicopter to recover the victims’ remains.",
+      "evidence": "Reported news. Eye Radio and Radio Tamazuj separately reported the military’s account and the UN recovery response. No measured viral data."
+    },
     {
       "id": "vision-kotoko-boxing-day-2026-12-26",
       "title": "Vision FC beats Asante Kotoko 3–0 on Boxing Day",
@@ -200,16 +210,6 @@
       "url": "https://apnews.com/article/b2e6060ae007352edc6ad246608eb213",
       "summary": "Four civilians left a village in Ukraine’s Kharkiv region on Christmas Eve with the help of a remotely operated ground vehicle. Associated Press journalists observed the evacuation and met the residents after they arrived.",
       "evidence": "Firsthand reporting by Associated Press journalists who witnessed the evacuation. No measured viral data."
-    },
-    {
-      "id": "sudan-border-us-diplomacy-2026-12-26",
-      "title": "U.S. calls for an end to fighting near Sudan’s border with Ethiopia",
-      "publisher": "Sudan Tribune",
-      "date": "2026-12-26",
-      "category": "Africa news",
-      "url": "https://sudantribune.com/article/322773",
-      "summary": "The U.S. called for an immediate end to fighting and urged Sudan’s neighbors to stop providing material support to the warring parties. Ethiopia denied supporting the Rapid Support Forces after clashes near the border.",
-      "evidence": "Sudan Tribune and Anadolu reported the U.S. statement. Reuters separately reported Ethiopia’s denial. No measured viral data."
     },
     {
       "id": "iss-cooling-spacewalk-2026-12-25",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T11:57:39.818Z",
+  "pagesCheckedAt": "2026-12-27T12:57:20.721Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T11:57:39.818Z",
+    "checkedAt": "2026-12-27T12:57:20.721Z",
     "scheduledCount": 0,
     "nextAt": null
   },
