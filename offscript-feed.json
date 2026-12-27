@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:57:30.000Z",
+  "updatedAt": "2026-12-27T23:57:26.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T22:57:30.000Z",
+    "checkedAt": "2026-12-27T23:57:26.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T22:57:30.000Z",
+  "trendsCheckedAt": "2026-12-27T23:57:26.000Z",
   "trends": [
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -232,14 +232,14 @@
       "evidence": "AP and AFP separately reported the rescue and casualty figures attributed to Ecuador’s emergency service. No measured viral data."
     },
     {
-      "id": "sk-hynix-hbm4e-production-2026-12-27",
-      "title": "SK hynix starts producing next-generation memory for AI chips",
-      "publisher": "Reuters",
-      "date": "2026-12-27",
-      "category": "Technology & business",
-      "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
-      "summary": "SK Hynix said it began making eight-layer HBM4E memory for AI processors. The early production run will give customers units to test against their requirements. The company gave no date for customer shipments.",
-      "evidence": "Reuters and Yonhap separately reported the manufacturer's announcement. No measured viral data."
+      "id": "ghana-ai-centre-rural-4g-2026-12-26",
+      "title": "Ghana outlines plans for a national AI centre and rural 4G",
+      "publisher": "Graphic Online",
+      "date": "2026-12-26",
+      "category": "Ghana & technology",
+      "url": "https://www.graphic.com.gh/news/general-news/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson.html",
+      "summary": "Finance Minister Cassiel Ato Forson outlined plans to upgrade designated rural 2G networks to 4G and give businesses, students and researchers access to shared AI computing resources.",
+      "evidence": "Graphic Online reported the minister’s explanation. The Finance Ministry’s published New Economy programme corroborates the planned centre and rural network upgrades. No measured viral data."
     },
     {
       "id": "ghana-sissala-grain-market-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T22:57:30.000Z",
+  "pagesCheckedAt": "2026-12-27T23:57:26.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T22:57:30.000Z",
+    "checkedAt": "2026-12-27T23:57:26.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
