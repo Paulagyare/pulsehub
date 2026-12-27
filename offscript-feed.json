@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:57:20.721Z",
+  "updatedAt": "2026-12-27T13:58:36.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T12:57:20.721Z",
+    "checkedAt": "2026-12-27T13:58:36.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T12:57:20.721Z",
+  "trendsCheckedAt": "2026-12-27T13:58:36.000Z",
   "trends": [
     {
-      "id": "south-sudan-warrap-evacuation-crash-2026-12-26",
-      "title": "South Sudan says 15 died in Christmas Day evacuation flight crash",
-      "publisher": "Associated Press",
-      "date": "2026-12-26",
-      "category": "Africa news",
-      "url": "https://apnews.com/article/8d81d097a5812f5a2069399f34bc0d43",
-      "summary": "South Sudan’s military said a helicopter carrying wounded servicemen and civilians crashed in Warrap State on Christmas Day, killing everyone aboard. The UN peacekeeping mission sent a helicopter to recover the victims’ remains.",
-      "evidence": "Reported news. Eye Radio and Radio Tamazuj separately reported the military’s account and the UN recovery response. No measured viral data."
+      "id": "dr-congo-ebola-update-2026-12-27",
+      "title": "DR Congo reports more than 14,000 confirmed Ebola cases",
+      "publisher": "Reuters",
+      "date": "2026-12-27",
+      "category": "Africa & public health",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/",
+      "summary": "The Democratic Republic of Congo’s Sunday update put confirmed cases at 14,001 across eight provinces. The figures describe the cumulative outbreak toll.",
+      "evidence": "Reuters cites Sunday government data. Anadolu separately reported the preceding day’s Africa CDC figures, which were just under 14,000 confirmed cases. No measured viral data."
     },
     {
       "id": "vision-kotoko-boxing-day-2026-12-26",
@@ -213,13 +213,13 @@
     },
     {
       "id": "iss-cooling-spacewalk-2026-12-25",
-      "title": "NASA clears astronauts for a second ISS cooling-system spacewalk",
+      "title": "Astronauts begin second spacewalk to repair ISS cooling system",
       "publisher": "NASA",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "category": "Science & space",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
-      "summary": "NASA cleared Anil Menon and Joshua Kutryk to resume work on the ISS cooling system on December 27. The outing is scheduled for 7:30 a.m. EST. The astronauts plan to remove the faulty pump and install the spare if time allows.",
-      "evidence": "NASA mission update. AFP separately reported the revised date and repair plan. No measured viral data."
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+      "summary": "NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk began a second spacewalk to continue replacing a failed pump on one of the station’s two external cooling loops.",
+      "evidence": "NASA mission update confirms the start. Reuters independently covered the first repair attempt and the need for follow-up work. No measured viral data."
     },
     {
       "id": "ai-medical-chatbot-reliability-study-2026-12-26",
@@ -242,14 +242,14 @@
       "evidence": "Reported news based on SK hynix’s announcement, also covered by Reuters. No measured viral data."
     },
     {
-      "id": "ghana-utility-tariffs-january-2027",
-      "title": "Ghana’s electricity and water tariffs rise January 1",
-      "publisher": "Ghana News Agency",
-      "date": "2026-12-24",
+      "id": "ghana-sissala-grain-market-2026-12-27",
+      "title": "Sissala farmers call for a shared grain market",
+      "publisher": "MyJoyOnline",
+      "date": "2026-12-27",
       "category": "Ghana & business",
-      "url": "https://gna.org.gh/2026/12/keta-residents-unhappy-with-new-utility-tariffs/",
-      "summary": "Ghana’s utility regulator approved increases of 3.80% for electricity and 2.35% for water for the first quarter of 2027. Residents interviewed in Keta described how higher utility costs could affect household budgets and the cost of preserving fish.",
-      "evidence": "Reported news. The Public Utilities Regulatory Commission’s tariff decision confirms both increases and their effective date. No measured viral data."
+      "url": "https://www.myjoyonline.com/maize-price-crashes-from-gh%C2%A2600-to-gh%C2%A2180-as-sissala-farmers-demand-grains-board/",
+      "summary": "Growers and youth leaders meeting in Tumu called for a local grains board and a shared market after farmers reported that lower maize prices made it harder to recover production costs.",
+      "evidence": "Reported news from the Tumu congress. Ghana Guardian also reported the proposal. No measured viral data."
     },
     {
       "id": "stonebwoy-bhimfest-accra-2026-12-26",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T12:57:20.721Z",
+  "pagesCheckedAt": "2026-12-27T13:58:36.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T12:57:20.721Z",
+    "checkedAt": "2026-12-27T13:58:36.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
