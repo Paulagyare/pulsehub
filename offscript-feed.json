@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T03:57:52.388Z",
+  "updatedAt": "2026-12-27T04:57:11.372Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T03:57:52.388Z",
+    "checkedAt": "2026-12-27T04:57:11.372Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T03:57:52.388Z",
+  "trendsCheckedAt": "2026-12-27T04:57:11.372Z",
   "trends": [
+    {
+      "id": "nigeria-bauchi-christmas-crowd-crush-2026-12-26",
+      "title": "Nigeria’s Bauchi State declares three days of mourning after crowd crush",
+      "publisher": "Channels Television",
+      "date": "2026-12-26",
+      "category": "Africa news",
+      "url": "https://www.channelstv.com/2026/12/26/bauchi-stampede-gov-mohammed-declares-three-days-of-mourning-orders-probe/",
+      "summary": "Bauchi State’s governor announced three days of mourning and ordered an inquiry after at least 20 people died at a gathering at Government House. The state suspended the annual Christmas event pending further notice.",
+      "evidence": "Local reporting based on the governor’s announcement. Punch corroborated the mourning period and inquiry, and Reuters separately reported the governor’s death toll. No measured viral data."
+    },
     {
       "id": "northwestern-virginia-pinstripe-bowl-2026-12-26",
       "title": "Northwestern holds off Virginia to win the Pinstripe Bowl",
@@ -230,16 +240,6 @@
       "url": "https://gna.org.gh/2026/12/concert-review-11-years-of-bhimfest-stonebwoy-delivers-another-masterclass/",
       "summary": "Stonebwoy’s Christmas Eve concert at the University of Ghana Sports Stadium used a central stage so fans could watch from different sides. Other Ghanaian performers joined the festival’s 11th edition.",
       "evidence": "Ghana News Agency concert coverage. The festival organizer and Graphic Online corroborate the date and venue. No measured viral data."
-    },
-    {
-      "id": "nigeria-bauchi-christmas-crowd-crush-2026-12-26",
-      "title": "Deadly crowd crush at Christmas event in Nigeria’s Bauchi State",
-      "publisher": "Reuters",
-      "date": "2026-12-26",
-      "category": "Africa news",
-      "url": "https://www.reuters.com/world/africa/christmas-crowd-crush-kills-least-20-northern-nigeria-governor-says-2026-12-26/",
-      "summary": "Bauchi’s governor said at least 20 people died at a Christmas gathering on Saturday. Police are investigating. A separate crowd crush in Calabar killed 19 people the previous day.",
-      "evidence": "Reported news from Reuters, corroborated by Associated Press reporting carried by CBS News. No measured viral data."
     },
     {
       "id": "us-holiday-storm-travel-2026-12-26",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T03:57:52.388Z",
+  "pagesCheckedAt": "2026-12-27T04:57:11.372Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T03:57:52.388Z",
+    "checkedAt": "2026-12-27T04:57:11.372Z",
     "scheduledCount": 0,
     "nextAt": null
   },
