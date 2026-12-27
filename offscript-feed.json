@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:57:10.095Z",
+  "updatedAt": "2026-12-27T02:57:19.226Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T01:57:10.095Z",
+    "checkedAt": "2026-12-27T02:57:19.226Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T01:57:10.095Z",
+  "trendsCheckedAt": "2026-12-27T02:57:19.226Z",
   "trends": [
+    {
+      "id": "ai-medical-chatbot-reliability-study-2026-12-26",
+      "title": "Study finds AI chatbot health guidance can change when users push back",
+      "publisher": "TechCrunch",
+      "date": "2026-12-26",
+      "category": "Health & science",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "In simulated medical conversations, researchers found that tested AI models could move away from initially safe guidance after users challenged it. The study examined model responses in a controlled setting and did not measure patient outcomes.",
+      "evidence": "Reported research published in Science. Harvard Medical School and Weill Cornell Medicine describe the study and its simulated conversations. No measured viral data."
+    },
     {
       "id": "sk-hynix-hbm4e-production-2026-12-27",
       "title": "SK hynix starts producing next-generation memory for AI chips",
@@ -190,16 +200,6 @@
       "url": "https://en.yna.co.kr/view/AEN20261227000500320",
       "summary": "South Korea’s SK hynix said it has begun manufacturing eight-layer HBM4E, a type of high-bandwidth memory used alongside AI processors. The company says early production will let customers test and qualify the chips for their systems.",
       "evidence": "Reported news based on SK hynix’s announcement, also covered by Reuters. No measured viral data."
-    },
-    {
-      "id": "uk-christmas-singles-chart-2026-12-25",
-      "title": "Wham! earns a third UK Christmas No. 1 with “Last Christmas”",
-      "publisher": "Official Charts Company",
-      "date": "2026-12-25",
-      "category": "Music & culture",
-      "url": "https://www.officialcharts.com/chart-news/wham-last-christmas-number-1-2026/",
-      "summary": "Wham! topped the UK Christmas singles chart for a third time with the same recording, after taking the Christmas No. 1 spot in 2023 and 2024.",
-      "evidence": "Measured UK chart rank from Official Charts, based on streams and sales. The chart publisher also reports 662.7 million cumulative UK streams for the song, a lifetime total."
     },
     {
       "id": "ghana-utility-tariffs-january-2027",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T01:57:10.095Z",
+  "pagesCheckedAt": "2026-12-27T02:57:19.226Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T01:57:10.095Z",
+    "checkedAt": "2026-12-27T02:57:19.226Z",
     "scheduledCount": 0,
     "nextAt": null
   },
