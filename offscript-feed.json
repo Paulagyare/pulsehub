@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T04:57:11.372Z",
+  "updatedAt": "2026-12-27T05:57:16.209Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T04:57:11.372Z",
+    "checkedAt": "2026-12-27T05:57:16.209Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T04:57:11.372Z",
+  "trendsCheckedAt": "2026-12-27T05:57:16.209Z",
   "trends": [
+    {
+      "id": "kashmir-snowfall-travel-2026-12-26",
+      "title": "Heavy snowfall disrupts flights and roads in Kashmir",
+      "publisher": "Reuters",
+      "date": "2026-12-26",
+      "category": "World news",
+      "url": "https://www.reuters.com/world/india/avalanche-falling-boulder-kill-seven-indian-kashmir-after-heavy-snowfall-2026-12-26/",
+      "summary": "Srinagar Airport said airlines suspended Saturday flights during heavy snowfall. Road crews worked to restore access, and authorities warned of avalanche risk in higher areas.",
+      "evidence": "Reported news. The Indian Express corroborated the flight suspensions, and Greater Kashmir reported road restrictions and avalanche warnings. No measured viral data."
+    },
     {
       "id": "nigeria-bauchi-christmas-crowd-crush-2026-12-26",
       "title": "Nigeria’s Bauchi State declares three days of mourning after crowd crush",
@@ -252,16 +262,6 @@
       "evidence": "Reported news based on weather advisories and forecast updates. CBS News also reported on the earlier disruptions. No measured viral data."
     },
     {
-      "id": "ukraine-holiday-truce-2026-12-25",
-      "title": "Missiles hit Kyiv after the Christmas truce ends",
-      "publisher": "Associated Press",
-      "date": "2026-12-26",
-      "category": "World news",
-      "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0",
-      "summary": "Russia resumed missile attacks on Kyiv after the Christmas pause expired. Local officials reported at least one death.",
-      "evidence": "Reported news corroborated by AFP and The Kyiv Independent. No measured viral data."
-    },
-    {
       "id": "iss-cooling-spacewalk-2026-12-25",
       "title": "NASA moves second spacewalk for ISS cooling repair to December 27",
       "publisher": "Agence France-Presse",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T04:57:11.372Z",
+  "pagesCheckedAt": "2026-12-27T05:57:16.209Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T04:57:11.372Z",
+    "checkedAt": "2026-12-27T05:57:16.209Z",
     "scheduledCount": 0,
     "nextAt": null
   },
