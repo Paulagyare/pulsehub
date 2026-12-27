@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T23:57:20.029Z",
+  "updatedAt": "2026-12-27T00:57:29.401Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-26T23:57:20.029Z",
+    "checkedAt": "2026-12-27T00:57:29.401Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-26T23:57:20.029Z",
+  "trendsCheckedAt": "2026-12-27T00:57:29.401Z",
   "trends": [
+    {
+      "id": "fcc-dji-rebranded-gear-2026-12-24",
+      "title": "FCC targets U.S. sales and imports of rebranded DJI gear",
+      "publisher": "The Verge",
+      "date": "2026-12-24",
+      "category": "Technology & trade",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "summary": "The FCC announced restrictions on importing and marketing covered products from nine companies it identified as selling rebranded DJI equipment. The decision reaches previously authorized products, including certain cameras and drones.",
+      "evidence": "Reported news based on FCC notice DA-26-1374. CineD independently reported the decision’s impact on Xtra cameras and Skyrover drones. No measured viral data."
+    },
     {
       "id": "uk-christmas-singles-chart-2026-12-25",
       "title": "Wham! earns a third UK Christmas No. 1 with “Last Christmas”",
@@ -260,16 +270,6 @@
       "url": "https://www.afp.com/fr/node/3859633",
       "summary": "Astronauts are scheduled to continue replacing a failed cooling pump on Sunday, following work that started on Christmas Eve. NASA reported that the station’s other external cooling loop was operating normally.",
       "evidence": "Reported news based on NASA’s update. SpacePolicyOnline also reports the revised schedule. No measured viral data."
-    },
-    {
-      "id": "us-chip-bill-signing-intent-2026-12-25",
-      "title": "Trump says he will sign bill tightening AI chip export controls",
-      "publisher": "Reuters",
-      "date": "2026-12-25",
-      "category": "Technology & trade",
-      "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
-      "summary": "President Donald Trump said on Christmas Eve that he would sign legislation tightening China’s access to advanced U.S. AI chips after Congress approved it.",
-      "evidence": "Reuters reported Trump’s comments to NBC News. Signing was unconfirmed in that report. No measured social virality."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-26T23:57:20.029Z",
+  "pagesCheckedAt": "2026-12-27T00:57:29.401Z",
   "upcoming": {
-    "checkedAt": "2026-12-26T23:57:20.029Z",
+    "checkedAt": "2026-12-27T00:57:29.401Z",
     "scheduledCount": 0,
     "nextAt": null
   },
