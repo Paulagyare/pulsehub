@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:57:29.401Z",
+  "updatedAt": "2026-12-27T01:57:10.095Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T00:57:29.401Z",
+    "checkedAt": "2026-12-27T01:57:10.095Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T00:57:29.401Z",
+  "trendsCheckedAt": "2026-12-27T01:57:10.095Z",
   "trends": [
     {
-      "id": "fcc-dji-rebranded-gear-2026-12-24",
-      "title": "FCC targets U.S. sales and imports of rebranded DJI gear",
-      "publisher": "The Verge",
-      "date": "2026-12-24",
-      "category": "Technology & trade",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "summary": "The FCC announced restrictions on importing and marketing covered products from nine companies it identified as selling rebranded DJI equipment. The decision reaches previously authorized products, including certain cameras and drones.",
-      "evidence": "Reported news based on FCC notice DA-26-1374. CineD independently reported the decision’s impact on Xtra cameras and Skyrover drones. No measured viral data."
+      "id": "sk-hynix-hbm4e-production-2026-12-27",
+      "title": "SK hynix starts producing next-generation memory for AI chips",
+      "publisher": "Yonhap News Agency",
+      "date": "2026-12-27",
+      "category": "Technology & business",
+      "url": "https://en.yna.co.kr/view/AEN20261227000500320",
+      "summary": "South Korea’s SK hynix said it has begun manufacturing eight-layer HBM4E, a type of high-bandwidth memory used alongside AI processors. The company says early production will let customers test and qualify the chips for their systems.",
+      "evidence": "Reported news based on SK hynix’s announcement, also covered by Reuters. No measured viral data."
     },
     {
       "id": "uk-christmas-singles-chart-2026-12-25",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T00:57:29.401Z",
+  "pagesCheckedAt": "2026-12-27T01:57:10.095Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T00:57:29.401Z",
+    "checkedAt": "2026-12-27T01:57:10.095Z",
     "scheduledCount": 0,
     "nextAt": null
   },
