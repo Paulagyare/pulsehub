@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T06:57:31.452Z",
+  "updatedAt": "2026-12-27T07:57:14.467Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T06:57:31.452Z",
+    "checkedAt": "2026-12-27T07:57:14.467Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T06:57:31.452Z",
+  "trendsCheckedAt": "2026-12-27T07:57:14.467Z",
   "trends": [
+    {
+      "id": "iss-cooling-spacewalk-2026-12-25",
+      "title": "NASA clears astronauts for a second ISS cooling-system spacewalk",
+      "publisher": "NASA",
+      "date": "2026-12-26",
+      "category": "Science & space",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
+      "summary": "NASA cleared Anil Menon and Joshua Kutryk to resume work on a failed cooling pump on December 27. They plan to remove the faulty pump and will install the spare during the outing if time allows.",
+      "evidence": "NASA mission update. AFP separately reported the revised date and repair plan. No measured viral data."
+    },
     {
       "id": "greater-accra-female-farmer-award-2026-12-27",
       "title": "Greater Accra recognizes Roseline Delali Ashigbui with regional farming award",
@@ -260,16 +270,6 @@
       "url": "https://apnews.com/article/629c52aedba8488833bcb722da8a9239",
       "summary": "Storms disrupted Christmas travel, and forecasters expected a quieter weekend before another round of weather reached parts of the East and West coasts early in the week.",
       "evidence": "Reported news based on weather advisories and forecast updates. CBS News also reported on the earlier disruptions. No measured viral data."
-    },
-    {
-      "id": "iss-cooling-spacewalk-2026-12-25",
-      "title": "NASA moves second spacewalk for ISS cooling repair to December 27",
-      "publisher": "Agence France-Presse",
-      "date": "2026-12-26",
-      "category": "Science & space",
-      "url": "https://www.afp.com/fr/node/3859633",
-      "summary": "Astronauts are scheduled to continue replacing a failed cooling pump on Sunday, following work that started on Christmas Eve. NASA reported that the station’s other external cooling loop was operating normally.",
-      "evidence": "Reported news based on NASA’s update. SpacePolicyOnline also reports the revised schedule. No measured viral data."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T06:57:31.452Z",
+  "pagesCheckedAt": "2026-12-27T07:57:14.467Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T06:57:31.452Z",
+    "checkedAt": "2026-12-27T07:57:14.467Z",
     "scheduledCount": 0,
     "nextAt": null
   },
