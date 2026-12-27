@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T17:57:18.000Z",
+  "updatedAt": "2026-12-27T18:57:41.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T17:57:18.000Z",
+    "checkedAt": "2026-12-27T18:57:41.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T17:57:18.000Z",
+  "trendsCheckedAt": "2026-12-27T18:57:41.000Z",
   "trends": [
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -222,14 +222,14 @@
       "evidence": "NASA confirmed the start of the second spacewalk. Euronews independently reported the astronauts were outside the station continuing work on the pump. No measured viral data used."
     },
     {
-      "id": "brazil-porto-belo-retirement-home-fire-2026-12-26",
-      "title": "Deadly retirement home fire prompts calls for inspections in Brazil",
-      "publisher": "Reuters",
-      "date": "2026-12-26",
+      "id": "ecuador-esmeraldas-boat-capsizes-2026-12-27",
+      "title": "Boat capsizes off Ecuador’s flood-hit coast",
+      "publisher": "Associated Press",
+      "date": "2026-12-27",
       "category": "World & public safety",
-      "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/",
-      "summary": "Authorities reported at least 14 deaths after a fire at a retirement home in Porto Belo. The president called for inspections of care homes across Brazil as state authorities investigated the cause.",
-      "evidence": "Reuters and Associated Press separately reported the death toll and the official response. No measured viral data."
+      "url": "https://apnews.com/article/138c48e208b6eb7d3f000722a7a5308c",
+      "summary": "Ecuadorian authorities reported at least six deaths and three people missing after a boat capsized off Esmeraldas. Emergency officials told AP the passengers traveled by sea because floods and landslides had closed coastal roads.",
+      "evidence": "AP and AFP separately reported the rescue and casualty figures attributed to Ecuador’s emergency service. No measured viral data."
     },
     {
       "id": "sk-hynix-hbm4e-production-2026-12-27",
@@ -279,11 +279,11 @@
       "published": 1,
       "followers": 3,
       "followersLabel": "Subscribers",
-      "followersAsOf": "2026-12-26",
+      "followersAsOf": "2026-12-27",
       "postAnalyticsAvailable": false,
       "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
       "followersSource": "Metricool account evolution",
-      "followersCheckedAt": "2026-12-26T17:57:18.890Z"
+      "followersCheckedAt": "2026-12-27T18:57:41.000Z"
     },
     {
       "name": "TikTok",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T17:57:18.000Z",
+  "pagesCheckedAt": "2026-12-27T18:57:41.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T17:57:18.000Z",
+    "checkedAt": "2026-12-27T18:57:41.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
