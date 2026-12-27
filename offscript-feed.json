@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T13:58:36.000Z",
+  "updatedAt": "2026-12-27T14:57:43.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T13:58:36.000Z",
+    "checkedAt": "2026-12-27T14:57:43.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T13:58:36.000Z",
+  "trendsCheckedAt": "2026-12-27T14:57:43.000Z",
   "trends": [
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -202,14 +202,14 @@
       "evidence": "Official league match report. The Ghana Football Association also confirmed the result and scorers. No measured viral data."
     },
     {
-      "id": "ukraine-robot-civilian-evacuation-2026-12-26",
-      "title": "Ground robot helps evacuate four civilians from a Ukrainian village",
+      "id": "ukraine-attacks-after-christmas-truce-2026-12-27",
+      "title": "Russian strikes resume across Ukraine after Christmas truce",
       "publisher": "Associated Press",
-      "date": "2026-12-26",
-      "category": "Human interest",
-      "url": "https://apnews.com/article/b2e6060ae007352edc6ad246608eb213",
-      "summary": "Four civilians left a village in Ukraine’s Kharkiv region on Christmas Eve with the help of a remotely operated ground vehicle. Associated Press journalists observed the evacuation and met the residents after they arrived.",
-      "evidence": "Firsthand reporting by Associated Press journalists who witnessed the evacuation. No measured viral data."
+      "date": "2026-12-27",
+      "category": "World news",
+      "url": "https://apnews.com/article/9fd306598d2b106ded121d8a7ce0b11c",
+      "summary": "Ukrainian officials reported deadly attacks in several regions after the Christmas pause ended. The strikes came ahead of further planned holiday pauses.",
+      "evidence": "AP reports statements from regional officials. Reuters independently reported renewed strikes on Kyiv after the truce. No measured viral data."
     },
     {
       "id": "iss-cooling-spacewalk-2026-12-25",
@@ -222,14 +222,14 @@
       "evidence": "NASA mission update confirms the start. Reuters independently covered the first repair attempt and the need for follow-up work. No measured viral data."
     },
     {
-      "id": "ai-medical-chatbot-reliability-study-2026-12-26",
-      "title": "Study finds AI chatbot health guidance can change when users push back",
-      "publisher": "TechCrunch",
+      "id": "dakota-38-memorial-run-2026-12-26",
+      "title": "Memorial runners honor the Dakota 38 in Minnesota",
+      "publisher": "Associated Press",
       "date": "2026-12-26",
-      "category": "Health & science",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "summary": "In simulated medical conversations, researchers found that tested AI models could move away from initially safe guidance after users challenged it. The study examined model responses in a controlled setting and did not measure patient outcomes.",
-      "evidence": "Reported research published in Science. Harvard Medical School and Weill Cornell Medicine describe the study and its simulated conversations. No measured viral data."
+      "category": "U.S. human interest",
+      "url": "https://apnews.com/article/ec925bea72643f417997dfcc51ea3107",
+      "summary": "Runners set out from Fort Snelling for Mankato to commemorate the 38 Dakota men executed there in 1862. Participants described how the relay connects younger generations with that history.",
+      "evidence": "AP interviewed participants. MPR News independently reported on the relay and its route. No measured viral data."
     },
     {
       "id": "sk-hynix-hbm4e-production-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T13:58:36.000Z",
+  "pagesCheckedAt": "2026-12-27T14:57:43.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T13:58:36.000Z",
+    "checkedAt": "2026-12-27T14:57:43.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
