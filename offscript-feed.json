@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T05:57:16.209Z",
+  "updatedAt": "2026-12-27T06:57:31.452Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T05:57:16.209Z",
+    "checkedAt": "2026-12-27T06:57:31.452Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T05:57:16.209Z",
+  "trendsCheckedAt": "2026-12-27T06:57:31.452Z",
   "trends": [
     {
-      "id": "kashmir-snowfall-travel-2026-12-26",
-      "title": "Heavy snowfall disrupts flights and roads in Kashmir",
-      "publisher": "Reuters",
-      "date": "2026-12-26",
-      "category": "World news",
-      "url": "https://www.reuters.com/world/india/avalanche-falling-boulder-kill-seven-indian-kashmir-after-heavy-snowfall-2026-12-26/",
-      "summary": "Srinagar Airport said airlines suspended Saturday flights during heavy snowfall. Road crews worked to restore access, and authorities warned of avalanche risk in higher areas.",
-      "evidence": "Reported news. The Indian Express corroborated the flight suspensions, and Greater Kashmir reported road restrictions and avalanche warnings. No measured viral data."
+      "id": "greater-accra-female-farmer-award-2026-12-27",
+      "title": "Greater Accra recognizes Roseline Delali Ashigbui with regional farming award",
+      "publisher": "Ghana News Agency",
+      "date": "2026-12-27",
+      "category": "Human interest",
+      "url": "https://gna.org.gh/2026/12/ms-roseline-delali-ashigbui-wins-greater-accras-best-female-farmer-award-2/",
+      "summary": "Roseline Delali Ashigbui received Greater Accra’s Best Female Farmer award at Ghana’s 42nd National Farmers’ Day celebration. The regional award recognized her work in agribusiness and efforts to expand opportunities for women in agriculture.",
+      "evidence": "Original reporting by Ghana News Agency on the regional award. No measured viral data."
     },
     {
       "id": "nigeria-bauchi-christmas-crowd-crush-2026-12-26",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T05:57:16.209Z",
+  "pagesCheckedAt": "2026-12-27T06:57:31.452Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T05:57:16.209Z",
+    "checkedAt": "2026-12-27T06:57:31.452Z",
     "scheduledCount": 0,
     "nextAt": null
   },
