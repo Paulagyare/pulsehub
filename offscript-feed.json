@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:57:41.000Z",
+  "updatedAt": "2026-12-27T19:57:20.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T18:57:41.000Z",
+    "checkedAt": "2026-12-27T19:57:20.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T18:57:41.000Z",
+  "trendsCheckedAt": "2026-12-27T19:57:20.000Z",
   "trends": [
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -192,14 +192,14 @@
       "evidence": "Reuters cites Sunday government data. Anadolu separately reported the preceding day’s Africa CDC figures, which were just under 14,000 confirmed cases. No measured viral data."
     },
     {
-      "id": "vision-kotoko-boxing-day-2026-12-26",
-      "title": "Vision FC beats Asante Kotoko 3–0 on Boxing Day",
-      "publisher": "Ghana Premier League",
-      "date": "2026-12-26",
+      "id": "medeama-bechem-united-2026-12-27",
+      "title": "Medeama beats Bechem United 1–0 to extend its winning streak",
+      "publisher": "MyJoyOnline",
+      "date": "2026-12-27",
       "category": "Ghana & sports",
-      "url": "https://gpl.com.gh/news/vision-fc-deliver-boxing-day-beating-to-asante-kotoko",
-      "summary": "Ruben Quaye scored twice after halftime at Accra Sports Stadium, and Abdul Rahman added a third in stoppage time. The victory extended Vision FC’s unbeaten run to three league matches.",
-      "evidence": "Official league match report. The Ghana Football Association also confirmed the result and scorers. No measured viral data."
+      "url": "https://www.myjoyonline.com/gpl-26-27-medeama-stretch-winning-run-after-bechem-win/",
+      "summary": "Ebenezer Adade scored the only goal before halftime as Ghana Premier League leaders Medeama won away at Bechem United. It was Medeama’s third straight league victory.",
+      "evidence": "MyJoyOnline, GHANAsoccernet and SportsWorldGhana separately reported the result and scorer. No measured viral data."
     },
     {
       "id": "ukraine-attacks-after-christmas-truce-2026-12-27",
@@ -213,13 +213,13 @@
     },
     {
       "id": "iss-cooling-spacewalk-2026-12-25",
-      "title": "Astronauts begin second spacewalk to repair ISS cooling system",
+      "title": "Astronauts install spare ISS cooling pump during second spacewalk",
       "publisher": "NASA",
       "date": "2026-12-27",
       "category": "Science & space",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
-      "summary": "NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk began a second spacewalk to continue replacing a failed pump on one of the station’s two external cooling loops.",
-      "evidence": "NASA confirmed the start of the second spacewalk. Euronews independently reported the astronauts were outside the station continuing work on the pump. No measured viral data used."
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+      "summary": "Anil Menon and Joshua Kutryk removed the failed pump and installed its replacement. The spare passed an initial motor test. NASA plans another spacewalk to reconnect four fluid lines before the cooling loop can return to service.",
+      "evidence": "NASA’s mission report confirms the installation and motor test. The Times separately reported the pump replacement and remaining work. No measured viral data."
     },
     {
       "id": "ecuador-esmeraldas-boat-capsizes-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T18:57:41.000Z",
+  "pagesCheckedAt": "2026-12-27T19:57:20.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T18:57:41.000Z",
+    "checkedAt": "2026-12-27T19:57:20.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
