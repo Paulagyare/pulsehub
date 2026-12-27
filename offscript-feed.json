@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:57:25.000Z",
+  "updatedAt": "2026-12-27T22:57:30.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T21:57:25.000Z",
+    "checkedAt": "2026-12-27T22:57:30.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T21:57:25.000Z",
+  "trendsCheckedAt": "2026-12-27T22:57:30.000Z",
   "trends": [
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -188,8 +188,8 @@
       "date": "2026-12-27",
       "category": "Africa & public health",
       "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-cases-top-14000-government-data-show-2026-12-27/",
-      "summary": "The Democratic Republic of Congo’s Sunday update put confirmed cases at 14,001 across eight provinces. The figures describe the cumulative outbreak toll.",
-      "evidence": "Reuters cites Sunday government data. Anadolu separately reported the preceding day’s Africa CDC figures, which were just under 14,000 confirmed cases. No measured viral data."
+      "summary": "The Democratic Republic of Congo’s health ministry reported 14,001 confirmed Ebola cases and 7,066 deaths since the outbreak was declared in May. The totals cover eight provinces.",
+      "evidence": "Reuters and Associated Press separately reported the same cumulative figures from the Congolese government’s Dec. 27 update. No measured viral data."
     },
     {
       "id": "medeama-bechem-united-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T21:57:25.000Z",
+  "pagesCheckedAt": "2026-12-27T22:57:30.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T21:57:25.000Z",
+    "checkedAt": "2026-12-27T22:57:30.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
