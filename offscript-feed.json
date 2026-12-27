@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T10:57:16.600Z",
+  "updatedAt": "2026-12-27T11:57:39.818Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T10:57:16.600Z",
+    "checkedAt": "2026-12-27T11:57:39.818Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T10:57:16.600Z",
+  "trendsCheckedAt": "2026-12-27T11:57:39.818Z",
   "trends": [
     {
       "id": "vision-kotoko-boxing-day-2026-12-26",
@@ -218,7 +218,7 @@
       "date": "2026-12-26",
       "category": "Science & space",
       "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
-      "summary": "NASA cleared Anil Menon and Joshua Kutryk to resume work on a failed cooling pump on December 27. They plan to remove the faulty pump and will install the spare during the outing if time allows.",
+      "summary": "NASA cleared Anil Menon and Joshua Kutryk to resume work on the ISS cooling system on December 27. The outing is scheduled for 7:30 a.m. EST. The astronauts plan to remove the faulty pump and install the spare if time allows.",
       "evidence": "NASA mission update. AFP separately reported the revised date and repair plan. No measured viral data."
     },
     {
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T10:57:16.600Z",
+  "pagesCheckedAt": "2026-12-27T11:57:39.818Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T10:57:16.600Z",
+    "checkedAt": "2026-12-27T11:57:39.818Z",
     "scheduledCount": 0,
     "nextAt": null
   },
