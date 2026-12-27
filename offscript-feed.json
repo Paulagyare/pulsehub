@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T02:57:19.226Z",
+  "updatedAt": "2026-12-27T03:57:52.388Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-27T02:57:19.226Z",
+    "checkedAt": "2026-12-27T03:57:52.388Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-27T02:57:19.226Z",
+  "trendsCheckedAt": "2026-12-27T03:57:52.388Z",
   "trends": [
+    {
+      "id": "northwestern-virginia-pinstripe-bowl-2026-12-26",
+      "title": "Northwestern holds off Virginia to win the Pinstripe Bowl",
+      "publisher": "Inside NU",
+      "date": "2026-12-26",
+      "category": "Sports",
+      "url": "https://www.insidenu.com/northwestern-football/76821/rapid-reaction-northwestern-secures-a-20-14-victory-over-virginia-in-the-pinstripe-bowl",
+      "summary": "Northwestern beat Virginia 20–14 at Yankee Stadium. A fourth-down pass breakup in the final minutes ended Virginia’s last scoring threat.",
+      "evidence": "Original game reporting from Inside NU. Associated Press coverage confirms the score and the late defensive stop. No measured viral data."
+    },
     {
       "id": "ai-medical-chatbot-reliability-study-2026-12-26",
       "title": "Study finds AI chatbot health guidance can change when users push back",
@@ -220,16 +230,6 @@
       "url": "https://gna.org.gh/2026/12/concert-review-11-years-of-bhimfest-stonebwoy-delivers-another-masterclass/",
       "summary": "Stonebwoy’s Christmas Eve concert at the University of Ghana Sports Stadium used a central stage so fans could watch from different sides. Other Ghanaian performers joined the festival’s 11th edition.",
       "evidence": "Ghana News Agency concert coverage. The festival organizer and Graphic Online corroborate the date and venue. No measured viral data."
-    },
-    {
-      "id": "brighton-fulham-boxing-day-2026-12-26",
-      "title": "Hinshelwood scores twice as Brighton beats Fulham 4–0",
-      "publisher": "Reuters",
-      "date": "2026-12-26",
-      "category": "Sports",
-      "url": "https://www.reuters.com/sports/soccer/ruthless-brighton-show-they-belong-top-after-4-0-win-over-fulham-2026-12-26/",
-      "summary": "Brighton won at Craven Cottage on Boxing Day. Jack Hinshelwood scored early in each half, and Babis Kostoulas and Yasin Ayari added the other goals.",
-      "evidence": "Reported match coverage corroborated by Brighton and Fulham’s official match reports. No measured viral data."
     },
     {
       "id": "nigeria-bauchi-christmas-crowd-crush-2026-12-26",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-27T02:57:19.226Z",
+  "pagesCheckedAt": "2026-12-27T03:57:52.388Z",
   "upcoming": {
-    "checkedAt": "2026-12-27T02:57:19.226Z",
+    "checkedAt": "2026-12-27T03:57:52.388Z",
     "scheduledCount": 0,
     "nextAt": null
   },
