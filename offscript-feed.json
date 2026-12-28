@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T00:57:49.000Z",
+  "updatedAt": "2026-12-28T01:57:20.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T00:57:49.000Z",
+    "checkedAt": "2026-12-28T01:57:20.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T00:57:49.000Z",
+  "trendsCheckedAt": "2026-12-28T01:57:20.000Z",
   "trends": [
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -242,14 +242,14 @@
       "evidence": "Graphic Online reported the minister’s explanation. The Finance Ministry’s published New Economy programme corroborates the planned centre and rural network upgrades. No measured viral data."
     },
     {
-      "id": "denver-broncos-clinch-playoff-berth-2026-12-27",
-      "title": "Denver Broncos clinch third straight playoff berth",
-      "publisher": "NFL.com",
+      "id": "us-ai-chip-export-rules-2026-12-27",
+      "title": "U.S. chip export bill set to become law without Trump’s signature",
+      "publisher": "Reuters",
       "date": "2026-12-27",
-      "category": "U.S. sports",
-      "url": "https://www.nfl.com/news/broncos-clinch-playoff-berth",
-      "summary": "Denver secured an AFC playoff spot on its day off after the New York Jets shut out the New England Patriots 34–0. It is the Broncos’ third consecutive trip to the postseason.",
-      "evidence": "NFL.com confirmed the berth. The Gazette and Denver Sports independently reported the result that secured it. No measured viral data."
+      "category": "Business & technology policy",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "summary": "President Donald Trump said he would let the bill take effect without signing it. The measure would tighten rules on exports of advanced U.S. chips and require companies to track the chips to help prevent diversion.",
+      "evidence": "Reuters and Associated Press separately reported Trump’s decision and the bill’s export requirements. No measured viral data."
     },
     {
       "id": "christmas-box-office-avengers-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T00:57:49.000Z",
+  "pagesCheckedAt": "2026-12-28T01:57:20.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T00:57:49.000Z",
+    "checkedAt": "2026-12-28T01:57:20.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
