@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T14:57:38.000Z",
+  "updatedAt": "2026-12-28T15:57:26.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T14:57:38.000Z",
+    "checkedAt": "2026-12-28T15:57:26.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T14:57:38.000Z",
+  "trendsCheckedAt": "2026-12-28T15:57:26.000Z",
   "trends": [
     {
-      "id": "us-market-open-chip-stocks-2026-12-28",
-      "title": "U.S. stocks open lower as chipmakers slip",
-      "publisher": "Associated Press",
+      "id": "us-november-goods-trade-gap-2026-12-28",
+      "title": "U.S. goods trade gap reaches $162.7 billion in November",
+      "publisher": "Reuters",
       "date": "2026-12-28",
       "category": "Business & economy",
-      "url": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe",
-      "summary": "Major U.S. stock indexes fell in early Monday trading. Chipmakers were among the decliners as investors weighed tighter U.S. export rules and news of the U.S. strikes on Cuba.",
-      "evidence": "Associated Press and Reuters separately reported the lower open. These are market movements. No measured social virality data."
+      "url": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/",
+      "summary": "The Census Bureau’s advance estimate put November goods imports at $373.6 billion and exports at $210.9 billion. Imports rose and exports fell from October, widening the goods trade gap.",
+      "evidence": "Reuters reporting corroborated by the U.S. Census Bureau’s December 28 Advance Economic Indicators Report. The figures are preliminary and cover goods. No measured viral data."
     },
     {
       "id": "us-holiday-storm-travel-2026-12-26",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T14:57:38.000Z",
+  "pagesCheckedAt": "2026-12-28T15:57:26.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T14:57:38.000Z",
+    "checkedAt": "2026-12-28T15:57:26.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
