@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T21:57:25.000Z",
+  "updatedAt": "2026-12-28T22:57:29.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T21:57:25.000Z",
+    "checkedAt": "2026-12-28T22:57:29.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T21:57:25.000Z",
+  "trendsCheckedAt": "2026-12-28T22:57:29.000Z",
   "trends": [
     {
-      "id": "iss-cooling-spacewalk-2026-12-25",
-      "title": "NASA targets Tuesday at the earliest for another ISS cooling repair spacewalk",
-      "publisher": "NASA",
-      "date": "2026-12-27",
+      "id": "webb-jewel-bug-nebula-carbon-molecules-2026-12-28",
+      "title": "Webb data hint at complex carbon molecules in the Jewel Bug Nebula",
+      "publisher": "Phys.org",
+      "date": "2026-12-28",
       "category": "Science & space",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
-      "summary": "Anil Menon and Joshua Kutryk installed a spare cooling pump during Sunday’s spacewalk. Four fluid lines still need reconnecting. NASA set December 29 as the earliest date for the third spacewalk.",
-      "evidence": "NASA’s December 27 mission report and updated media advisory describe the repair and timing. The Times separately reported the pump replacement and remaining work. No measured viral data."
+      "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+      "summary": "Researchers found an infrared feature in the Jewel Bug Nebula that is consistent with a class of carbon-based molecules. They compared Webb observations with laboratory spectra and described the identification as tentative.",
+      "evidence": "Phys.org published Chapman University’s account of the observation and linked the Astronomy & Astrophysics paper. A companion Nature Communications study describes the laboratory spectroscopy. No measured viral data."
     },
     {
       "id": "us-cuba-strike-announcement-2026-12-28",
@@ -279,11 +279,11 @@
       "published": 1,
       "followers": 3,
       "followersLabel": "Subscribers",
-      "followersAsOf": "2026-12-27",
+      "followersAsOf": "2026-12-28",
       "postAnalyticsAvailable": false,
       "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
       "followersSource": "Metricool account evolution",
-      "followersCheckedAt": "2026-12-27T18:57:41.000Z"
+      "followersCheckedAt": "2026-12-28T22:57:29.000Z"
     },
     {
       "name": "TikTok",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T21:57:25.000Z",
+  "pagesCheckedAt": "2026-12-28T22:57:29.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T21:57:25.000Z",
+    "checkedAt": "2026-12-28T22:57:29.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
