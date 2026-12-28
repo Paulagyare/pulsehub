@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T16:57:49.000Z",
+  "updatedAt": "2026-12-28T17:57:35.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T16:57:49.000Z",
+    "checkedAt": "2026-12-28T17:57:35.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T16:57:49.000Z",
+  "trendsCheckedAt": "2026-12-28T17:57:35.000Z",
   "trends": [
+    {
+      "id": "us-labor-department-joint-employer-rule-2026-12-28",
+      "title": "U.S. Labor Department narrows joint-employer standard",
+      "publisher": "Reuters",
+      "date": "2026-12-28",
+      "category": "U.S. labor & business",
+      "url": "https://www.reuters.com/legal/government/trump-administration-raises-bar-make-companies-liable-contract-worker-pay-2026-12-28/",
+      "summary": "The Labor Department announced a final rule narrowing when a business can share responsibility for minimum wage and overtime owed to another company’s workers.",
+      "evidence": "Reuters and HR Dive separately reported the Labor Department’s December 28 announcement. No measured viral data."
+    },
     {
       "id": "ghana-laboratory-workers-strike-hearing-2026-12-28",
       "title": "Ghana labour commission meets union and hospital over laboratory dispute",
@@ -190,16 +200,6 @@
       "url": "https://www.myjoyonline.com/nlc-meets-melpwu-and-korle-bu-management-over-laboratory-workers-strike/",
       "summary": "Ghana’s National Labour Commission met laboratory workers’ union representatives and Korle Bu Teaching Hospital management on Monday. The commission’s executive secretary told 3FM she received a letter from the union calling off its strike ahead of the hearing. Talks over the underlying dispute continued.",
       "evidence": "MyJoyOnline and AdomOnline reported that talks were underway. 3FM directly interviewed the commission’s executive secretary about the union’s letter. No measured viral data."
-    },
-    {
-      "id": "us-november-goods-trade-gap-2026-12-28",
-      "title": "U.S. goods trade gap reaches $162.7 billion in November",
-      "publisher": "Reuters",
-      "date": "2026-12-28",
-      "category": "Business & economy",
-      "url": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/",
-      "summary": "The Census Bureau’s advance estimate put November goods imports at $373.6 billion and exports at $210.9 billion. Imports rose and exports fell from October, widening the goods trade gap.",
-      "evidence": "Reuters reporting corroborated by the U.S. Census Bureau’s December 28 Advance Economic Indicators Report. The figures are preliminary and cover goods. No measured viral data."
     },
     {
       "id": "us-holiday-storm-travel-2026-12-26",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T16:57:49.000Z",
+  "pagesCheckedAt": "2026-12-28T17:57:35.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T16:57:49.000Z",
+    "checkedAt": "2026-12-28T17:57:35.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
