@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T13:57:48.000Z",
+  "updatedAt": "2026-12-28T14:57:38.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T13:57:48.000Z",
+    "checkedAt": "2026-12-28T14:57:38.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T13:57:48.000Z",
+  "trendsCheckedAt": "2026-12-28T14:57:38.000Z",
   "trends": [
+    {
+      "id": "us-market-open-chip-stocks-2026-12-28",
+      "title": "U.S. stocks open lower as chipmakers slip",
+      "publisher": "Associated Press",
+      "date": "2026-12-28",
+      "category": "Business & economy",
+      "url": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe",
+      "summary": "Major U.S. stock indexes fell in early Monday trading. Chipmakers were among the decliners as investors weighed tighter U.S. export rules and news of the U.S. strikes on Cuba.",
+      "evidence": "Associated Press and Reuters separately reported the lower open. These are market movements. No measured social virality data."
+    },
     {
       "id": "us-holiday-storm-travel-2026-12-26",
       "title": "Winter storms disrupt holiday travel and threaten flooding on both U.S. coasts",
@@ -252,16 +262,6 @@
       "evidence": "NASA’s mission report confirms the installation and motor test. The Times separately reported the pump replacement and remaining work. No measured viral data."
     },
     {
-      "id": "bank-of-japan-december-policy-debate-2026-12-28",
-      "title": "Bank of Japan summary shows split over pace of rate hikes",
-      "publisher": "Reuters",
-      "date": "2026-12-28",
-      "category": "Business & economy",
-      "url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/",
-      "summary": "A summary of the Bank of Japan’s December policy meeting showed that some policymakers saw a weaker yen as a risk to price stability, while others wanted more evidence that consumption was improving before raising rates.",
-      "evidence": "Reuters reporting corroborated by the Bank of Japan’s December 28 Summary of Opinions. No measured viral data."
-    },
-    {
       "id": "christmas-box-office-avengers-2026-12-27",
       "title": "Avengers: Doomsday leads the Christmas weekend box office",
       "publisher": "Associated Press",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T13:57:48.000Z",
+  "pagesCheckedAt": "2026-12-28T14:57:38.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T13:57:48.000Z",
+    "checkedAt": "2026-12-28T14:57:38.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
