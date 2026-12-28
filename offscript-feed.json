@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T18:57:32.000Z",
+  "updatedAt": "2026-12-28T19:57:29.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T18:57:32.000Z",
+    "checkedAt": "2026-12-28T19:57:29.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T18:57:32.000Z",
+  "trendsCheckedAt": "2026-12-28T19:57:29.000Z",
   "trends": [
+    {
+      "id": "nfl-bears-lions-playoff-berths-2026-12-25",
+      "title": "Lions enter Monday’s Giants game with a playoff berth secured",
+      "publisher": "NFL",
+      "date": "2026-12-25",
+      "category": "U.S. sports",
+      "url": "https://amp.nfl.com/news/bears-lions-clinch-playoff-berths-packers-loss",
+      "summary": "Chicago’s 21–19 Christmas Day win over Green Bay put both the Bears and Detroit Lions into the playoffs. Detroit faces the New York Giants on Monday before meeting Chicago in Week 17.",
+      "evidence": "The NFL, Detroit Lions and Detroit Free Press confirmed Detroit’s playoff berth and upcoming matchups. No measured viral data."
+    },
     {
       "id": "ghana-laboratory-workers-strike-hearing-2026-12-28",
       "title": "Ghana’s laboratory workers suspend nationwide strike after talks",
@@ -242,16 +252,6 @@
       "evidence": "Reuters and Associated Press separately reported the same cumulative figures from the Congolese government’s Dec. 27 update. No measured viral data."
     },
     {
-      "id": "medeama-bechem-united-2026-12-27",
-      "title": "Medeama beats Bechem United 1–0 to extend its winning streak",
-      "publisher": "MyJoyOnline",
-      "date": "2026-12-27",
-      "category": "Ghana & sports",
-      "url": "https://www.myjoyonline.com/gpl-26-27-medeama-stretch-winning-run-after-bechem-win/",
-      "summary": "Ebenezer Adade scored the only goal before halftime as Ghana Premier League leaders Medeama won away at Bechem United. It was Medeama’s third straight league victory.",
-      "evidence": "MyJoyOnline, GHANAsoccernet and SportsWorldGhana separately reported the result and scorer. No measured viral data."
-    },
-    {
       "id": "iss-cooling-spacewalk-2026-12-25",
       "title": "Astronauts install spare ISS cooling pump during second spacewalk",
       "publisher": "NASA",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T18:57:32.000Z",
+  "pagesCheckedAt": "2026-12-28T19:57:29.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T18:57:32.000Z",
+    "checkedAt": "2026-12-28T19:57:29.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
