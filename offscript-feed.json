@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T19:57:29.000Z",
+  "updatedAt": "2026-12-28T20:57:36.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T19:57:29.000Z",
+    "checkedAt": "2026-12-28T20:57:36.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T19:57:29.000Z",
+  "trendsCheckedAt": "2026-12-28T20:57:36.000Z",
   "trends": [
+    {
+      "id": "us-cuba-strike-announcement-2026-12-28",
+      "title": "Cuba breaks diplomatic ties with the U.S. after Havana strikes",
+      "publisher": "Associated Press",
+      "date": "2026-12-28",
+      "category": "U.S. & world news",
+      "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1",
+      "summary": "Cuba’s government announced it was severing its remaining diplomatic ties with Washington and ordered U.S. diplomats to leave. The announcement followed U.S. strikes in Havana on Monday.",
+      "evidence": "Associated Press and The Guardian separately reported the diplomatic break and the order for U.S. diplomats to leave. No measured viral data."
+    },
     {
       "id": "nfl-bears-lions-playoff-berths-2026-12-25",
       "title": "Lions enter Monday’s Giants game with a playoff berth secured",
@@ -230,16 +240,6 @@
       "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
       "summary": "China’s state news agency said lawmakers received a draft AI law on Monday. The proposal would set different levels of oversight and specify liability for failing to meet safety obligations.",
       "evidence": "Reuters and Investing.com reported Xinhua’s account of the first review and the proposal. The measure is at the draft stage. No measured viral data."
-    },
-    {
-      "id": "us-cuba-strike-announcement-2026-12-28",
-      "title": "Cuba confirms U.S. strikes on Havana’s port",
-      "publisher": "Reuters",
-      "date": "2026-12-28",
-      "category": "U.S. & world news",
-      "url": "https://www.reuters.com/world/americas/cuban-state-media-confirms-us-strikes-havana-port-2026-12-28/",
-      "summary": "Cuban state media confirmed U.S. strikes on Havana’s port on Monday. Cuban President Miguel Díaz-Canel condemned the attack and reported an injury and damage to infrastructure.",
-      "evidence": "Reuters reported the Cuban state media confirmation. Associated Press separately reported Díaz-Canel’s response. No measured viral data."
     },
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T19:57:29.000Z",
+  "pagesCheckedAt": "2026-12-28T20:57:36.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T19:57:29.000Z",
+    "checkedAt": "2026-12-28T20:57:36.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
