@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T03:57:31.000Z",
+  "updatedAt": "2026-12-28T04:57:34.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T03:57:31.000Z",
+    "checkedAt": "2026-12-28T04:57:34.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T03:57:31.000Z",
+  "trendsCheckedAt": "2026-12-28T04:57:34.000Z",
   "trends": [
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -202,14 +202,14 @@
       "evidence": "MyJoyOnline, GHANAsoccernet and SportsWorldGhana separately reported the result and scorer. No measured viral data."
     },
     {
-      "id": "chiefs-end-49ers-winning-streak-2026-12-27",
-      "title": "Chiefs end 49ers’ seven-game winning streak",
-      "publisher": "San Francisco 49ers",
+      "id": "sudan-recalls-ethiopia-ambassador-2026-12-27",
+      "title": "Sudan recalls ambassador to Ethiopia amid border tensions",
+      "publisher": "Reuters",
       "date": "2026-12-27",
-      "category": "U.S. sports",
-      "url": "https://www.49ers.com/news/seven-game-winning-streak-ends-at-arrowhead-5-takeaways-from-sfvskc",
-      "summary": "Kansas City beat San Francisco 20–9 at Arrowhead Stadium. Patrick Mahomes threw two touchdown passes as the Chiefs improved to 10–5 and San Francisco fell to 13–2.",
-      "evidence": "The team’s game report, official NFL results and Field Level Media coverage carried by Reuters confirm the score. No measured viral data."
+      "category": "Africa & world news",
+      "url": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/",
+      "summary": "Sudan’s foreign minister said the ambassador in Addis Ababa was recalled for consultations as fighting in Sudan’s civil war intensified near the border. Ethiopia has denied supporting Sudan’s Rapid Support Forces.",
+      "evidence": "Reuters and Anadolu separately reported the recall announcement. Reuters also reported Ethiopia’s denial, citing its foreign ministry. No measured viral data."
     },
     {
       "id": "iss-cooling-spacewalk-2026-12-25",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T03:57:31.000Z",
+  "pagesCheckedAt": "2026-12-28T04:57:34.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T03:57:31.000Z",
+    "checkedAt": "2026-12-28T04:57:34.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
