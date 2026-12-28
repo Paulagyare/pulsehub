@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T04:57:34.000Z",
+  "updatedAt": "2026-12-28T05:57:24.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T04:57:34.000Z",
+    "checkedAt": "2026-12-28T05:57:24.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T04:57:34.000Z",
+  "trendsCheckedAt": "2026-12-28T05:57:24.000Z",
   "trends": [
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -268,8 +268,8 @@
       "date": "2026-12-27",
       "category": "U.S. weather & travel",
       "url": "https://apnews.com/article/68cb514d05e39a7129d4c4f1a7079e0d",
-      "summary": "Forecasters expect heavy rain and strong winds along parts of the East Coast from Sunday night into the start of the week, with snow in some inland areas. Places flooded by earlier storms could see renewed flooding because the ground is already saturated.",
-      "evidence": "AP reporting corroborated by the National Weather Service’s Weather Prediction Center and New York forecast office. Impacts are forecast. No measured viral data."
+      "summary": "A coastal storm is forecast to bring heavy rain and strong winds to parts of the East Coast, with snow inland. New York City issued a Monday travel advisory because heavy rain, wind and high tide could coincide from mid-morning to mid-afternoon.",
+      "evidence": "AP coverage corroborated by the National Weather Service and New York City Emergency Management’s Dec. 27 advisory. Impacts are forecast. No measured viral data."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T04:57:34.000Z",
+  "pagesCheckedAt": "2026-12-28T05:57:24.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T04:57:34.000Z",
+    "checkedAt": "2026-12-28T05:57:24.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
