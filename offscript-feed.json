@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T08:57:26.000Z",
+  "updatedAt": "2026-12-28T09:57:38.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T08:57:26.000Z",
+    "checkedAt": "2026-12-28T09:57:38.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,27 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T08:57:26.000Z",
+  "trendsCheckedAt": "2026-12-28T09:57:38.000Z",
   "trends": [
     {
-      "id": "vodafone-digital-systems-incident-2026-12-27",
-      "title": "Vodafone discloses intrusion into parts of its digital systems",
-      "publisher": "Reuters",
+      "id": "ghana-laboratory-workers-strike-hearing-2026-12-28",
+      "title": "Ghana labour commission calls hearing over laboratory workers’ strike",
+      "publisher": "Ghana News Agency",
       "date": "2026-12-27",
-      "category": "Technology & consumer privacy",
-      "url": "https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/",
-      "summary": "Vodafone said it took affected systems offline after detecting unauthorized access on December 22. The company said it contacted affected customers directly and that communications services continued operating.",
-      "evidence": "Reuters and Associated Press separately reported Vodafone’s disclosure. No measured viral data."
+      "category": "Ghana & health services",
+      "url": "https://gna.org.gh/2026/12/nlc-summons-melpwu-health-ministry-over-strike-declaration/",
+      "summary": "Ghana’s National Labour Commission summoned the laboratory workers’ union and its employer to a December 28 hearing and directed the union to suspend its strike while the dispute is considered.",
+      "evidence": "Ghana News Agency and MyJoyOnline reported the commission’s notice. No measured viral data."
+    },
+    {
+      "id": "singapore-megaspeed-nvidia-server-charges-2026-12-28",
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia servers",
+      "publisher": "Reuters",
+      "date": "2026-12-28",
+      "category": "Technology & business",
+      "url": "https://www.reuters.com/world/asia-pacific/singapore-prosecutors-say-they-have-informed-megaspeed-intent-press-charges-2026-12-28/",
+      "summary": "Singapore authorities brought two charges against cloud computing company Megaspeed International over alleged transfers of servers containing Nvidia chips. The case concerns alleged handling of criminal proceeds.",
+      "evidence": "Reuters and Associated Press reported the charges, which Singapore Police confirmed on December 28. No measured viral data."
     },
     {
       "id": "leverkusen-apartment-collapse-2026-12-28",
@@ -240,16 +250,6 @@
       "url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/",
       "summary": "A summary of the Bank of Japan’s December policy meeting showed that some policymakers saw a weaker yen as a risk to price stability, while others wanted more evidence that consumption was improving before raising rates.",
       "evidence": "Reuters reporting corroborated by the Bank of Japan’s December 28 Summary of Opinions. No measured viral data."
-    },
-    {
-      "id": "us-ai-chip-export-rules-2026-12-27",
-      "title": "U.S. chip export bill set to become law without Trump’s signature",
-      "publisher": "Reuters",
-      "date": "2026-12-27",
-      "category": "Business & technology policy",
-      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-      "summary": "President Donald Trump said he would let the bill take effect without signing it. The measure would tighten rules on exports of advanced U.S. chips and require companies to track the chips to help prevent diversion.",
-      "evidence": "Reuters and Associated Press separately reported Trump’s decision and the bill’s export requirements. No measured viral data."
     },
     {
       "id": "christmas-box-office-avengers-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T08:57:26.000Z",
+  "pagesCheckedAt": "2026-12-28T09:57:38.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T08:57:26.000Z",
+    "checkedAt": "2026-12-28T09:57:38.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
