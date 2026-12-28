@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:57:20.000Z",
+  "updatedAt": "2026-12-28T02:57:33.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T01:57:20.000Z",
+    "checkedAt": "2026-12-28T02:57:33.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T01:57:20.000Z",
+  "trendsCheckedAt": "2026-12-28T02:57:33.000Z",
   "trends": [
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -222,14 +222,14 @@
       "evidence": "NASA’s mission report confirms the installation and motor test. The Times separately reported the pump replacement and remaining work. No measured viral data."
     },
     {
-      "id": "ecuador-esmeraldas-boat-capsizes-2026-12-27",
-      "title": "Boat capsizes off Ecuador’s flood-hit coast",
-      "publisher": "Associated Press",
-      "date": "2026-12-27",
-      "category": "World & public safety",
-      "url": "https://apnews.com/article/138c48e208b6eb7d3f000722a7a5308c",
-      "summary": "Ecuadorian authorities reported at least six deaths and three people missing after a boat capsized off Esmeraldas. Emergency officials told AP the passengers traveled by sea because floods and landslides had closed coastal roads.",
-      "evidence": "AP and AFP separately reported the rescue and casualty figures attributed to Ecuador’s emergency service. No measured viral data."
+      "id": "bank-of-japan-december-policy-debate-2026-12-28",
+      "title": "Bank of Japan summary shows split over pace of rate hikes",
+      "publisher": "Reuters",
+      "date": "2026-12-28",
+      "category": "Business & economy",
+      "url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/",
+      "summary": "A summary of the Bank of Japan’s December policy meeting showed that some policymakers saw a weaker yen as a risk to price stability, while others wanted more evidence that consumption was improving before raising rates.",
+      "evidence": "Reuters reporting corroborated by the Bank of Japan’s December 28 Summary of Opinions. No measured viral data."
     },
     {
       "id": "ghana-ai-centre-rural-4g-2026-12-26",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T01:57:20.000Z",
+  "pagesCheckedAt": "2026-12-28T02:57:33.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T01:57:20.000Z",
+    "checkedAt": "2026-12-28T02:57:33.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
