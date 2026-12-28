@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T10:57:30.000Z",
+  "updatedAt": "2026-12-28T11:57:41.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T10:57:30.000Z",
+    "checkedAt": "2026-12-28T11:57:41.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T10:57:30.000Z",
+  "trendsCheckedAt": "2026-12-28T11:57:41.000Z",
   "trends": [
     {
       "id": "us-cuba-strike-announcement-2026-12-28",
-      "title": "Trump announces U.S. strikes on Cuba",
+      "title": "Cuba confirms U.S. strikes on Havana’s port",
       "publisher": "Reuters",
       "date": "2026-12-28",
       "category": "U.S. & world news",
-      "url": "https://www.reuters.com/world/americas/cuban-envoy-spain-condemns-us-strike-says-cuba-will-defend-itself-2026-12-28/",
-      "summary": "President Donald Trump said the United States launched military strikes on Cuba on Monday. Cuba’s ambassador to Spain criticized the announced action and told Spanish radio he had yet to receive confirmation from Havana.",
-      "evidence": "Associated Press and Reuters separately reported Trump’s announcement. Reuters quoted Cuba’s ambassador to Spain. The extent of damage remained unverified for this entry. No measured viral data."
+      "url": "https://www.reuters.com/world/americas/cuban-state-media-confirms-us-strikes-havana-port-2026-12-28/",
+      "summary": "Cuban state media confirmed U.S. strikes on Havana’s port on Monday. Cuban President Miguel Díaz-Canel condemned the attack and reported an injury and damage to infrastructure.",
+      "evidence": "Reuters reported the Cuban state media confirmation. Associated Press separately reported Díaz-Canel’s response. No measured viral data."
     },
     {
       "id": "ghana-laboratory-workers-strike-hearing-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T10:57:30.000Z",
+  "pagesCheckedAt": "2026-12-28T11:57:41.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T10:57:30.000Z",
+    "checkedAt": "2026-12-28T11:57:41.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
