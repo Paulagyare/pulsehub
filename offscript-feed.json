@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T05:57:24.000Z",
+  "updatedAt": "2026-12-28T06:57:58.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T05:57:24.000Z",
+    "checkedAt": "2026-12-28T06:57:58.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T05:57:24.000Z",
+  "trendsCheckedAt": "2026-12-28T06:57:58.000Z",
   "trends": [
+    {
+      "id": "cameroon-concert-crowd-crush-2026-12-27",
+      "title": "Cameroon reports 21 deaths after crowd crush at Yaoundé stadium",
+      "publisher": "Associated Press",
+      "date": "2026-12-27",
+      "category": "Africa & public safety",
+      "url": "https://apnews.com/article/cameroon-stampede-french-rapper-tiakola-concert-killed-2f01f474e6097b44f3e03a3930d94324",
+      "summary": "Cameroon’s prime minister’s office reported 21 deaths in a provisional tally after a crowd surged at the entrance to a Yaoundé stadium before a scheduled concert by French rapper Tiakola.",
+      "evidence": "Associated Press and Reuters separately reported the incident and the provisional government toll. No measured viral data."
+    },
     {
       "id": "dr-congo-ebola-update-2026-12-27",
       "title": "DR Congo reports more than 14,000 confirmed Ebola cases",
@@ -200,16 +210,6 @@
       "url": "https://www.myjoyonline.com/gpl-26-27-medeama-stretch-winning-run-after-bechem-win/",
       "summary": "Ebenezer Adade scored the only goal before halftime as Ghana Premier League leaders Medeama won away at Bechem United. It was Medeama’s third straight league victory.",
       "evidence": "MyJoyOnline, GHANAsoccernet and SportsWorldGhana separately reported the result and scorer. No measured viral data."
-    },
-    {
-      "id": "sudan-recalls-ethiopia-ambassador-2026-12-27",
-      "title": "Sudan recalls ambassador to Ethiopia amid border tensions",
-      "publisher": "Reuters",
-      "date": "2026-12-27",
-      "category": "Africa & world news",
-      "url": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/",
-      "summary": "Sudan’s foreign minister said the ambassador in Addis Ababa was recalled for consultations as fighting in Sudan’s civil war intensified near the border. Ethiopia has denied supporting Sudan’s Rapid Support Forces.",
-      "evidence": "Reuters and Anadolu separately reported the recall announcement. Reuters also reported Ethiopia’s denial, citing its foreign ministry. No measured viral data."
     },
     {
       "id": "iss-cooling-spacewalk-2026-12-25",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T05:57:24.000Z",
+  "pagesCheckedAt": "2026-12-28T06:57:58.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T05:57:24.000Z",
+    "checkedAt": "2026-12-28T06:57:58.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
