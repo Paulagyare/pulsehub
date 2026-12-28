@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:57:13.000Z",
+  "updatedAt": "2026-12-28T08:57:26.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T07:57:13.000Z",
+    "checkedAt": "2026-12-28T08:57:26.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T07:57:13.000Z",
+  "trendsCheckedAt": "2026-12-28T08:57:26.000Z",
   "trends": [
+    {
+      "id": "vodafone-digital-systems-incident-2026-12-27",
+      "title": "Vodafone discloses intrusion into parts of its digital systems",
+      "publisher": "Reuters",
+      "date": "2026-12-27",
+      "category": "Technology & consumer privacy",
+      "url": "https://www.reuters.com/business/media-telecom/vodafone-hit-by-cyberattack-before-christmas-times-reports-2026-12-27/",
+      "summary": "Vodafone said it took affected systems offline after detecting unauthorized access on December 22. The company said it contacted affected customers directly and that communications services continued operating.",
+      "evidence": "Reuters and Associated Press separately reported Vodafone’s disclosure. No measured viral data."
+    },
     {
       "id": "leverkusen-apartment-collapse-2026-12-28",
       "title": "Rescuers search after an apartment building collapses in Leverkusen",
@@ -190,16 +200,6 @@
       "url": "https://www.reuters.com/world/block-flats-collapses-germany-11-missing-2026-12-28/",
       "summary": "Firefighters in Leverkusen’s Alkenrath district searched the rubble of an apartment building that collapsed early Monday. The city’s initial statement listed 11 people as missing.",
       "evidence": "Reuters reporting corroborated by the City of Leverkusen’s December 28 statement. The missing-person count was preliminary. No measured viral data."
-    },
-    {
-      "id": "cameroon-concert-crowd-crush-2026-12-27",
-      "title": "Cameroon reports 21 deaths after crowd crush at Yaoundé stadium",
-      "publisher": "Associated Press",
-      "date": "2026-12-27",
-      "category": "Africa & public safety",
-      "url": "https://apnews.com/article/cameroon-stampede-french-rapper-tiakola-concert-killed-2f01f474e6097b44f3e03a3930d94324",
-      "summary": "Cameroon’s prime minister’s office reported 21 deaths in a provisional tally after a crowd surged at the entrance to a Yaoundé stadium before a scheduled concert by French rapper Tiakola.",
-      "evidence": "Associated Press and Reuters separately reported the incident and the provisional government toll. No measured viral data."
     },
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T07:57:13.000Z",
+  "pagesCheckedAt": "2026-12-28T08:57:26.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T07:57:13.000Z",
+    "checkedAt": "2026-12-28T08:57:26.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
