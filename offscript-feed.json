@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T15:57:26.000Z",
+  "updatedAt": "2026-12-28T16:57:49.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T15:57:26.000Z",
+    "checkedAt": "2026-12-28T16:57:49.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T15:57:26.000Z",
+  "trendsCheckedAt": "2026-12-28T16:57:49.000Z",
   "trends": [
+    {
+      "id": "ghana-laboratory-workers-strike-hearing-2026-12-28",
+      "title": "Ghana labour commission meets union and hospital over laboratory dispute",
+      "publisher": "MyJoyOnline",
+      "date": "2026-12-28",
+      "category": "Ghana & health services",
+      "url": "https://www.myjoyonline.com/nlc-meets-melpwu-and-korle-bu-management-over-laboratory-workers-strike/",
+      "summary": "Ghana’s National Labour Commission met laboratory workers’ union representatives and Korle Bu Teaching Hospital management on Monday. The commission’s executive secretary told 3FM she received a letter from the union calling off its strike ahead of the hearing. Talks over the underlying dispute continued.",
+      "evidence": "MyJoyOnline and AdomOnline reported that talks were underway. 3FM directly interviewed the commission’s executive secretary about the union’s letter. No measured viral data."
+    },
     {
       "id": "us-november-goods-trade-gap-2026-12-28",
       "title": "U.S. goods trade gap reaches $162.7 billion in November",
@@ -220,16 +230,6 @@
       "url": "https://www.reuters.com/world/americas/cuban-state-media-confirms-us-strikes-havana-port-2026-12-28/",
       "summary": "Cuban state media confirmed U.S. strikes on Havana’s port on Monday. Cuban President Miguel Díaz-Canel condemned the attack and reported an injury and damage to infrastructure.",
       "evidence": "Reuters reported the Cuban state media confirmation. Associated Press separately reported Díaz-Canel’s response. No measured viral data."
-    },
-    {
-      "id": "ghana-laboratory-workers-strike-hearing-2026-12-28",
-      "title": "Ghana labour commission calls hearing over laboratory workers’ strike",
-      "publisher": "Ghana News Agency",
-      "date": "2026-12-27",
-      "category": "Ghana & health services",
-      "url": "https://gna.org.gh/2026/12/nlc-summons-melpwu-health-ministry-over-strike-declaration/",
-      "summary": "Ghana’s National Labour Commission summoned the laboratory workers’ union and its employer to a December 28 hearing and directed the union to suspend its strike while the dispute is considered.",
-      "evidence": "Ghana News Agency and MyJoyOnline reported the commission’s notice. No measured viral data."
     },
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -291,11 +291,11 @@
       "published": 1,
       "followers": 0,
       "followersLabel": "Followers",
-      "followersAsOf": "2026-12-25",
+      "followersAsOf": "2026-12-27",
       "postAnalyticsAvailable": true,
       "url": "https://www.tiktok.com/@offscript_media/video/7721573026373946637",
       "followersSource": "Metricool account evolution",
-      "followersCheckedAt": "2026-12-26T14:57:58.491Z"
+      "followersCheckedAt": "2026-12-28T16:57:49.000Z"
     },
     {
       "name": "Instagram Reels",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T15:57:26.000Z",
+  "pagesCheckedAt": "2026-12-28T16:57:49.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T15:57:26.000Z",
+    "checkedAt": "2026-12-28T16:57:49.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
