@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:57:58.000Z",
+  "updatedAt": "2026-12-28T07:57:13.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T06:57:58.000Z",
+    "checkedAt": "2026-12-28T07:57:13.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T06:57:58.000Z",
+  "trendsCheckedAt": "2026-12-28T07:57:13.000Z",
   "trends": [
+    {
+      "id": "leverkusen-apartment-collapse-2026-12-28",
+      "title": "Rescuers search after an apartment building collapses in Leverkusen",
+      "publisher": "Reuters",
+      "date": "2026-12-28",
+      "category": "World news",
+      "url": "https://www.reuters.com/world/block-flats-collapses-germany-11-missing-2026-12-28/",
+      "summary": "Firefighters in Leverkusen’s Alkenrath district searched the rubble of an apartment building that collapsed early Monday. The city’s initial statement listed 11 people as missing.",
+      "evidence": "Reuters reporting corroborated by the City of Leverkusen’s December 28 statement. The missing-person count was preliminary. No measured viral data."
+    },
     {
       "id": "cameroon-concert-crowd-crush-2026-12-27",
       "title": "Cameroon reports 21 deaths after crowd crush at Yaoundé stadium",
@@ -230,16 +240,6 @@
       "url": "https://www.reuters.com/business/boj-debated-inflationary-impact-weak-yen-december-meeting-summary-shows-2026-12-28/",
       "summary": "A summary of the Bank of Japan’s December policy meeting showed that some policymakers saw a weaker yen as a risk to price stability, while others wanted more evidence that consumption was improving before raising rates.",
       "evidence": "Reuters reporting corroborated by the Bank of Japan’s December 28 Summary of Opinions. No measured viral data."
-    },
-    {
-      "id": "ghana-ai-centre-rural-4g-2026-12-26",
-      "title": "Ghana outlines plans for a national AI centre and rural 4G",
-      "publisher": "Graphic Online",
-      "date": "2026-12-26",
-      "category": "Ghana & technology",
-      "url": "https://www.graphic.com.gh/news/general-news/government-to-build-national-ai-centre-upgrade-rural-networks-to-4g-ato-forson.html",
-      "summary": "Finance Minister Cassiel Ato Forson outlined plans to upgrade designated rural 2G networks to 4G and give businesses, students and researchers access to shared AI computing resources.",
-      "evidence": "Graphic Online reported the minister’s explanation. The Finance Ministry’s published New Economy programme corroborates the planned centre and rural network upgrades. No measured viral data."
     },
     {
       "id": "us-ai-chip-export-rules-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T06:57:58.000Z",
+  "pagesCheckedAt": "2026-12-28T07:57:13.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T06:57:58.000Z",
+    "checkedAt": "2026-12-28T07:57:13.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
