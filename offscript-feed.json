@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T02:57:33.000Z",
+  "updatedAt": "2026-12-28T03:57:31.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T02:57:33.000Z",
+    "checkedAt": "2026-12-28T03:57:31.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T02:57:33.000Z",
+  "trendsCheckedAt": "2026-12-28T03:57:31.000Z",
   "trends": [
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -202,14 +202,14 @@
       "evidence": "MyJoyOnline, GHANAsoccernet and SportsWorldGhana separately reported the result and scorer. No measured viral data."
     },
     {
-      "id": "ukraine-attacks-after-christmas-truce-2026-12-27",
-      "title": "Russian strikes resume across Ukraine after Christmas truce",
-      "publisher": "Associated Press",
+      "id": "chiefs-end-49ers-winning-streak-2026-12-27",
+      "title": "Chiefs end 49ers’ seven-game winning streak",
+      "publisher": "San Francisco 49ers",
       "date": "2026-12-27",
-      "category": "World news",
-      "url": "https://apnews.com/article/9fd306598d2b106ded121d8a7ce0b11c",
-      "summary": "Ukrainian officials reported deadly attacks in several regions after the Christmas pause ended. The strikes came ahead of further planned holiday pauses.",
-      "evidence": "AP reports statements from regional officials. Reuters independently reported renewed strikes on Kyiv after the truce. No measured viral data."
+      "category": "U.S. sports",
+      "url": "https://www.49ers.com/news/seven-game-winning-streak-ends-at-arrowhead-5-takeaways-from-sfvskc",
+      "summary": "Kansas City beat San Francisco 20–9 at Arrowhead Stadium. Patrick Mahomes threw two touchdown passes as the Chiefs improved to 10–5 and San Francisco fell to 13–2.",
+      "evidence": "The team’s game report, official NFL results and Field Level Media coverage carried by Reuters confirm the score. No measured viral data."
     },
     {
       "id": "iss-cooling-spacewalk-2026-12-25",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T02:57:33.000Z",
+  "pagesCheckedAt": "2026-12-28T03:57:31.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T02:57:33.000Z",
+    "checkedAt": "2026-12-28T03:57:31.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
