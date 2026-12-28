@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T20:57:36.000Z",
+  "updatedAt": "2026-12-28T21:57:25.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-28T20:57:36.000Z",
+    "checkedAt": "2026-12-28T21:57:25.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-28T20:57:36.000Z",
+  "trendsCheckedAt": "2026-12-28T21:57:25.000Z",
   "trends": [
+    {
+      "id": "iss-cooling-spacewalk-2026-12-25",
+      "title": "NASA targets Tuesday at the earliest for another ISS cooling repair spacewalk",
+      "publisher": "NASA",
+      "date": "2026-12-27",
+      "category": "Science & space",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+      "summary": "Anil Menon and Joshua Kutryk installed a spare cooling pump during Sunday’s spacewalk. Four fluid lines still need reconnecting. NASA set December 29 as the earliest date for the third spacewalk.",
+      "evidence": "NASA’s December 27 mission report and updated media advisory describe the repair and timing. The Times separately reported the pump replacement and remaining work. No measured viral data."
+    },
     {
       "id": "us-cuba-strike-announcement-2026-12-28",
       "title": "Cuba breaks diplomatic ties with the U.S. after Havana strikes",
@@ -252,16 +262,6 @@
       "evidence": "Reuters and Associated Press separately reported the same cumulative figures from the Congolese government’s Dec. 27 update. No measured viral data."
     },
     {
-      "id": "iss-cooling-spacewalk-2026-12-25",
-      "title": "Astronauts install spare ISS cooling pump during second spacewalk",
-      "publisher": "NASA",
-      "date": "2026-12-27",
-      "category": "Science & space",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
-      "summary": "Anil Menon and Joshua Kutryk removed the failed pump and installed its replacement. The spare passed an initial motor test. NASA plans another spacewalk to reconnect four fluid lines before the cooling loop can return to service.",
-      "evidence": "NASA’s mission report confirms the installation and motor test. The Times separately reported the pump replacement and remaining work. No measured viral data."
-    },
-    {
       "id": "christmas-box-office-avengers-2026-12-27",
       "title": "Avengers: Doomsday leads the Christmas weekend box office",
       "publisher": "Associated Press",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-28T20:57:36.000Z",
+  "pagesCheckedAt": "2026-12-28T21:57:25.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-28T20:57:36.000Z",
+    "checkedAt": "2026-12-28T21:57:25.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
