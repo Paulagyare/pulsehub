@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T09:57:33.000Z",
+  "updatedAt": "2026-12-29T10:57:28.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T09:57:33.000Z",
+    "checkedAt": "2026-12-29T10:57:28.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T09:57:33.000Z",
+  "trendsCheckedAt": "2026-12-29T10:57:28.000Z",
   "trends": [
     {
-      "id": "us-goods-trade-gap-november-2026-12-28",
-      "title": "U.S. goods trade gap widens as imports rise and exports fall",
-      "publisher": "Reuters",
-      "date": "2026-12-28",
-      "category": "Business & technology",
-      "url": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/",
-      "summary": "The November goods deficit rose to $162.7 billion in the Census Bureau’s advance estimate. Reuters reported that demand for equipment and materials used in AI infrastructure contributed to the rise in imports.",
-      "evidence": "The U.S. Census Bureau’s December 28 advance report confirms the goods deficit and the direction of imports and exports. Reuters reported the AI investment context. No measured viral data."
+      "id": "global-stock-markets-december-29-2026",
+      "title": "Global shares rise as Japanese chip-equipment stocks gain",
+      "publisher": "Associated Press",
+      "date": "2026-12-29",
+      "category": "Business & economy",
+      "url": "https://apnews.com/article/8073a570b4d5bb0bf674b10c9cfafad6",
+      "summary": "Major global markets were mostly higher early Tuesday after U.S. technology stocks fell on Monday. Japan’s Nikkei advanced as shares in chip-equipment suppliers Tokyo Electron and Advantest rose.",
+      "evidence": "Associated Press reported the Japanese stock moves. Reuters separately reported gains in global equities. No measured viral data."
     },
     {
       "id": "us-cuba-strike-announcement-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T09:57:33.000Z",
+  "pagesCheckedAt": "2026-12-29T10:57:28.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T09:57:33.000Z",
+    "checkedAt": "2026-12-29T10:57:28.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
