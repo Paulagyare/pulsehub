@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:57:38.000Z",
+  "updatedAt": "2026-12-29T19:57:26.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T18:57:38.000Z",
+    "checkedAt": "2026-12-29T19:57:26.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T18:57:38.000Z",
+  "trendsCheckedAt": "2026-12-29T19:57:26.000Z",
   "trends": [
     {
       "id": "global-stock-markets-december-29-2026",
@@ -202,14 +202,14 @@
       "evidence": "Associated Press and Reuters independently reported on the December 29 meeting. No measured viral data."
     },
     {
-      "id": "stash-space-hibernation-research-phase-two-2026-12-28",
-      "title": "NASA backs a second phase of research on hibernation in space",
-      "publisher": "Universe Today",
-      "date": "2026-12-28",
+      "id": "spacex-lunarlink-fcc-application-2026-12-29",
+      "title": "SpaceX seeks FCC approval for a lunar communications network",
+      "publisher": "Reuters",
+      "date": "2026-12-29",
       "category": "Science & space",
-      "url": "https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development",
-      "summary": "The STASH project is developing equipment to monitor animals in a low-metabolism state called torpor under microgravity. The work could help researchers assess whether torpor has any future use in long-duration human spaceflight.",
-      "evidence": "Universe Today reported the development. NASA’s Innovative Advanced Concepts award announcement confirms Phase II support for the animal study. No measured viral data."
+      "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/",
+      "summary": "SpaceX applied to operate 605 satellites around the Moon and between Earth and the Moon. The proposed Lunarlink network would relay communications for spacecraft and the lunar surface. The filing gave no launch date.",
+      "evidence": "Reuters and The Wall Street Journal reported the FCC application and proposed satellite count. No measured viral data."
     },
     {
       "id": "times-square-new-year-ball-crystal-designs-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T18:57:38.000Z",
+  "pagesCheckedAt": "2026-12-29T19:57:26.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T18:57:38.000Z",
+    "checkedAt": "2026-12-29T19:57:26.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
