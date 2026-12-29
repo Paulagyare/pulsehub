@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:57:43.000Z",
+  "updatedAt": "2026-12-29T12:57:31.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T11:57:43.000Z",
+    "checkedAt": "2026-12-29T12:57:31.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T11:57:43.000Z",
+  "trendsCheckedAt": "2026-12-29T12:57:31.000Z",
   "trends": [
     {
       "id": "global-stock-markets-december-29-2026",
@@ -222,14 +222,14 @@
       "evidence": "Times Square New Year’s Eve co-organizers announced the designs on December 27. Reuters also reported on the unveiling. No measured viral data."
     },
     {
-      "id": "takoradi-ankos-hiv-testing-outreach-2026-12-28",
-      "title": "Ghana AIDS Commission brings HIV testing outreach to Takoradi festival",
-      "publisher": "Ghana News Agency",
+      "id": "ghana-agordome-keta-water-project-2026-12-28",
+      "title": "Ghana sets two-year target to finish stalled Agordome–Keta water project",
+      "publisher": "Citi Newsroom",
       "date": "2026-12-28",
-      "category": "Ghana & public health",
-      "url": "https://gna.org.gh/2026/12/ghana-aids-commission-distributes-condoms-hiv-test-kits-at-ankos-festival/",
-      "summary": "The commission’s youth outreach team distributed HIV self-testing kits and condoms at Takoradi’s Ankos masquerade festival and spoke with attendees about testing and prevention.",
-      "evidence": "Ghana News Agency reported from the festival and quoted the commission’s youth desk coordinator. The commission confirms its broader role in community testing. No measured viral data."
+      "category": "Ghana & public services",
+      "url": "https://www.citinewsroom.com/2026/12/govt-sets-two-year-timeline-for-stalled-agordome-keta-water-project/",
+      "summary": "Ghana’s water resources minister outlined a target for completing a stalled project intended to improve access to drinking water in coastal Volta Region communities. The minister said outstanding contractor payments had held up construction.",
+      "evidence": "Citi Newsroom and Ghana News Agency reported the minister’s completion target and the payment-related delay. No measured viral data."
     },
     {
       "id": "caf-afcon-2028-host-decision-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T11:57:43.000Z",
+  "pagesCheckedAt": "2026-12-29T12:57:31.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T11:57:43.000Z",
+    "checkedAt": "2026-12-29T12:57:31.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
