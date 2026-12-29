@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:57:29.000Z",
+  "updatedAt": "2026-12-29T17:57:30.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T16:57:29.000Z",
+    "checkedAt": "2026-12-29T17:57:30.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T16:57:29.000Z",
+  "trendsCheckedAt": "2026-12-29T17:57:30.000Z",
   "trends": [
     {
       "id": "global-stock-markets-december-29-2026",
@@ -242,14 +242,14 @@
       "evidence": "Graphic Online and Reuters reported the deadline, which CAF confirmed in its December 28 statement. No measured viral data."
     },
     {
-      "id": "warriors-curry-knee-update-2026-12-29",
-      "title": "Warriors list Stephen Curry as day-to-day after knee injury",
-      "publisher": "Reuters",
+      "id": "ghana-national-service-allowance-2026-12-29",
+      "title": "Ghana announces GH¢1,200 monthly allowance for National Service personnel",
+      "publisher": "MyJoyOnline",
       "date": "2026-12-29",
-      "category": "U.S. sports",
-      "url": "https://www.reuters.com/sports/warriors-star-stephen-curry-day-to-day-with-right-knee-bone-bruise--flm-2026-12-29/",
-      "summary": "Golden State said scans showed a right knee bone bruise and listed Curry as day-to-day. He sustained the injury against Minnesota on Sunday and missed Monday’s game against Phoenix.",
-      "evidence": "The Warriors’ injury update and Reuters confirm the team’s assessment and reported availability. No measured viral data."
+      "category": "Ghana & economy",
+      "url": "https://www.myjoyonline.com/mahama-announces-gh%C2%A21200-monthly-allowance-for-national-service-personnel-from-2027/",
+      "summary": "President John Mahama announced a monthly allowance of GH¢1,200 for Ghana’s National Service personnel. The increase is expected to take effect in January 2027.",
+      "evidence": "MyJoyOnline and Graphic Online both reported the new monthly rate and expected start month. No measured viral data."
     },
     {
       "id": "us-ai-chip-export-bill-signature-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T16:57:29.000Z",
+  "pagesCheckedAt": "2026-12-29T17:57:30.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T16:57:29.000Z",
+    "checkedAt": "2026-12-29T17:57:30.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
