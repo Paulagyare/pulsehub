@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:57:31.000Z",
+  "updatedAt": "2026-12-29T13:57:52.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T12:57:31.000Z",
+    "checkedAt": "2026-12-29T13:57:52.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T12:57:31.000Z",
+  "trendsCheckedAt": "2026-12-29T13:57:52.000Z",
   "trends": [
     {
       "id": "global-stock-markets-december-29-2026",
@@ -242,14 +242,14 @@
       "evidence": "Graphic Online and Reuters reported the deadline, which CAF confirmed in its December 28 statement. No measured viral data."
     },
     {
-      "id": "us-holiday-storm-travel-2026-12-26",
-      "title": "East Coast storm strands drivers and disrupts holiday flights",
-      "publisher": "Associated Press",
-      "date": "2026-12-28",
-      "category": "U.S. weather & travel",
-      "url": "https://apnews.com/article/3c6b66334a3cbdc896a82e4e8771250b",
-      "summary": "Heavy snow stranded motorists in parts of Virginia, while high winds and rain caused power outages and flight disruptions across the East. A separate Pacific storm was forecast to bring more rain and mountain snow to California.",
-      "evidence": "Associated Press and The Washington Post reported the travel and power disruptions. No measured viral data."
+      "id": "warriors-curry-knee-update-2026-12-29",
+      "title": "Warriors list Stephen Curry as day-to-day after knee injury",
+      "publisher": "Reuters",
+      "date": "2026-12-29",
+      "category": "U.S. sports",
+      "url": "https://www.reuters.com/sports/warriors-star-stephen-curry-day-to-day-with-right-knee-bone-bruise--flm-2026-12-29/",
+      "summary": "Golden State said scans showed a right knee bone bruise and listed Curry as day-to-day. He sustained the injury against Minnesota on Sunday and missed Monday’s game against Phoenix.",
+      "evidence": "The Warriors’ injury update and Reuters confirm the team’s assessment and reported availability. No measured viral data."
     },
     {
       "id": "us-ai-chip-export-bill-signature-2026-12-27",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T12:57:31.000Z",
+  "pagesCheckedAt": "2026-12-29T13:57:52.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T12:57:31.000Z",
+    "checkedAt": "2026-12-29T13:57:52.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
