@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:57:23.000Z",
+  "updatedAt": "2026-12-29T01:58:08.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T00:57:23.000Z",
+    "checkedAt": "2026-12-29T01:58:08.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T00:57:23.000Z",
+  "trendsCheckedAt": "2026-12-29T01:58:08.000Z",
   "trends": [
     {
       "id": "prysmian-tkh-fiber-deal-2026-12-28",
@@ -212,14 +212,14 @@
       "evidence": "Phys.org published Chapman University’s account of the observation and linked the Astronomy & Astrophysics paper. A companion Nature Communications study describes the laboratory spectroscopy. No measured viral data."
     },
     {
-      "id": "nfl-bears-lions-playoff-berths-2026-12-25",
-      "title": "Lions enter Monday’s Giants game with a playoff berth secured",
-      "publisher": "NFL",
-      "date": "2026-12-25",
+      "id": "nfl-playoff-picture-week-16-2026-12-28",
+      "title": "Week 16 sharpens the NFL playoff picture",
+      "publisher": "SB Nation",
+      "date": "2026-12-28",
       "category": "U.S. sports",
-      "url": "https://amp.nfl.com/news/bears-lions-clinch-playoff-berths-packers-loss",
-      "summary": "Chicago’s 21–19 Christmas Day win over Green Bay put both the Bears and Detroit Lions into the playoffs. Detroit faces the New York Giants on Monday before meeting Chicago in Week 17.",
-      "evidence": "The NFL, Detroit Lions and Detroit Free Press confirmed Detroit’s playoff berth and upcoming matchups. No measured viral data."
+      "url": "https://www.sbnation.com/nfl/1141209/playoff-picture-week-16-lions-giants-broncos-jaguars",
+      "summary": "Chicago and Detroit have secured NFC playoff spots. Their remaining divisional race gives Detroit’s Monday game against the Giants added significance.",
+      "evidence": "SB Nation’s playoff roundup and ESPN’s game coverage corroborate the matchup, with Detroit’s clinched berth also reported in prior coverage. No measured viral data."
     },
     {
       "id": "ghana-laboratory-workers-strike-hearing-2026-12-28",
@@ -232,14 +232,14 @@
       "evidence": "MyJoyOnline reported the outcome of the talks. The commission’s executive secretary separately told 3FM that the union had submitted a letter calling off its strike. No measured viral data."
     },
     {
-      "id": "us-labor-department-joint-employer-rule-2026-12-28",
-      "title": "U.S. Labor Department narrows joint-employer standard",
+      "id": "wall-street-tech-pullback-2026-12-28",
+      "title": "Wall Street closes lower as technology shares fall",
       "publisher": "Reuters",
       "date": "2026-12-28",
-      "category": "U.S. labor & business",
-      "url": "https://www.reuters.com/legal/government/trump-administration-raises-bar-make-companies-liable-contract-worker-pay-2026-12-28/",
-      "summary": "The Labor Department announced a final rule narrowing when a business can share responsibility for minimum wage and overtime owed to another company’s workers.",
-      "evidence": "Reuters and HR Dive separately reported the Labor Department’s December 28 announcement. No measured viral data."
+      "category": "Business & economy",
+      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
+      "summary": "The Dow, S&P 500 and Nasdaq all fell Monday as technology shares weakened and investors weighed U.S. strikes in Cuba and tighter restrictions on advanced chip exports.",
+      "evidence": "Reuters and Associated Press reported the market declines. No measured viral data."
     },
     {
       "id": "us-holiday-storm-travel-2026-12-26",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T00:57:23.000Z",
+  "pagesCheckedAt": "2026-12-29T01:58:08.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T00:57:23.000Z",
+    "checkedAt": "2026-12-29T01:58:08.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
