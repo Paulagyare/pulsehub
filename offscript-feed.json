@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T22:57:52.000Z",
+  "updatedAt": "2026-12-29T23:57:30.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T22:57:52.000Z",
+    "checkedAt": "2026-12-29T23:57:30.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T22:57:52.000Z",
+  "trendsCheckedAt": "2026-12-29T23:57:30.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -222,6 +222,16 @@
       "evidence": "Reuters and The Wall Street Journal reported the FCC application and proposed satellite count. No measured viral data."
     },
     {
+      "id": "wizkid-taste-the-culture-accra-2026-12-28",
+      "title": "Wizkid headlines Accra’s Taste the Culture festival",
+      "publisher": "Ghana News Agency",
+      "date": "2026-12-28",
+      "category": "Ghana & music",
+      "url": "https://gna.org.gh/2026/12/wizkid-brings-december-in-gh-alive-with-dazzling-performance-at-taste-the-culture-festival/",
+      "summary": "Nigerian singer Wizkid performed with a live band at Accra’s El-Wak Sports Stadium. The festival also featured Ghanaian acts including Stonebwoy, King Promise and R2Bees, alongside local food and arts.",
+      "evidence": "Ghana News Agency and Graphic Online reported on the concert and its performers. No measured viral data."
+    },
+    {
       "id": "times-square-new-year-ball-crystal-designs-2026-12-27",
       "title": "Times Square unveils three crystal designs for the New Year’s Eve ball",
       "publisher": "Times Square Alliance",
@@ -230,16 +240,6 @@
       "url": "https://www.timessquarenyc.org/news-and-press-releases/waterford-unveils-2027-crystal-designs-for-times-square-new-years-eve-ball",
       "summary": "Organizers unveiled three Waterford crystal designs for the ball that will mark the start of 2027 in New York. The designs represent love, friendship and adventure.",
       "evidence": "Times Square New Year’s Eve co-organizers announced the designs on December 27. Reuters also reported on the unveiling. No measured viral data."
-    },
-    {
-      "id": "ghana-forestry-commission-year-end-review-2026-12-29",
-      "title": "Ghana’s forestry review highlights low prosecution count for illegal mining",
-      "publisher": "Graphic Online",
-      "date": "2026-12-29",
-      "category": "Ghana & environment",
-      "url": "https://www.graphic.com.gh/news/general-news/two-forest-guards-shot-dead-by-poachers-in-2026-only-28-of-722-galamsey-suspects-prosecuted.html",
-      "summary": "Ghana’s Forestry Commission said 28 of 722 people arrested over suspected illegal mining in forest reserves in 2026 had been prosecuted. The agency also reported injuries and deaths among forest protection staff during the year.",
-      "evidence": "Graphic Online and Ghana News Agency reported the same prosecution figures from the Forestry Commission. No measured viral data."
     },
     {
       "id": "caf-afcon-2028-host-decision-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T22:57:52.000Z",
+  "pagesCheckedAt": "2026-12-29T23:57:30.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T22:57:52.000Z",
+    "checkedAt": "2026-12-29T23:57:30.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
