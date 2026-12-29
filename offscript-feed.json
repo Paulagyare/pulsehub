@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:57:37.000Z",
+  "updatedAt": "2026-12-29T15:57:47.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T14:57:37.000Z",
+    "checkedAt": "2026-12-29T15:57:47.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T14:57:37.000Z",
+  "trendsCheckedAt": "2026-12-29T15:57:47.000Z",
   "trends": [
     {
       "id": "global-stock-markets-december-29-2026",
@@ -222,14 +222,14 @@
       "evidence": "Times Square New Year’s Eve co-organizers announced the designs on December 27. Reuters also reported on the unveiling. No measured viral data."
     },
     {
-      "id": "ghana-agordome-keta-water-project-2026-12-28",
-      "title": "Ghana sets two-year target to finish stalled Agordome–Keta water project",
-      "publisher": "Citi Newsroom",
-      "date": "2026-12-28",
-      "category": "Ghana & public services",
-      "url": "https://www.citinewsroom.com/2026/12/govt-sets-two-year-timeline-for-stalled-agordome-keta-water-project/",
-      "summary": "Ghana’s water resources minister outlined a target for completing a stalled project intended to improve access to drinking water in coastal Volta Region communities. The minister said outstanding contractor payments had held up construction.",
-      "evidence": "Citi Newsroom and Ghana News Agency reported the minister’s completion target and the payment-related delay. No measured viral data."
+      "id": "ghana-forestry-commission-year-end-review-2026-12-29",
+      "title": "Ghana’s forestry review highlights low prosecution count for illegal mining",
+      "publisher": "Graphic Online",
+      "date": "2026-12-29",
+      "category": "Ghana & environment",
+      "url": "https://www.graphic.com.gh/news/general-news/two-forest-guards-shot-dead-by-poachers-in-2026-only-28-of-722-galamsey-suspects-prosecuted.html",
+      "summary": "Ghana’s Forestry Commission said 28 of 722 people arrested over suspected illegal mining in forest reserves in 2026 had been prosecuted. The agency also reported injuries and deaths among forest protection staff during the year.",
+      "evidence": "Graphic Online and Ghana News Agency reported the same prosecution figures from the Forestry Commission. No measured viral data."
     },
     {
       "id": "caf-afcon-2028-host-decision-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T14:57:37.000Z",
+  "pagesCheckedAt": "2026-12-29T15:57:47.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T14:57:37.000Z",
+    "checkedAt": "2026-12-29T15:57:47.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
