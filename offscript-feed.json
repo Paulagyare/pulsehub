@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T21:57:27.000Z",
+  "updatedAt": "2026-12-29T22:57:52.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T21:57:27.000Z",
+    "checkedAt": "2026-12-29T22:57:52.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,18 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T21:57:27.000Z",
+  "trendsCheckedAt": "2026-12-29T22:57:52.000Z",
   "trends": [
+    {
+      "id": "california-atmospheric-river-new-year-2026-12-29",
+      "title": "California braces for heavy rain and mountain snow around New Year’s",
+      "publisher": "Associated Press",
+      "date": "2026-12-29",
+      "category": "U.S. weather",
+      "url": "https://apnews.com/article/b476e672f1d59091b2cf89a32829f3b9",
+      "summary": "A series of Pacific storms is forecast to bring heavy rain to coastal California and snow to the Sierra Nevada around New Year’s. Forecasters flagged flooding and debris-flow risks near recent wildfire burn areas.",
+      "evidence": "The Associated Press and The Washington Post reported the forecast. The National Weather Service flagged excessive rainfall and potential debris flows. No measured viral data."
+    },
     {
       "id": "global-stock-markets-december-29-2026",
       "title": "U.S. stocks close lower as large technology shares retreat",
@@ -252,16 +262,6 @@
       "evidence": "MyJoyOnline and Graphic Online both reported the new monthly rate and expected start month. No measured viral data."
     },
     {
-      "id": "us-ai-chip-export-bill-signature-2026-12-27",
-      "title": "Trump says he’ll let the AI chip export bill become law unsigned",
-      "publisher": "Reuters",
-      "date": "2026-12-27",
-      "category": "Technology & policy",
-      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
-      "summary": "President Donald Trump said he would let a bill restricting China’s access to advanced AI chips take effect without signing it. The measure would require chip tracking and tighten controls on exports of chipmaking equipment.",
-      "evidence": "Reuters reported Trump’s statement and the bill’s provisions. Associated Press separately explained the restrictions and their potential effects on suppliers. No measured viral data."
-    },
-    {
       "id": "fda-covid-device-emergency-authorizations-end-2026-12-28",
       "title": "FDA confirms end of COVID-19 medical-device emergency authorizations",
       "publisher": "Reuters",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T21:57:27.000Z",
+  "pagesCheckedAt": "2026-12-29T22:57:52.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T21:57:27.000Z",
+    "checkedAt": "2026-12-29T22:57:52.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
