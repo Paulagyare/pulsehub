@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:57:28.000Z",
+  "updatedAt": "2026-12-29T11:57:43.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T10:57:28.000Z",
+    "checkedAt": "2026-12-29T11:57:43.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T10:57:28.000Z",
+  "trendsCheckedAt": "2026-12-29T11:57:43.000Z",
   "trends": [
     {
       "id": "global-stock-markets-december-29-2026",
@@ -252,14 +252,14 @@
       "evidence": "Associated Press and The Washington Post reported the travel and power disruptions. No measured viral data."
     },
     {
-      "id": "finland-russia-airspace-stubb-putin-2026-12-28",
-      "title": "Finland asks Russia for a full explanation of airspace violation",
-      "publisher": "Office of the President of Finland",
-      "date": "2026-12-28",
-      "category": "World news",
-      "url": "https://www.presidentti.fi/en/president-stubb-in-telephone-conversation-with-president-putin/",
-      "summary": "Finland’s president said Vladimir Putin acknowledged during a December 28 call that a Russian missile had entered Finnish airspace and attributed it to a malfunction. Finland asked Russia for a full explanation and cooperation with the investigation.",
-      "evidence": "Finland’s presidential office released a readout of the call, and Reuters corroborated the acknowledgment. No measured viral data."
+      "id": "us-ai-chip-export-bill-signature-2026-12-27",
+      "title": "Trump says he’ll let the AI chip export bill become law unsigned",
+      "publisher": "Reuters",
+      "date": "2026-12-27",
+      "category": "Technology & policy",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "summary": "President Donald Trump said he would let a bill restricting China’s access to advanced AI chips take effect without signing it. The measure would require chip tracking and tighten controls on exports of chipmaking equipment.",
+      "evidence": "Reuters reported Trump’s statement and the bill’s provisions. Associated Press separately explained the restrictions and their potential effects on suppliers. No measured viral data."
     },
     {
       "id": "wizkid-taste-the-culture-accra-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T10:57:28.000Z",
+  "pagesCheckedAt": "2026-12-29T11:57:43.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T10:57:28.000Z",
+    "checkedAt": "2026-12-29T11:57:43.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
