@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T04:57:33.000Z",
+  "updatedAt": "2026-12-29T05:57:32.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T04:57:33.000Z",
+    "checkedAt": "2026-12-29T05:57:32.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T04:57:33.000Z",
+  "trendsCheckedAt": "2026-12-29T05:57:32.000Z",
   "trends": [
     {
       "id": "us-goods-trade-gap-november-2026-12-28",
@@ -222,14 +222,14 @@
       "evidence": "ESPN’s game recap and the Detroit Lions’ official recap confirm the score and division-title stakes. No measured viral data."
     },
     {
-      "id": "ghana-laboratory-workers-strike-hearing-2026-12-28",
-      "title": "Ghana’s laboratory workers suspend nationwide strike after talks",
-      "publisher": "MyJoyOnline",
+      "id": "takoradi-ankos-hiv-testing-outreach-2026-12-28",
+      "title": "Ghana AIDS Commission brings HIV testing outreach to Takoradi festival",
+      "publisher": "Ghana News Agency",
       "date": "2026-12-28",
-      "category": "Ghana & health services",
-      "url": "https://www.myjoyonline.com/melpwu-suspends-nationwide-strike-after-talks-with-nlc-and-korle-bu-management/",
-      "summary": "Ghana’s Medical Laboratory Professional Workers’ Union suspended its nationwide strike after meeting the National Labour Commission and Korle Bu Teaching Hospital management. The dispute concerned who oversees the hospital’s laboratory services.",
-      "evidence": "MyJoyOnline reported the outcome of the talks. The commission’s executive secretary separately told 3FM that the union had submitted a letter calling off its strike. No measured viral data."
+      "category": "Ghana & public health",
+      "url": "https://gna.org.gh/2026/12/ghana-aids-commission-distributes-condoms-hiv-test-kits-at-ankos-festival/",
+      "summary": "The commission’s youth outreach team distributed HIV self-testing kits and condoms at Takoradi’s Ankos masquerade festival and spoke with attendees about testing and prevention.",
+      "evidence": "Ghana News Agency reported from the festival and quoted the commission’s youth desk coordinator. The commission confirms its broader role in community testing. No measured viral data."
     },
     {
       "id": "ghana-mango-producer-price-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T04:57:33.000Z",
+  "pagesCheckedAt": "2026-12-29T05:57:32.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T04:57:33.000Z",
+    "checkedAt": "2026-12-29T05:57:32.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
