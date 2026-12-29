@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T02:57:56.000Z",
+  "updatedAt": "2026-12-29T03:57:35.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T02:57:56.000Z",
+    "checkedAt": "2026-12-29T03:57:35.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T02:57:56.000Z",
+  "trendsCheckedAt": "2026-12-29T03:57:35.000Z",
   "trends": [
     {
       "id": "prysmian-tkh-fiber-deal-2026-12-28",
@@ -232,14 +232,14 @@
       "evidence": "MyJoyOnline reported the outcome of the talks. The commission’s executive secretary separately told 3FM that the union had submitted a letter calling off its strike. No measured viral data."
     },
     {
-      "id": "wall-street-tech-pullback-2026-12-28",
-      "title": "Wall Street closes lower as technology shares fall",
-      "publisher": "Reuters",
+      "id": "ghana-mango-producer-price-2026-12-28",
+      "title": "Ghana sets a minimum producer price for fresh mangoes",
+      "publisher": "Ghana News Agency",
       "date": "2026-12-28",
-      "category": "Business & economy",
-      "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/",
-      "summary": "The Dow, S&P 500 and Nasdaq all fell Monday as technology shares weakened and investors weighed U.S. strikes in Cuba and tighter restrictions on advanced chip exports.",
-      "evidence": "Reuters and Associated Press reported the market declines. No measured viral data."
+      "category": "Ghana & agriculture",
+      "url": "https://gna.org.gh/2026/12/tcda-sets-fresh-mango-producer-price-at-gh%C2%A24-60-per-kilogramme/",
+      "summary": "Ghana’s Tree Crops Development Authority announced a minimum mango producer price of GH¢4.60 per kilogram for the 2026 minor season after consulting growers, exporters and other industry representatives.",
+      "evidence": "Ghana News Agency reported the authority’s announcement. News Ghana also covered the price decision. No measured viral data."
     },
     {
       "id": "us-holiday-storm-travel-2026-12-26",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T02:57:56.000Z",
+  "pagesCheckedAt": "2026-12-29T03:57:35.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T02:57:56.000Z",
+    "checkedAt": "2026-12-29T03:57:35.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
