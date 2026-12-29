@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:57:30.000Z",
+  "updatedAt": "2026-12-29T18:57:38.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T17:57:30.000Z",
+    "checkedAt": "2026-12-29T18:57:38.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T17:57:30.000Z",
+  "trendsCheckedAt": "2026-12-29T18:57:38.000Z",
   "trends": [
     {
       "id": "global-stock-markets-december-29-2026",
@@ -193,13 +193,13 @@
     },
     {
       "id": "us-cuba-strike-announcement-2026-12-28",
-      "title": "Ghana checks on citizens in Cuba after U.S. strikes",
-      "publisher": "MyJoyOnline",
-      "date": "2026-12-28",
-      "category": "Ghana & world news",
-      "url": "https://www.myjoyonline.com/ghana-activates-contingency-monitoring-for-citizens-in-cuba-after-us-military-strikes/",
-      "summary": "Ghana’s Foreign Ministry said its embassy in Havana was monitoring the welfare of Ghanaian nationals, including students, after Monday’s U.S. strikes. Ghana urged Washington and Havana to avoid further military action and resolve the dispute through talks.",
-      "evidence": "MyJoyOnline and GhanaBay reported the monitoring from the Foreign Ministry’s statement. Ghana News Agency separately reported Ghana’s call for restraint. No measured viral data."
+      "title": "UN Security Council holds emergency meeting after U.S. strikes on Cuba",
+      "publisher": "Associated Press",
+      "date": "2026-12-29",
+      "category": "World news",
+      "url": "https://apnews.com/article/6abbc8ff56392875063e3f21aeb073dd",
+      "summary": "U.S. and Cuban diplomats presented conflicting accounts at an emergency Security Council meeting on Tuesday. Cuba rejected Washington’s claim that it posed a direct threat, and the UN secretary-general called for restraint and dialogue.",
+      "evidence": "Associated Press and Reuters independently reported on the December 29 meeting. No measured viral data."
     },
     {
       "id": "stash-space-hibernation-research-phase-two-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T17:57:30.000Z",
+  "pagesCheckedAt": "2026-12-29T18:57:38.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T17:57:30.000Z",
+    "checkedAt": "2026-12-29T18:57:38.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
