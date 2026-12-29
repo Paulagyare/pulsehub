@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T19:57:26.000Z",
+  "updatedAt": "2026-12-29T20:57:47.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T19:57:26.000Z",
+    "checkedAt": "2026-12-29T20:57:47.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T19:57:26.000Z",
+  "trendsCheckedAt": "2026-12-29T20:57:47.000Z",
   "trends": [
     {
       "id": "global-stock-markets-december-29-2026",
@@ -193,13 +193,13 @@
     },
     {
       "id": "us-cuba-strike-announcement-2026-12-28",
-      "title": "UN Security Council holds emergency meeting after U.S. strikes on Cuba",
-      "publisher": "Associated Press",
+      "title": "Britain and France distance themselves from U.S. strikes on Cuba at the UN",
+      "publisher": "Reuters",
       "date": "2026-12-29",
       "category": "World news",
-      "url": "https://apnews.com/article/6abbc8ff56392875063e3f21aeb073dd",
-      "summary": "U.S. and Cuban diplomats presented conflicting accounts at an emergency Security Council meeting on Tuesday. Cuba rejected Washington’s claim that it posed a direct threat, and the UN secretary-general called for restraint and dialogue.",
-      "evidence": "Associated Press and Reuters independently reported on the December 29 meeting. No measured viral data."
+      "url": "https://www.reuters.com/world/americas/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-un-2026-12-29/",
+      "summary": "At an emergency Security Council meeting, Britain said it had seen insufficient evidence to justify the U.S. military action. France’s envoy reiterated President Emmanuel Macron’s condemnation of the strikes.",
+      "evidence": "Reuters reported the two governments’ positions. The British government published its envoy’s December 29 statement. No measured viral data."
     },
     {
       "id": "spacex-lunarlink-fcc-application-2026-12-29",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T19:57:26.000Z",
+  "pagesCheckedAt": "2026-12-29T20:57:47.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T19:57:26.000Z",
+    "checkedAt": "2026-12-29T20:57:47.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
