@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:57:52.000Z",
+  "updatedAt": "2026-12-29T14:57:37.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T13:57:52.000Z",
+    "checkedAt": "2026-12-29T14:57:37.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T13:57:52.000Z",
+  "trendsCheckedAt": "2026-12-29T14:57:37.000Z",
   "trends": [
     {
       "id": "global-stock-markets-december-29-2026",
@@ -262,14 +262,14 @@
       "evidence": "Reuters reported Trump’s statement and the bill’s provisions. Associated Press separately explained the restrictions and their potential effects on suppliers. No measured viral data."
     },
     {
-      "id": "wizkid-taste-the-culture-accra-2026-12-28",
-      "title": "Wizkid headlines Accra’s Taste the Culture festival",
-      "publisher": "Ghana News Agency",
+      "id": "fda-covid-device-emergency-authorizations-end-2026-12-28",
+      "title": "FDA confirms end of COVID-19 medical-device emergency authorizations",
+      "publisher": "Reuters",
       "date": "2026-12-28",
-      "category": "Music & culture",
-      "url": "https://gna.org.gh/2026/12/wizkid-brings-december-in-gh-alive-with-dazzling-performance-at-taste-the-culture-festival/",
-      "summary": "Nigerian Afrobeats artist Wizkid performed with a live band at Accra’s El-Wak Sports Stadium. The December in GH festival also featured Ghanaian food, crafts and traditional dance.",
-      "evidence": "Ghana News Agency and Graphic Online independently covered the concert and festival. No measured viral data."
+      "category": "U.S. public health",
+      "url": "https://www.reuters.com/legal/litigation/us-fda-ends-all-covid-19-medical-device-emergency-use-authorizations-2026-12-28/",
+      "summary": "The FDA confirmed that the emergency authorizations for COVID-19 medical devices, including diagnostic tests and respiratory protective equipment, ended on December 26. The agency directed manufacturers to its guidance on transitioning to normal regulatory operations.",
+      "evidence": "Reuters reported the announcement, and the FDA’s medical-device notice confirms the scope and effective date. No measured viral data."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T13:57:52.000Z",
+  "pagesCheckedAt": "2026-12-29T14:57:37.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T13:57:52.000Z",
+    "checkedAt": "2026-12-29T14:57:37.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
