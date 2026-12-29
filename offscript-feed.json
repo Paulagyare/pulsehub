@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T01:58:08.000Z",
+  "updatedAt": "2026-12-29T02:57:56.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-29T01:58:08.000Z",
+    "checkedAt": "2026-12-29T02:57:56.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-29T01:58:08.000Z",
+  "trendsCheckedAt": "2026-12-29T02:57:56.000Z",
   "trends": [
     {
       "id": "prysmian-tkh-fiber-deal-2026-12-28",
@@ -243,13 +243,13 @@
     },
     {
       "id": "us-holiday-storm-travel-2026-12-26",
-      "title": "Winter storms disrupt holiday travel and threaten flooding on both U.S. coasts",
+      "title": "East Coast storm strands drivers and disrupts holiday flights",
       "publisher": "Associated Press",
       "date": "2026-12-28",
       "category": "U.S. weather & travel",
       "url": "https://apnews.com/article/3c6b66334a3cbdc896a82e4e8771250b",
-      "summary": "A storm brought snow, rain and strong winds to the East Coast, disrupting holiday travel. Forecasters warned of flooding along parts of the Mid-Atlantic and New England coasts and expected another round of heavy rain and mountain snow in California.",
-      "evidence": "Associated Press reported travel disruptions. The National Weather Service’s December 28 outlook corroborated the rainfall and flooding threats. No measured viral data."
+      "summary": "Heavy snow stranded motorists in parts of Virginia, while high winds and rain caused power outages and flight disruptions across the East. A separate Pacific storm was forecast to bring more rain and mountain snow to California.",
+      "evidence": "Associated Press and The Washington Post reported the travel and power disruptions. No measured viral data."
     },
     {
       "id": "dr-congo-ebola-update-2026-12-27",
@@ -262,14 +262,14 @@
       "evidence": "Reuters and Associated Press separately reported the same cumulative figures from the Congolese government’s Dec. 27 update. No measured viral data."
     },
     {
-      "id": "christmas-box-office-avengers-2026-12-27",
-      "title": "Avengers: Doomsday leads the Christmas weekend box office",
-      "publisher": "Associated Press",
-      "date": "2026-12-27",
-      "category": "Film & culture",
-      "url": "https://apnews.com/article/avengers-doomsday-box-office-7b9788518b04a9642e8fc959bfa364e9",
-      "summary": "Studio estimates put the Marvel film at $118 million in its second weekend at North American theaters. Jumanji: Open World opened in second place at an estimated $56 million.",
-      "evidence": "AP and Forbes separately reported Sunday box office estimates. These are ticket revenue figures. No measured social virality data."
+      "id": "wizkid-taste-the-culture-accra-2026-12-28",
+      "title": "Wizkid headlines Accra’s Taste the Culture festival",
+      "publisher": "Ghana News Agency",
+      "date": "2026-12-28",
+      "category": "Music & culture",
+      "url": "https://gna.org.gh/2026/12/wizkid-brings-december-in-gh-alive-with-dazzling-performance-at-taste-the-culture-festival/",
+      "summary": "Nigerian Afrobeats artist Wizkid performed with a live band at Accra’s El-Wak Sports Stadium. The December in GH festival also featured Ghanaian food, crafts and traditional dance.",
+      "evidence": "Ghana News Agency and Graphic Online independently covered the concert and festival. No measured viral data."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-29T01:58:08.000Z",
+  "pagesCheckedAt": "2026-12-29T02:57:56.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-29T01:58:08.000Z",
+    "checkedAt": "2026-12-29T02:57:56.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
