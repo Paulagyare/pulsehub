@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:57:26.000Z",
+  "updatedAt": "2026-12-30T13:57:46.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T12:57:26.000Z",
+    "checkedAt": "2026-12-30T13:57:46.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T12:57:26.000Z",
+  "trendsCheckedAt": "2026-12-30T13:57:46.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -212,14 +212,14 @@
       "evidence": "The Associated Press reported the utility disruptions, citing Ukrainian officials. The Guardian separately reported the Kyiv strikes, and Reuters corroborated the exchange plan. No measured viral data."
     },
     {
-      "id": "us-cuba-strike-announcement-2026-12-28",
-      "title": "FAA narrows Cuba airspace restrictions as flight cancellations continue",
-      "publisher": "Associated Press",
-      "date": "2026-12-29",
-      "category": "World news",
-      "url": "https://apnews.com/article/cuba-us-travel-delays-flight-cancellations-8676e19ea83b66c1d08f15898d5cde0d",
-      "summary": "The FAA eased its broad restriction on U.S. flights through Cuban airspace on Dec. 29 while keeping limits over eastern Cuba. Miami International Airport said commercial flights between Miami and Cuba were canceled through Jan. 1.",
-      "evidence": "The Associated Press and Reuters reported the narrower restrictions and continued travel disruption. The Associated Press attributed the Miami cancellations to the airport. No measured viral data."
+      "id": "times-square-good-riddance-day-2026-12-28",
+      "title": "Times Square marks its 20th Good Riddance Day",
+      "publisher": "CBS New York",
+      "date": "2026-12-28",
+      "category": "Human interest",
+      "url": "https://www.cbsnews.com/newyork/news/times-square-good-riddance-day-2026/",
+      "summary": "New Yorkers and visitors wrote down experiences they wanted to leave behind in 2026 and handed them in to be shredded. Rain moved the annual Times Square tradition indoors this year.",
+      "evidence": "CBS New York and ABC7 New York reported on the event. ABC7 reported that rain moved it indoors. No measured viral data."
     },
     {
       "id": "iss-cooling-system-spacewalk-2026-12-29",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T12:57:26.000Z",
+  "pagesCheckedAt": "2026-12-30T13:57:46.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T12:57:26.000Z",
+    "checkedAt": "2026-12-30T13:57:46.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
