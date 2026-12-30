@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T16:57:26.000Z",
+  "updatedAt": "2026-12-30T17:57:27.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T16:57:26.000Z",
+    "checkedAt": "2026-12-30T17:57:27.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T16:57:26.000Z",
+  "trendsCheckedAt": "2026-12-30T17:57:27.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -242,14 +242,14 @@
       "evidence": "Ghana News Agency and Graphic Online reported on the concert and its performers. No measured viral data."
     },
     {
-      "id": "cooper-flagg-triple-double-miami-2026-12-29",
-      "title": "Cooper Flagg’s 39-point triple-double leads Dallas past Miami",
-      "publisher": "Field Level Media via Reuters",
-      "date": "2026-12-30",
-      "category": "U.S. sports",
-      "url": "https://www.reuters.com/sports/basketball/cooper-flagg-posts-monster-triple-double-mavs-roll-past-heat--flm-2026-12-30/",
-      "summary": "Flagg finished with 39 points, 11 rebounds and 10 assists on Dec. 29 as the Mavericks beat the Heat 115–99. It was his second career triple-double.",
-      "evidence": "Field Level Media and ESPN reported the stat line. The Associated Press recap on NBA.com confirmed the score and triple-double. No measured viral data."
+      "id": "vatican-papal-household-puppy-max-2026-12-29",
+      "title": "Vatican confirms Pope Leo XIV’s household is caring for a puppy named Max",
+      "publisher": "Associated Press",
+      "date": "2026-12-29",
+      "category": "Human interest",
+      "url": "https://apnews.com/article/a80099b39cb2798825d1251988865d35",
+      "summary": "The Vatican published the first official photos of Max, a six-month-old chow chow given anonymously to Pope Leo XIV. Members of the papal household are sharing responsibility for his care.",
+      "evidence": "Vatican News confirmed the gift and published official photos. The Associated Press and The Guardian reported the announcement. No measured viral data."
     },
     {
       "id": "caf-afcon-2028-host-decision-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T16:57:26.000Z",
+  "pagesCheckedAt": "2026-12-30T17:57:27.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T16:57:26.000Z",
+    "checkedAt": "2026-12-30T17:57:27.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
