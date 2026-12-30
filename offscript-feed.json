@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T01:57:20.000Z",
+  "updatedAt": "2026-12-30T02:57:13.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T01:57:20.000Z",
+    "checkedAt": "2026-12-30T02:57:13.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T01:57:20.000Z",
+  "trendsCheckedAt": "2026-12-30T02:57:13.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
-      "title": "California braces for heavy rain and mountain snow around New Year’s",
-      "publisher": "Associated Press",
+      "title": "Downtown Los Angeles cancels New Year’s Eve celebration ahead of California storms",
+      "publisher": "Los Angeles Times",
       "date": "2026-12-29",
       "category": "U.S. weather",
-      "url": "https://apnews.com/article/b476e672f1d59091b2cf89a32829f3b9",
-      "summary": "A series of Pacific storms is forecast to bring heavy rain to coastal California and snow to the Sierra Nevada around New Year’s. Forecasters flagged flooding and debris-flow risks near recent wildfire burn areas.",
-      "evidence": "The Associated Press and The Washington Post reported the forecast. The National Weather Service flagged excessive rainfall and potential debris flows. No measured viral data."
+      "url": "https://www.latimes.com/california/story/2026-12-29/downtown-la-new-years-celebration-canceled-due-to-incoming-storms",
+      "summary": "Gloria Molina Grand Park called off its free New Year’s Eve celebration because of forecast heavy rain and lightning. The downtown event was set to include live music and a midnight countdown at City Hall.",
+      "evidence": "The park confirmed the cancellation. The Los Angeles Times and CBS Los Angeles reported the decision. No measured viral data."
     },
     {
       "id": "global-stock-markets-december-29-2026",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T01:57:20.000Z",
+  "pagesCheckedAt": "2026-12-30T02:57:13.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T01:57:20.000Z",
+    "checkedAt": "2026-12-30T02:57:13.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
