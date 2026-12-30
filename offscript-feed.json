@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T03:57:17.000Z",
+  "updatedAt": "2026-12-30T04:57:21.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T03:57:17.000Z",
+    "checkedAt": "2026-12-30T04:57:21.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T03:57:17.000Z",
+  "trendsCheckedAt": "2026-12-30T04:57:21.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -262,14 +262,14 @@
       "evidence": "Graphic Online and Reuters reported the deadline, which CAF confirmed in its December 28 statement. No measured viral data."
     },
     {
-      "id": "fda-covid-device-emergency-authorizations-end-2026-12-28",
-      "title": "FDA confirms end of COVID-19 medical-device emergency authorizations",
+      "id": "us-measles-cdc-year-end-count-2026-12-29",
+      "title": "U.S. measles tally approaches 10,000 confirmed cases in 2026",
       "publisher": "Reuters",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "category": "U.S. public health",
-      "url": "https://www.reuters.com/legal/litigation/us-fda-ends-all-covid-19-medical-device-emergency-use-authorizations-2026-12-28/",
-      "summary": "The FDA confirmed that the emergency authorizations for COVID-19 medical devices, including diagnostic tests and respiratory protective equipment, ended on December 26. The agency directed manufacturers to its guidance on transitioning to normal regulatory operations.",
-      "evidence": "Reuters reported the announcement, and the FDA’s medical-device notice confirms the scope and effective date. No measured viral data."
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/",
+      "summary": "The CDC’s year-to-date tally reached 9,934 confirmed measles cases as of Dec. 28. The agency also reported a 23rd measles-related death, up from 22 in its Dec. 18 update.",
+      "evidence": "Reuters and the Associated Press reported the same case and death counts from the CDC update. No measured viral data."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T03:57:17.000Z",
+  "pagesCheckedAt": "2026-12-30T04:57:21.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T03:57:17.000Z",
+    "checkedAt": "2026-12-30T04:57:21.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
