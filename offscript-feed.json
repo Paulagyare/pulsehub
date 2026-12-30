@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T04:57:21.000Z",
+  "updatedAt": "2026-12-30T05:57:31.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T04:57:21.000Z",
+    "checkedAt": "2026-12-30T05:57:31.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T04:57:21.000Z",
+  "trendsCheckedAt": "2026-12-30T05:57:31.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -200,6 +200,16 @@
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
       "summary": "Technology shares weakened in early Wednesday trading in Asia, with benchmark indexes in Japan and South Korea lower in Reuters’ snapshot. Investors were awaiting the minutes from the Federal Reserve’s December meeting for clues about its next rate decisions.",
       "evidence": "Reuters reported early trading moves, and The Wall Street Journal also reported weakness in Tokyo chip shares ahead of the Fed release. No measured viral data."
+    },
+    {
+      "id": "russia-ukraine-year-end-prisoner-swap-2026-12-29",
+      "title": "Russia and Ukraine plan a year-end prisoner exchange",
+      "publisher": "Reuters",
+      "date": "2026-12-29",
+      "category": "World news",
+      "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+      "summary": "Russia and Ukraine are expected to exchange 700 prisoners of war each over Dec. 30 and 31. Ukraine’s prisoner-of-war coordination headquarters confirmed the plan to RBC-Ukraine.",
+      "evidence": "Reuters reported the Russian negotiator’s announcement. Hromadske reported confirmation from Ukraine’s coordination headquarters via RBC-Ukraine. No measured viral data."
     },
     {
       "id": "us-cuba-strike-announcement-2026-12-28",
@@ -240,16 +250,6 @@
       "url": "https://www.reuters.com/sports/week-17-playoff-scenarios-lions-bears-set-battle-nfc-north-title--flm-2026-12-29/",
       "summary": "Detroit and Chicago enter their Week 17 matchup at 12–3 with playoff berths secured. The winner clinches the NFC North, settling the division with one regular-season week left.",
       "evidence": "Field Level Media reported the matchup and clinching scenario. The NFL published its official Week 17 playoff scenarios. No measured viral data."
-    },
-    {
-      "id": "times-square-new-year-ball-crystal-designs-2026-12-27",
-      "title": "Times Square unveils three crystal designs for the New Year’s Eve ball",
-      "publisher": "Times Square Alliance",
-      "date": "2026-12-27",
-      "category": "U.S. culture",
-      "url": "https://www.timessquarenyc.org/news-and-press-releases/waterford-unveils-2027-crystal-designs-for-times-square-new-years-eve-ball",
-      "summary": "Organizers unveiled three Waterford crystal designs for the ball that will mark the start of 2027 in New York. The designs represent love, friendship and adventure.",
-      "evidence": "Times Square New Year’s Eve co-organizers announced the designs on December 27. Reuters also reported on the unveiling. No measured viral data."
     },
     {
       "id": "caf-afcon-2028-host-decision-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T04:57:21.000Z",
+  "pagesCheckedAt": "2026-12-30T05:57:31.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T04:57:21.000Z",
+    "checkedAt": "2026-12-30T05:57:31.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
