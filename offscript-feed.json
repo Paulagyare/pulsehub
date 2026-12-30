@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T15:57:39.000Z",
+  "updatedAt": "2026-12-30T16:57:26.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T15:57:39.000Z",
+    "checkedAt": "2026-12-30T16:57:26.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T15:57:39.000Z",
+  "trendsCheckedAt": "2026-12-30T16:57:26.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -203,23 +203,23 @@
     },
     {
       "id": "russia-ukraine-year-end-prisoner-swap-2026-12-29",
-      "title": "Russian strikes hit Ukraine ahead of planned prisoner exchange",
+      "title": "Russia and Ukraine exchange 700 prisoners of war",
       "publisher": "Associated Press",
       "date": "2026-12-30",
       "category": "World news",
       "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116",
-      "summary": "Russian strikes hit Kyiv overnight as Russia and Ukraine prepared to exchange 700 prisoners of war each. Ukrainian officials reported disruptions to power and water service in parts of Kyiv and Odesa.",
-      "evidence": "The Associated Press reported the utility disruptions, citing Ukrainian officials. The Guardian separately reported the Kyiv strikes, and Reuters corroborated the exchange plan. No measured viral data."
+      "summary": "Russia and Ukraine each returned 350 prisoners of war in an exchange in Belarus on Dec. 30, officials said. A second round was expected on Dec. 31.",
+      "evidence": "The Associated Press and Euronews reported the exchange and the planned second round. No measured viral data."
     },
     {
-      "id": "times-square-good-riddance-day-2026-12-28",
-      "title": "Times Square marks its 20th Good Riddance Day",
-      "publisher": "CBS New York",
-      "date": "2026-12-28",
-      "category": "Human interest",
-      "url": "https://www.cbsnews.com/newyork/news/times-square-good-riddance-day-2026/",
-      "summary": "New Yorkers and visitors wrote down experiences they wanted to leave behind in 2026 and handed them in to be shredded. Rain moved the annual Times Square tradition indoors this year.",
-      "evidence": "CBS New York and ABC7 New York reported on the event. ABC7 reported that rain moved it indoors. No measured viral data."
+      "id": "google-gemini-code-breach-disclosure-2026-12-29",
+      "title": "Google says an intruder stole code for two Gemini AI models",
+      "publisher": "Reuters",
+      "date": "2026-12-29",
+      "category": "Technology & AI",
+      "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+      "summary": "Google disclosed that an intruder copied software code associated with two Gemini 4 models while the models were being tested. The company said the intrusion took place over Christmas Eve and Christmas Day.",
+      "evidence": "Reuters and the Associated Press reported the disclosure, citing Google. No measured viral data."
     },
     {
       "id": "iss-cooling-system-spacewalk-2026-12-29",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T15:57:39.000Z",
+  "pagesCheckedAt": "2026-12-30T16:57:26.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T15:57:39.000Z",
+    "checkedAt": "2026-12-30T16:57:26.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
