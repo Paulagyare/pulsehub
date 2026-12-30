@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T05:57:31.000Z",
+  "updatedAt": "2026-12-30T06:57:16.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T05:57:31.000Z",
+    "checkedAt": "2026-12-30T06:57:16.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T05:57:31.000Z",
+  "trendsCheckedAt": "2026-12-30T06:57:16.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -193,13 +193,13 @@
     },
     {
       "id": "asia-markets-fed-minutes-2026-12-30",
-      "title": "Asian chip shares weaken ahead of Federal Reserve minutes",
+      "title": "Asian markets diverge ahead of Federal Reserve minutes",
       "publisher": "Reuters",
       "date": "2026-12-30",
       "category": "Business & economy",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
-      "summary": "Technology shares weakened in early Wednesday trading in Asia, with benchmark indexes in Japan and South Korea lower in Reuters’ snapshot. Investors were awaiting the minutes from the Federal Reserve’s December meeting for clues about its next rate decisions.",
-      "evidence": "Reuters reported early trading moves, and The Wall Street Journal also reported weakness in Tokyo chip shares ahead of the Fed release. No measured viral data."
+      "summary": "Japan’s Nikkei and Hong Kong shares rose during Wednesday trading, while South Korea’s Kospi fell. Investors were awaiting the Federal Reserve’s December meeting minutes for clues about the path of U.S. interest rates.",
+      "evidence": "Reuters and the Associated Press reported the regional market moves and the pending Fed release. No measured viral data."
     },
     {
       "id": "russia-ukraine-year-end-prisoner-swap-2026-12-29",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T05:57:31.000Z",
+  "pagesCheckedAt": "2026-12-30T06:57:16.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T05:57:31.000Z",
+    "checkedAt": "2026-12-30T06:57:16.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
