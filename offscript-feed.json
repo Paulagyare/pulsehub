@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T22:57:43.000Z",
+  "updatedAt": "2026-12-30T23:57:21.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T22:57:43.000Z",
+    "checkedAt": "2026-12-30T23:57:21.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T22:57:43.000Z",
+  "trendsCheckedAt": "2026-12-30T23:57:21.000Z",
   "trends": [
     {
       "id": "ghana-safe4all-farm-weather-tools-2026-12-30",
@@ -232,14 +232,14 @@
       "evidence": "Reuters and the NBA game recap confirm the score and stat line. No measured viral data."
     },
     {
-      "id": "california-atmospheric-river-new-year-2026-12-29",
-      "title": "Winter storm brings flood and blizzard risks to California",
-      "publisher": "Associated Press",
+      "id": "el-nino-pacific-impacts-december-2026",
+      "title": "Strong El Niño is expected to persist into early 2027",
+      "publisher": "The Guardian",
       "date": "2026-12-30",
-      "category": "U.S. weather",
-      "url": "https://apnews.com/article/extreme-weather-storm-atmospheric-river-california-ffe48bea22cfd558ddaefb13eaa188ce",
-      "summary": "A winter storm moved into California late Tuesday. Heavy rain threatened flooding along the coast and in Southern California, while forecasters warned of whiteout conditions in the mountains. Several Southern California New Year’s celebrations were canceled.",
-      "evidence": "The Associated Press reported the storm’s arrival and cited National Weather Service forecasts. ABC7 reported flood risks and the cancellation of several holiday events. No measured viral data."
+      "category": "Climate science",
+      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "summary": "Exceptionally warm waters in the tropical Pacific are disrupting rainfall patterns. The Guardian reported flooding and displacement in parts of South America, and NOAA’s Dec. 29 outlook indicated that a strong or very strong El Niño was likely to continue through March 2027.",
+      "evidence": "The Guardian and Financial Times reported impacts in South America. NOAA and the World Meteorological Organization corroborate the strength and expected duration of El Niño. No measured viral data."
     },
     {
       "id": "federal-reserve-december-2026-minutes-release",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T22:57:43.000Z",
+  "pagesCheckedAt": "2026-12-30T23:57:21.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T22:57:43.000Z",
+    "checkedAt": "2026-12-30T23:57:21.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
