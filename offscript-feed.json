@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:57:20.000Z",
+  "updatedAt": "2026-12-30T09:57:28.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T08:57:20.000Z",
+    "checkedAt": "2026-12-30T09:57:28.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T08:57:20.000Z",
+  "trendsCheckedAt": "2026-12-30T09:57:28.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -242,14 +242,14 @@
       "evidence": "Ghana News Agency and Graphic Online reported on the concert and its performers. No measured viral data."
     },
     {
-      "id": "nfl-week-17-nfc-north-lions-bears-2026-12-29",
-      "title": "Lions and Bears meet with the NFC North title on the line",
+      "id": "cooper-flagg-triple-double-miami-2026-12-29",
+      "title": "Cooper Flagg’s 39-point triple-double leads Dallas past Miami",
       "publisher": "Field Level Media via Reuters",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "category": "U.S. sports",
-      "url": "https://www.reuters.com/sports/week-17-playoff-scenarios-lions-bears-set-battle-nfc-north-title--flm-2026-12-29/",
-      "summary": "Detroit and Chicago enter their Week 17 matchup at 12–3 with playoff berths secured. The winner clinches the NFC North, settling the division with one regular-season week left.",
-      "evidence": "Field Level Media reported the matchup and clinching scenario. The NFL published its official Week 17 playoff scenarios. No measured viral data."
+      "url": "https://www.reuters.com/sports/basketball/cooper-flagg-posts-monster-triple-double-mavs-roll-past-heat--flm-2026-12-30/",
+      "summary": "Flagg finished with 39 points, 11 rebounds and 10 assists on Dec. 29 as the Mavericks beat the Heat 115–99. It was his second career triple-double.",
+      "evidence": "Field Level Media and ESPN reported the stat line. The Associated Press recap on NBA.com confirmed the score and triple-double. No measured viral data."
     },
     {
       "id": "caf-afcon-2028-host-decision-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T08:57:20.000Z",
+  "pagesCheckedAt": "2026-12-30T09:57:28.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T08:57:20.000Z",
+    "checkedAt": "2026-12-30T09:57:28.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
