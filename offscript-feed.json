@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T02:57:13.000Z",
+  "updatedAt": "2026-12-30T03:57:17.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T02:57:13.000Z",
+    "checkedAt": "2026-12-30T03:57:17.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T02:57:13.000Z",
+  "trendsCheckedAt": "2026-12-30T03:57:17.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -192,14 +192,14 @@
       "evidence": "The park confirmed the cancellation. The Los Angeles Times and CBS Los Angeles reported the decision. No measured viral data."
     },
     {
-      "id": "global-stock-markets-december-29-2026",
-      "title": "U.S. stocks close lower as large technology shares retreat",
-      "publisher": "Associated Press",
-      "date": "2026-12-29",
+      "id": "asia-markets-fed-minutes-2026-12-30",
+      "title": "Asian chip shares weaken ahead of Federal Reserve minutes",
+      "publisher": "Reuters",
+      "date": "2026-12-30",
       "category": "Business & economy",
-      "url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
-      "summary": "The S&P 500, Dow and Nasdaq ended Tuesday lower. The Nasdaq fell 0.6% as weakness in major technology shares weighed on the broader market. Reuters also reported higher Treasury yields during the session.",
-      "evidence": "Associated Press and Reuters independently reported the December 29 close. No measured viral data."
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+      "summary": "Technology shares weakened in early Wednesday trading in Asia, with benchmark indexes in Japan and South Korea lower in Reuters’ snapshot. Investors were awaiting the minutes from the Federal Reserve’s December meeting for clues about its next rate decisions.",
+      "evidence": "Reuters reported early trading moves, and The Wall Street Journal also reported weakness in Tokyo chip shares ahead of the Fed release. No measured viral data."
     },
     {
       "id": "us-cuba-strike-announcement-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T02:57:13.000Z",
+  "pagesCheckedAt": "2026-12-30T03:57:17.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T02:57:13.000Z",
+    "checkedAt": "2026-12-30T03:57:17.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
