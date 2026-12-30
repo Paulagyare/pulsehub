@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T09:57:28.000Z",
+  "updatedAt": "2026-12-30T10:57:41.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T09:57:28.000Z",
+    "checkedAt": "2026-12-30T10:57:41.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T09:57:28.000Z",
+  "trendsCheckedAt": "2026-12-30T10:57:41.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T09:57:28.000Z",
+  "pagesCheckedAt": "2026-12-30T10:57:41.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T09:57:28.000Z",
+    "checkedAt": "2026-12-30T10:57:41.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
