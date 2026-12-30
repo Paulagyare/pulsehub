@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T20:57:55.000Z",
+  "updatedAt": "2026-12-30T21:57:41.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T20:57:55.000Z",
+    "checkedAt": "2026-12-30T21:57:41.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,38 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T20:57:55.000Z",
+  "trendsCheckedAt": "2026-12-30T21:57:41.000Z",
   "trends": [
+    {
+      "id": "ghana-safe4all-farm-weather-tools-2026-12-30",
+      "title": "Northern Ghana farmers test local weather tools for crop planning",
+      "publisher": "Ghana News Agency",
+      "date": "2026-12-30",
+      "category": "Ghana & climate",
+      "url": "https://gna.org.gh/2026/12/safe4all-climate-tools-help-farmers-make-informed-decisions-in-northern-ghana/",
+      "summary": "Selected communities in northern Ghana are helping test tools that provide local rainfall forecasts and crop advice. The University for Development Studies and the Ghana Meteorological Agency are leading the Ghana work with project partners.",
+      "evidence": "Ghana News Agency reported the community testing. Weather Impact, a project partner, documents the forecast and crop advisory tools. No measured viral data."
+    },
+    {
+      "id": "un-experts-cuba-strikes-response-2026-12-30",
+      "title": "Independent UN experts condemn U.S. strikes in Havana",
+      "publisher": "Reuters",
+      "date": "2026-12-30",
+      "category": "World news",
+      "url": "https://www.reuters.com/world/americas/un-experts-condemn-us-military-strikes-cuba-2026-12-30/",
+      "summary": "Ten UN-appointed experts criticized the U.S. strikes on military facilities in Havana and urged Washington to refrain from further attacks. President Donald Trump defended the strikes by saying Cuba posed a direct threat.",
+      "evidence": "Reuters reported the experts’ statement. The Associated Press independently reported the strikes and the U.S. rationale. No measured viral data."
+    },
+    {
+      "id": "kering-apology-gucci-clients-2026-12-30",
+      "title": "Kering chief apologizes for remarks about Gucci customers",
+      "publisher": "AFP",
+      "date": "2026-12-30",
+      "category": "Fashion & business",
+      "url": "https://www.afp.com/en/gucci-owner-kering-ceo-apologises-over-client-cows-jibe",
+      "summary": "Kering CEO Luca de Meo apologized after video from an internal meeting surfaced showing him disparaging Gucci’s highest-spending customers. His remarks drew scrutiny to how the company treats its most loyal buyers.",
+      "evidence": "AFP and Reuters independently reported the apology and the leaked video. No measured viral data."
+    },
     {
       "id": "spacex-lunarlink-fcc-application-2026-12-29",
       "title": "SpaceX seeks U.S. approval for Lunarlink satellite network",
@@ -222,26 +252,6 @@
       "evidence": "The Federal Reserve released the Dec. 8–9 meeting minutes. Reuters and MarketWatch reported the policy discussion and the December vote. No measured viral data."
     },
     {
-      "id": "reckitt-mead-johnson-formula-settlement-2026-12-30",
-      "title": "Reckitt agrees to pay up to $425 million to settle U.S. formula claims",
-      "publisher": "Reuters",
-      "date": "2026-12-30",
-      "category": "Business & law",
-      "url": "https://www.reuters.com/legal/litigation/reckitt-pay-up-425-million-settle-major-us-baby-formula-claims-2026-12-30/",
-      "summary": "Reckitt said the agreement covers more than 15,000 filed and unfiled U.S. claims against its Mead Johnson unit. The claims allege that formula for premature infants caused a serious bowel illness. Reckitt disputes that allegation.",
-      "evidence": "Reuters reported the payment cap and scope. Reckitt confirmed the agreement and its position on causation in a regulatory announcement. No measured viral data."
-    },
-    {
-      "id": "russia-ukraine-year-end-prisoner-swap-2026-12-29",
-      "title": "Russia and Ukraine exchange 700 prisoners of war",
-      "publisher": "Associated Press",
-      "date": "2026-12-30",
-      "category": "World news",
-      "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116",
-      "summary": "Russia and Ukraine each returned 350 prisoners of war in an exchange in Belarus on Dec. 30, officials said. A second round was expected on Dec. 31.",
-      "evidence": "The Associated Press and Euronews reported the exchange and the planned second round. No measured viral data."
-    },
-    {
       "id": "google-gemini-code-breach-disclosure-2026-12-29",
       "title": "Google says an intruder stole code for two Gemini AI models",
       "publisher": "Reuters",
@@ -250,16 +260,6 @@
       "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
       "summary": "Google disclosed that an intruder copied software code associated with two Gemini 4 models while the models were being tested. The company said the intrusion took place over Christmas Eve and Christmas Day.",
       "evidence": "Reuters and the Associated Press reported the disclosure, citing Google. No measured viral data."
-    },
-    {
-      "id": "wizkid-taste-the-culture-accra-2026-12-28",
-      "title": "Wizkid headlines Accra’s Taste the Culture festival",
-      "publisher": "Ghana News Agency",
-      "date": "2026-12-28",
-      "category": "Ghana & music",
-      "url": "https://gna.org.gh/2026/12/wizkid-brings-december-in-gh-alive-with-dazzling-performance-at-taste-the-culture-festival/",
-      "summary": "Nigerian singer Wizkid performed with a live band at Accra’s El-Wak Sports Stadium. The festival also featured Ghanaian acts including Stonebwoy, King Promise and R2Bees, alongside local food and arts.",
-      "evidence": "Ghana News Agency and Graphic Online reported on the concert and its performers. No measured viral data."
     },
     {
       "id": "ghana-primary-care-screening-2026-12-30",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T20:57:55.000Z",
+  "pagesCheckedAt": "2026-12-30T21:57:41.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T20:57:55.000Z",
+    "checkedAt": "2026-12-30T21:57:41.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
