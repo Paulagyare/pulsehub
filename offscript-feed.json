@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:57:41.000Z",
+  "updatedAt": "2026-12-30T11:57:27.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T10:57:41.000Z",
+    "checkedAt": "2026-12-30T11:57:27.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T10:57:41.000Z",
+  "trendsCheckedAt": "2026-12-30T11:57:27.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -213,13 +213,13 @@
     },
     {
       "id": "us-cuba-strike-announcement-2026-12-28",
-      "title": "UN Security Council takes no action after emergency meeting on Cuba strikes",
+      "title": "FAA narrows Cuba airspace restrictions as flight cancellations continue",
       "publisher": "Associated Press",
       "date": "2026-12-29",
       "category": "World news",
-      "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895",
-      "summary": "The Security Council ended its December 29 emergency meeting without taking action on the U.S. strikes in Cuba. Britain and France, both permanent Council members, withheld support for the strikes.",
-      "evidence": "The Associated Press and ITV News reported the meeting’s outcome. Reuters reported Britain’s and France’s positions. No measured viral data."
+      "url": "https://apnews.com/article/cuba-us-travel-delays-flight-cancellations-8676e19ea83b66c1d08f15898d5cde0d",
+      "summary": "The FAA eased its broad restriction on U.S. flights through Cuban airspace on Dec. 29 while keeping limits over eastern Cuba. Miami International Airport said commercial flights between Miami and Cuba were canceled through Jan. 1.",
+      "evidence": "The Associated Press and Reuters reported the narrower restrictions and continued travel disruption. The Associated Press attributed the Miami cancellations to the airport. No measured viral data."
     },
     {
       "id": "iss-cooling-system-spacewalk-2026-12-29",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T10:57:41.000Z",
+  "pagesCheckedAt": "2026-12-30T11:57:27.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T10:57:41.000Z",
+    "checkedAt": "2026-12-30T11:57:27.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
