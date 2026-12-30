@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:57:14.000Z",
+  "updatedAt": "2026-12-30T19:57:26.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T18:57:14.000Z",
+    "checkedAt": "2026-12-30T19:57:26.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T18:57:14.000Z",
+  "trendsCheckedAt": "2026-12-30T19:57:26.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -190,6 +190,16 @@
       "url": "https://apnews.com/article/extreme-weather-storm-atmospheric-river-california-ffe48bea22cfd558ddaefb13eaa188ce",
       "summary": "A winter storm moved into California late Tuesday. Heavy rain threatened flooding along the coast and in Southern California, while forecasters warned of whiteout conditions in the mountains. Several Southern California New Year’s celebrations were canceled.",
       "evidence": "The Associated Press reported the storm’s arrival and cited National Weather Service forecasts. ABC7 reported flood risks and the cancellation of several holiday events. No measured viral data."
+    },
+    {
+      "id": "federal-reserve-december-2026-minutes-release",
+      "title": "Fed minutes show broad support for further rate increases if inflation stays high",
+      "publisher": "Reuters",
+      "date": "2026-12-30",
+      "category": "Business & economy",
+      "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+      "summary": "Minutes released Dec. 30 show that nearly all participants at the Federal Reserve’s December meeting expected further rate increases to be appropriate under their baseline outlooks. The Fed had raised its benchmark rate by a quarter point to a range of 4.00% to 4.25% at that meeting.",
+      "evidence": "The Federal Reserve released the Dec. 8–9 meeting minutes. Reuters and MarketWatch reported the policy discussion and the December vote. No measured viral data."
     },
     {
       "id": "reckitt-mead-johnson-formula-settlement-2026-12-30",
@@ -240,16 +250,6 @@
       "url": "https://gna.org.gh/2026/12/wizkid-brings-december-in-gh-alive-with-dazzling-performance-at-taste-the-culture-festival/",
       "summary": "Nigerian singer Wizkid performed with a live band at Accra’s El-Wak Sports Stadium. The festival also featured Ghanaian acts including Stonebwoy, King Promise and R2Bees, alongside local food and arts.",
       "evidence": "Ghana News Agency and Graphic Online reported on the concert and its performers. No measured viral data."
-    },
-    {
-      "id": "vatican-papal-household-puppy-max-2026-12-29",
-      "title": "Vatican confirms Pope Leo XIV’s household is caring for a puppy named Max",
-      "publisher": "Associated Press",
-      "date": "2026-12-29",
-      "category": "Human interest",
-      "url": "https://apnews.com/article/a80099b39cb2798825d1251988865d35",
-      "summary": "The Vatican published the first official photos of Max, a six-month-old chow chow given anonymously to Pope Leo XIV. Members of the papal household are sharing responsibility for his care.",
-      "evidence": "Vatican News confirmed the gift and published official photos. The Associated Press and The Guardian reported the announcement. No measured viral data."
     },
     {
       "id": "caf-afcon-2028-host-decision-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T18:57:14.000Z",
+  "pagesCheckedAt": "2026-12-30T19:57:26.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T18:57:14.000Z",
+    "checkedAt": "2026-12-30T19:57:26.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
