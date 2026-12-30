@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T07:57:43.000Z",
+  "updatedAt": "2026-12-30T08:57:20.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T07:57:43.000Z",
+    "checkedAt": "2026-12-30T08:57:20.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T07:57:43.000Z",
+  "trendsCheckedAt": "2026-12-30T08:57:20.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -203,13 +203,13 @@
     },
     {
       "id": "russia-ukraine-year-end-prisoner-swap-2026-12-29",
-      "title": "Russia and Ukraine plan a year-end prisoner exchange",
-      "publisher": "Reuters",
-      "date": "2026-12-29",
+      "title": "Russian strikes hit Ukraine ahead of planned prisoner exchange",
+      "publisher": "Associated Press",
+      "date": "2026-12-30",
       "category": "World news",
-      "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
-      "summary": "Russia and Ukraine are expected to exchange 700 prisoners of war each over Dec. 30 and 31. Ukraine’s prisoner-of-war coordination headquarters confirmed the plan to RBC-Ukraine.",
-      "evidence": "Reuters reported the Russian negotiator’s announcement. Hromadske reported confirmation from Ukraine’s coordination headquarters via RBC-Ukraine. No measured viral data."
+      "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116",
+      "summary": "Russian strikes hit Kyiv overnight as Russia and Ukraine prepared to exchange 700 prisoners of war each. Ukrainian officials reported disruptions to power and water service in parts of Kyiv and Odesa.",
+      "evidence": "The Associated Press reported the utility disruptions, citing Ukrainian officials. The Guardian separately reported the Kyiv strikes, and Reuters corroborated the exchange plan. No measured viral data."
     },
     {
       "id": "us-cuba-strike-announcement-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T07:57:43.000Z",
+  "pagesCheckedAt": "2026-12-30T08:57:20.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T07:57:43.000Z",
+    "checkedAt": "2026-12-30T08:57:20.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
