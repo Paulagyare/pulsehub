@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T19:57:26.000Z",
+  "updatedAt": "2026-12-30T20:57:55.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T19:57:26.000Z",
+    "checkedAt": "2026-12-30T20:57:55.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,28 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T19:57:26.000Z",
+  "trendsCheckedAt": "2026-12-30T20:57:55.000Z",
   "trends": [
+    {
+      "id": "spacex-lunarlink-fcc-application-2026-12-29",
+      "title": "SpaceX seeks U.S. approval for Lunarlink satellite network",
+      "publisher": "Reuters",
+      "date": "2026-12-29",
+      "category": "Science & space",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/",
+      "summary": "SpaceX applied for permission to operate 605 satellites. Its plan calls for 288 satellites to serve the lunar surface and 317 to support spacecraft traveling between Earth and the Moon. The filing gives no launch date.",
+      "evidence": "Reuters and The Wall Street Journal independently reported the FCC filing and constellation figures. No measured viral data."
+    },
+    {
+      "id": "cooper-flagg-mavericks-heat-triple-double-2026-12-30",
+      "title": "Cooper Flagg records a 39-point triple-double against Miami",
+      "publisher": "Reuters",
+      "date": "2026-12-30",
+      "category": "U.S. sports",
+      "url": "https://www.reuters.com/sports/basketball/cooper-flagg-posts-monster-triple-double-mavs-roll-past-heat--flm-2026-12-30/",
+      "summary": "Flagg added 11 rebounds and 10 assists as Dallas beat Miami 115–99 on Dec. 29. It was his second career triple-double and the Mavericks’ fifth straight win.",
+      "evidence": "Reuters and the NBA game recap confirm the score and stat line. No measured viral data."
+    },
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
       "title": "Winter storm brings flood and blizzard risks to California",
@@ -232,16 +252,6 @@
       "evidence": "Reuters and the Associated Press reported the disclosure, citing Google. No measured viral data."
     },
     {
-      "id": "iss-cooling-system-spacewalk-2026-12-29",
-      "title": "Astronauts restore space station cooling after a third spacewalk",
-      "publisher": "NASA",
-      "date": "2026-12-29",
-      "category": "Science & space",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
-      "summary": "NASA said the International Space Station’s cooling system was back in operation after astronauts Anil Menon and Joshua Kutryk finished work on a replacement pump. The crew had been using the station’s other cooling loop during the repair.",
-      "evidence": "NASA confirmed the repair. The Times reported its completion, and Space.com covered the earlier pump replacement and the use of the remaining cooling loop. No measured viral data."
-    },
-    {
       "id": "wizkid-taste-the-culture-accra-2026-12-28",
       "title": "Wizkid headlines Accra’s Taste the Culture festival",
       "publisher": "Ghana News Agency",
@@ -250,16 +260,6 @@
       "url": "https://gna.org.gh/2026/12/wizkid-brings-december-in-gh-alive-with-dazzling-performance-at-taste-the-culture-festival/",
       "summary": "Nigerian singer Wizkid performed with a live band at Accra’s El-Wak Sports Stadium. The festival also featured Ghanaian acts including Stonebwoy, King Promise and R2Bees, alongside local food and arts.",
       "evidence": "Ghana News Agency and Graphic Online reported on the concert and its performers. No measured viral data."
-    },
-    {
-      "id": "caf-afcon-2028-host-decision-2026-12-28",
-      "title": "CAF sets February deadline to name the 2028 Africa Cup of Nations host",
-      "publisher": "Graphic Online",
-      "date": "2026-12-28",
-      "category": "African sports",
-      "url": "https://www.graphic.com.gh/sports/sports-news/caf-to-announce-2028-afcon-host-in-february-evaluates-2031-2033-bids.html",
-      "summary": "CAF president Patrice Motsepe said the governing body would name the 2028 tournament host before the end of February 2027. CAF is reviewing bids for the 2028, 2031 and 2033 editions.",
-      "evidence": "Graphic Online and Reuters reported the deadline, which CAF confirmed in its December 28 statement. No measured viral data."
     },
     {
       "id": "ghana-primary-care-screening-2026-12-30",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T19:57:26.000Z",
+  "pagesCheckedAt": "2026-12-30T20:57:55.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T19:57:26.000Z",
+    "checkedAt": "2026-12-30T20:57:55.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
