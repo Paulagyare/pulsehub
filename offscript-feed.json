@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:57:27.000Z",
+  "updatedAt": "2026-12-30T18:57:14.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T17:57:27.000Z",
+    "checkedAt": "2026-12-30T18:57:14.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T17:57:27.000Z",
+  "trendsCheckedAt": "2026-12-30T18:57:14.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -262,14 +262,14 @@
       "evidence": "Graphic Online and Reuters reported the deadline, which CAF confirmed in its December 28 statement. No measured viral data."
     },
     {
-      "id": "us-measles-cdc-year-end-count-2026-12-29",
-      "title": "U.S. measles tally approaches 10,000 confirmed cases in 2026",
-      "publisher": "Reuters",
-      "date": "2026-12-29",
-      "category": "U.S. public health",
-      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/",
-      "summary": "The CDC’s year-to-date tally reached 9,934 confirmed measles cases as of Dec. 28. The agency also reported a 23rd measles-related death, up from 22 in its Dec. 18 update.",
-      "evidence": "Reuters and the Associated Press reported the same case and death counts from the CDC update. No measured viral data."
+      "id": "ghana-primary-care-screening-2026-12-30",
+      "title": "Ghana Health Service reports more than 700 previously undiagnosed cases through screening",
+      "publisher": "Citi Newsroom",
+      "date": "2026-12-30",
+      "category": "Ghana & public health",
+      "url": "https://www.citinewsroom.com/2026/12/ghs-detects-over-700-undiagnosed-ncd-cases-through-free-primary-healthcare/",
+      "summary": "Ghana Health Service said community screening under the Free Primary Healthcare initiative identified more than 700 previously undiagnosed cases of noncommunicable disease, including hypertension and diabetes. The agency announced the figure at a Dec. 29 staff meeting in Accra.",
+      "evidence": "Citi Newsroom and Ghana News Agency reported the figure, attributing it to Ghana Health Service. No measured viral data."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T17:57:27.000Z",
+  "pagesCheckedAt": "2026-12-30T18:57:14.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T17:57:27.000Z",
+    "checkedAt": "2026-12-30T18:57:14.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
