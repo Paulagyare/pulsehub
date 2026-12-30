@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T06:57:16.000Z",
+  "updatedAt": "2026-12-30T07:57:43.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T06:57:16.000Z",
+    "checkedAt": "2026-12-30T07:57:43.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T06:57:16.000Z",
+  "trendsCheckedAt": "2026-12-30T07:57:43.000Z",
   "trends": [
     {
       "id": "california-atmospheric-river-new-year-2026-12-29",
@@ -222,14 +222,14 @@
       "evidence": "The Associated Press and ITV News reported the meeting’s outcome. Reuters reported Britain’s and France’s positions. No measured viral data."
     },
     {
-      "id": "spacex-lunarlink-fcc-application-2026-12-29",
-      "title": "SpaceX seeks FCC approval for a lunar communications network",
-      "publisher": "Reuters",
+      "id": "iss-cooling-system-spacewalk-2026-12-29",
+      "title": "Astronauts restore space station cooling after a third spacewalk",
+      "publisher": "NASA",
       "date": "2026-12-29",
       "category": "Science & space",
-      "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/",
-      "summary": "SpaceX applied to operate 605 satellites around the Moon and between Earth and the Moon. The proposed Lunarlink network would relay communications for spacecraft and the lunar surface. The filing gave no launch date.",
-      "evidence": "Reuters and The Wall Street Journal reported the FCC application and proposed satellite count. No measured viral data."
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+      "summary": "NASA said the International Space Station’s cooling system was back in operation after astronauts Anil Menon and Joshua Kutryk finished work on a replacement pump. The crew had been using the station’s other cooling loop during the repair.",
+      "evidence": "NASA confirmed the repair. The Times reported its completion, and Space.com covered the earlier pump replacement and the use of the remaining cooling loop. No measured viral data."
     },
     {
       "id": "wizkid-taste-the-culture-accra-2026-12-28",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T06:57:16.000Z",
+  "pagesCheckedAt": "2026-12-30T07:57:43.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T06:57:16.000Z",
+    "checkedAt": "2026-12-30T07:57:43.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
