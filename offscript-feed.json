@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:57:33.000Z",
+  "updatedAt": "2026-12-31T15:58:52.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T14:57:33.000Z",
+    "checkedAt": "2026-12-31T15:58:24.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,27 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T14:57:33.000Z",
+  "trendsCheckedAt": "2026-12-31T15:58:24.000Z",
   "trends": [
     {
-      "id": "ashanti-watch-night-patrols-2026-12-30",
-      "title": "Ashanti police step up patrols ahead of Watch Night services",
-      "publisher": "Citi Newsroom",
+      "id": "us-refined-copper-import-tariff-2026-12-31",
+      "title": "U.S. sets 15% tariff on refined copper imports from Jan. 1",
+      "publisher": "Reuters",
+      "date": "2026-12-31",
+      "category": "Business & economy",
+      "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
+      "summary": "A presidential proclamation sets a 15% duty on refined copper imports from Jan. 1, 2027, with the rate scheduled to rise to 30% a year later. Reuters reported that copper futures rose after the announcement.",
+      "evidence": "The White House proclamation confirms the rates and effective dates. Reuters reported the market reaction. No measured viral data."
+    },
+    {
+      "id": "pasadena-rose-parade-weather-postponement-2026-12-30",
+      "title": "Southern California storm pushes Rose Parade off New Year’s Day",
+      "publisher": "Los Angeles Times",
       "date": "2026-12-30",
-      "category": "Ghana & community",
-      "url": "https://www.citinewsroom.com/2026/12/ashanti-region-police-churches-step-up-security-for-31st-watch-night/",
-      "summary": "Police in Ghana’s Ashanti Region increased patrols ahead of the Dec. 31 church services. The regional command said officers were already deployed in markets and other public spaces and urged residents to secure their homes before leaving.",
-      "evidence": "Citi Newsroom interviewed the regional police spokesperson. MyJoyOnline also reported the patrols. No measured viral data."
+      "category": "U.S. weather & community",
+      "url": "https://www.latimes.com/california/story/2026-12-30/rose-parade-postponed",
+      "summary": "The Pasadena Tournament of Roses postponed its Jan. 1 parade after forecasts called for a severe storm. Pasadena’s mayor told KABC the parade would move to Saturday, Jan. 2, and the Rose Bowl football game remained scheduled for Friday.",
+      "evidence": "The Tournament of Roses confirmed the postponement. The Los Angeles Times and Associated Press reported the decision, and KABC separately reported the mayor’s Jan. 2 update. No measured viral data."
     },
     {
       "id": "nasa-apod-27-florida-launches-2026-12-31",
@@ -230,16 +240,6 @@
       "url": "https://ca.sports.yahoo.com/news/live/college-football-playoff-no-2-utah-pulls-away-from-no-7-miami-in-the-second-half-for-fiesta-bowl-victory-040827203.html",
       "summary": "Utah pulled away in the second half to beat Miami 35–18 on Dec. 30. Quarterback Devon Dampier threw two touchdown passes and ran for another after halftime, helping the Utes reach the College Football Playoff semifinals with a 14–0 record.",
       "evidence": "Yahoo Sports and the Associated Press separately reported the score, Utah’s advancement and Dampier’s second-half performance. No measured viral data."
-    },
-    {
-      "id": "prediction-market-trades-cuba-strikes-2026-12-30",
-      "title": "Public records show profitable prediction-market trades ahead of Cuba strikes",
-      "publisher": "Associated Press",
-      "date": "2026-12-30",
-      "category": "Business & technology",
-      "url": "https://apnews.com/article/72afd428d5618f0eb5aa1723fda773da",
-      "summary": "The Associated Press reviewed Polymarket data and found that several accounts placed profitable wagers before the Dec. 28 U.S. strikes in Cuba. The public transaction records establish when the trades occurred. Whether any traders had advance information remains unverified.",
-      "evidence": "The Associated Press analyzed the platform’s transaction records. Reuters separately reported an analytics firm’s findings about trades ahead of the strikes. No measured viral data."
     },
     {
       "id": "us-agoa-rwanda-south-africa-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T14:57:33.000Z",
+  "pagesCheckedAt": "2026-12-31T15:58:24.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T14:57:33.000Z",
+    "checkedAt": "2026-12-31T15:58:24.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
