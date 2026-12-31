@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T16:57:36.000Z",
+  "updatedAt": "2026-12-31T17:57:47.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T16:57:36.000Z",
+    "checkedAt": "2026-12-31T17:57:47.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,27 +179,27 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T16:57:36.000Z",
+  "trendsCheckedAt": "2026-12-31T17:57:47.000Z",
   "trends": [
     {
-      "id": "us-refined-copper-import-tariff-2026-12-31",
-      "title": "U.S. sets 15% tariff on refined copper imports from Jan. 1",
+      "id": "us-vehicle-restrictions-2026-12-30",
+      "title": "U.S. law bars Chinese cars through at least 2042",
       "publisher": "Reuters",
-      "date": "2026-12-31",
-      "category": "Business & economy",
-      "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
-      "summary": "A presidential proclamation sets a 15% duty on refined copper imports from Jan. 1, 2027, with the rate scheduled to rise to 30% a year later. Reuters reported that copper futures rose after the announcement.",
-      "evidence": "The White House proclamation confirms the rates and effective dates. Reuters reported the market reaction. No measured viral data."
+      "date": "2026-12-30",
+      "category": "U.S. business & trade",
+      "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/",
+      "summary": "President Donald Trump signed legislation restricting Chinese vehicles in the U.S. market through at least 2042. Reuters reported that the law also allows the Commerce Department to extend the restrictions.",
+      "evidence": "Reuters and the Associated Press independently reported the signing and the long-term restrictions. No measured viral data."
     },
     {
-      "id": "pasadena-rose-parade-weather-postponement-2026-12-30",
-      "title": "Southern California storm pushes Rose Parade off New Year’s Day",
-      "publisher": "Los Angeles Times",
-      "date": "2026-12-30",
-      "category": "U.S. weather & community",
-      "url": "https://www.latimes.com/california/story/2026-12-30/rose-parade-postponed",
-      "summary": "The Pasadena Tournament of Roses postponed its Jan. 1 parade after forecasts called for a severe storm. Pasadena’s mayor told KABC the parade would move to Saturday, Jan. 2, and the Rose Bowl football game remained scheduled for Friday.",
-      "evidence": "The Tournament of Roses confirmed the postponement. The Los Angeles Times and Associated Press reported the decision, and KABC separately reported the mayor’s Jan. 2 update. No measured viral data."
+      "id": "ghana-polystyrene-foam-ban-2026-12-31",
+      "title": "Ghana’s ban on polystyrene foam products takes effect Jan. 1",
+      "publisher": "Graphic Online",
+      "date": "2026-12-31",
+      "category": "Ghana & environment",
+      "url": "https://www.graphic.com.gh/news/general-news/epa-rules-out-grace-period-as-styrofoam-ban-takes-effect-january-1.html",
+      "summary": "Ghana’s Environmental Protection Authority says its nationwide ban covers making, importing, distributing, selling and using polystyrene foam products, including takeaway containers. Local packaging manufacturers are preparing paper-based alternatives.",
+      "evidence": "Graphic Online reported on preparations by local manufacturers. The EPA’s public notice and Ghana News Agency confirm the scope and Jan. 1 effective date. No measured viral data."
     },
     {
       "id": "nasa-apod-27-florida-launches-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T16:57:36.000Z",
+  "pagesCheckedAt": "2026-12-31T17:57:47.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T16:57:36.000Z",
+    "checkedAt": "2026-12-31T17:57:47.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
