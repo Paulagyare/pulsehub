@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:57:40.000Z",
+  "updatedAt": "2026-12-31T21:57:47.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T20:57:40.000Z",
+    "checkedAt": "2026-12-31T21:57:47.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T20:57:40.000Z",
+  "trendsCheckedAt": "2026-12-31T21:57:47.000Z",
   "trends": [
     {
       "id": "us-markets-year-end-session-2026-12-31",
-      "title": "U.S. stocks fall during the final trading session of 2026",
+      "title": "U.S. stocks close lower on the final trading day of 2026",
       "publisher": "Associated Press",
       "date": "2026-12-31",
       "category": "Business & economy",
       "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
-      "summary": "U.S. stocks fell in afternoon trading on Dec. 31 while oil prices and Treasury yields rose. The S&P 500 was still on pace to finish 2026 with a gain despite the late-year declines.",
-      "evidence": "The Associated Press and Reuters independently reported the intraday market moves. No measured viral data."
+      "summary": "The S&P 500 fell 0.9% on Dec. 31, closing out its fourth consecutive monthly decline. It still gained about 6.1% in 2026, its weakest annual increase since 2022.",
+      "evidence": "The Associated Press and Reuters independently reported the closing and year-end figures. No measured viral data."
     },
     {
       "id": "ghana-polystyrene-foam-ban-2026-12-31",
@@ -232,14 +232,14 @@
       "evidence": "The Associated Press reported the celebrations. Auckland Council, the Australian Broadcasting Corporation and the Seoul Metropolitan Government documented the local events. No measured viral data."
     },
     {
-      "id": "utah-miami-fiesta-bowl-playoff-2026-12-30",
-      "title": "Utah beats Miami in the Fiesta Bowl to reach the CFP semifinals",
-      "publisher": "Yahoo Sports",
+      "id": "georgia-byu-peach-bowl-preview-2026-12-31",
+      "title": "Georgia and BYU meet in the Peach Bowl playoff quarterfinal on Jan. 1",
+      "publisher": "FOX 5 Atlanta",
       "date": "2026-12-31",
       "category": "U.S. sports",
-      "url": "https://ca.sports.yahoo.com/news/live/college-football-playoff-no-2-utah-pulls-away-from-no-7-miami-in-the-second-half-for-fiesta-bowl-victory-040827203.html",
-      "summary": "Utah pulled away in the second half to beat Miami 35–18 on Dec. 30. Quarterback Devon Dampier threw two touchdown passes and ran for another after halftime, helping the Utes reach the College Football Playoff semifinals with a 14–0 record.",
-      "evidence": "Yahoo Sports and the Associated Press separately reported the score, Utah’s advancement and Dampier’s second-half performance. No measured viral data."
+      "url": "https://www.fox5atlanta.com/news/peach-bowl-puts-georgia-byu-playoff-path",
+      "summary": "Top-seeded Georgia meets No. 8 BYU at 4 p.m. Eastern on New Year’s Day in Atlanta. Georgia had a first-round bye, while BYU advanced with a 31–21 win over defending champion Indiana.",
+      "evidence": "FOX 5 Atlanta reported the matchup. The College Football Playoff game center confirms kickoff and BYU Athletics confirms the first-round score. No measured viral data."
     },
     {
       "id": "us-agoa-rwanda-south-africa-2026-12-31",
@@ -303,16 +303,16 @@
       "published": 1,
       "followers": 33,
       "followersLabel": "Followers",
-      "followersAsOf": "2026-12-25",
+      "followersAsOf": "2026-12-30",
       "postAnalyticsAvailable": true,
       "url": "https://www.instagram.com/reel/DhMXi8Th5Rd/",
       "followersSource": "Metricool account evolution",
-      "followersCheckedAt": "2026-12-26T18:57:20.156Z"
+      "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T20:57:40.000Z",
+  "pagesCheckedAt": "2026-12-31T21:57:47.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T20:57:40.000Z",
+    "checkedAt": "2026-12-31T21:57:47.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
