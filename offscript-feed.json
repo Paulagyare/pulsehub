@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T10:57:34.000Z",
+  "updatedAt": "2026-12-31T11:57:26.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T10:57:34.000Z",
+    "checkedAt": "2026-12-31T11:57:26.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T10:57:34.000Z",
+  "trendsCheckedAt": "2026-12-31T11:57:26.000Z",
   "trends": [
     {
       "id": "ashanti-watch-night-patrols-2026-12-30",
@@ -212,14 +212,14 @@
       "evidence": "Reuters reported the completed exchange. The Associated Press separately reported the start of the truce and plans for additional prisoner transfers. No measured viral data."
     },
     {
-      "id": "times-square-new-years-eve-preparations-2026-12-30",
-      "title": "New York prepares for the Times Square countdown to 2027",
-      "publisher": "Reuters",
-      "date": "2026-12-30",
-      "category": "U.S. news",
-      "url": "https://www.reuters.com/world/americas/new-york-increases-times-square-new-years-eve-security-amid-overseas-conflicts-2026-12-30/",
-      "summary": "New York City announced heightened security for the Dec. 31 Times Square celebration. The ball drop is scheduled for midnight Eastern time, and the city published a street-closure notice for Midtown Manhattan.",
-      "evidence": "Reuters reported the city’s announcement. The Times Square Alliance event schedule and New York City’s street-closure notice confirm the timing and preparations. No measured viral data."
+      "id": "auckland-welcomes-2027-sky-tower-2026-12-31",
+      "title": "Auckland welcomes 2027 with midnight fireworks",
+      "publisher": "Associated Press",
+      "date": "2026-12-31",
+      "category": "Culture & community",
+      "url": "https://apnews.com/article/8c0870b9549ec039b8c807495641ce02",
+      "summary": "Crowds in Auckland rang in 2027 with fireworks from Sky Tower at midnight local time. The display was part of a citywide celebration that also included a coordinated light show on the Auckland Harbour Bridge.",
+      "evidence": "The Associated Press and The Guardian reported the midnight fireworks. Auckland Council published the plans for the coordinated bridge light show. No measured viral data."
     },
     {
       "id": "utah-miami-fiesta-bowl-playoff-2026-12-30",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T10:57:34.000Z",
+  "pagesCheckedAt": "2026-12-31T11:57:26.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T10:57:34.000Z",
+    "checkedAt": "2026-12-31T11:57:26.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
