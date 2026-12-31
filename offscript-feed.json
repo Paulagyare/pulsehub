@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T07:57:25.000Z",
+  "updatedAt": "2026-12-31T08:57:33.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T07:57:25.000Z",
+    "checkedAt": "2026-12-31T08:57:33.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T07:57:25.000Z",
+  "trendsCheckedAt": "2026-12-31T08:57:33.000Z",
   "trends": [
     {
       "id": "ashanti-watch-night-patrols-2026-12-30",
@@ -192,14 +192,14 @@
       "evidence": "Citi Newsroom interviewed the regional police spokesperson. MyJoyOnline also reported the patrols. No measured viral data."
     },
     {
-      "id": "un-experts-cuba-strikes-response-2026-12-30",
-      "title": "Independent UN experts condemn U.S. strikes in Havana",
-      "publisher": "Reuters",
-      "date": "2026-12-30",
-      "category": "World news",
-      "url": "https://www.reuters.com/world/americas/un-experts-condemn-us-military-strikes-cuba-2026-12-30/",
-      "summary": "Ten UN-appointed experts criticized the U.S. strikes on military facilities in Havana and urged Washington to refrain from further attacks. President Donald Trump defended the strikes by saying Cuba posed a direct threat.",
-      "evidence": "Reuters reported the experts’ statement. The Associated Press independently reported the strikes and the U.S. rationale. No measured viral data."
+      "id": "nasa-apod-27-florida-launches-2026-12-31",
+      "title": "One Orlando rooftop view captures 27 rocket launches in a single image",
+      "publisher": "NASA Science",
+      "date": "2026-12-31",
+      "category": "Science & space",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "summary": "NASA’s Dec. 31 Astronomy Picture of the Day features a composite by photographer Steven Madow. The image combines trails from 27 separate launches photographed over the course of 2026 from an Orlando rooftop overlooking Lake Eola.",
+      "evidence": "NASA’s original feature and the Astronomy Picture of the Day archive document the composite, its location and the number of launches. No measured viral data."
     },
     {
       "id": "detty-rave-two-nights-accra-2026-12-30",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T07:57:25.000Z",
+  "pagesCheckedAt": "2026-12-31T08:57:33.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T07:57:25.000Z",
+    "checkedAt": "2026-12-31T08:57:33.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
