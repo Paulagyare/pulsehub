@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:57:33.000Z",
+  "updatedAt": "2026-12-31T09:57:35.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T08:57:33.000Z",
+    "checkedAt": "2026-12-31T09:57:35.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T08:57:33.000Z",
+  "trendsCheckedAt": "2026-12-31T09:57:35.000Z",
   "trends": [
     {
       "id": "ashanti-watch-night-patrols-2026-12-30",
@@ -202,14 +202,14 @@
       "evidence": "NASA’s original feature and the Astronomy Picture of the Day archive document the composite, its location and the number of launches. No measured viral data."
     },
     {
-      "id": "detty-rave-two-nights-accra-2026-12-30",
-      "title": "Accra’s Detty Rave expands to two nights",
-      "publisher": "MyJoyOnline",
+      "id": "congress-notified-us-cuba-strikes-2026-12-30",
+      "title": "White House formally notifies Congress of U.S. strikes in Cuba",
+      "publisher": "Associated Press",
       "date": "2026-12-30",
-      "category": "Ghana & music",
-      "url": "https://www.myjoyonline.com/detty-rave-2026-delivers-two-nights-of-nonstop-global-dance-culture-in-accra/",
-      "summary": "Mr Eazi’s Dec. 27–28 festival in Accra ran for two nights for the first time. Separate DJ lineups gave each night a different sound, with styles ranging from Afro-house and techno to Afrobeats and amapiano.",
-      "evidence": "MyJoyOnline reported on both nights. Mixmag’s Nigeria edition independently reported the expansion, dates and DJ-led format in its preview. No measured viral data."
+      "category": "World news",
+      "url": "https://apnews.com/article/b782ff947a267a61e2a59167f03ff15a",
+      "summary": "President Donald Trump sent congressional leaders a formal notice about the Dec. 28 U.S. strikes in Havana. The letter explains the administration’s justification and cites the War Powers Resolution.",
+      "evidence": "The Associated Press and NBC News each obtained the letter. Its text was also published through the White House press pool. No measured viral data."
     },
     {
       "id": "times-square-new-years-eve-preparations-2026-12-30",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T08:57:33.000Z",
+  "pagesCheckedAt": "2026-12-31T09:57:35.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T08:57:33.000Z",
+    "checkedAt": "2026-12-31T09:57:35.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
