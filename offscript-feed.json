@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:57:28.000Z",
+  "updatedAt": "2026-12-31T14:57:33.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T13:57:28.000Z",
+    "checkedAt": "2026-12-31T14:57:33.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T13:57:28.000Z",
+  "trendsCheckedAt": "2026-12-31T14:57:33.000Z",
   "trends": [
     {
       "id": "ashanti-watch-night-patrols-2026-12-30",
@@ -242,14 +242,14 @@
       "evidence": "The Associated Press analyzed the platform’s transaction records. Reuters separately reported an analytics firm’s findings about trades ahead of the strikes. No measured viral data."
     },
     {
-      "id": "china-december-factory-survey-2026-12-31",
-      "title": "China’s factory activity contracts for a third straight month",
+      "id": "us-agoa-rwanda-south-africa-2026-12-31",
+      "title": "U.S. ends Rwanda and South Africa’s AGOA trade benefits from Jan. 1",
       "publisher": "Reuters",
       "date": "2026-12-31",
-      "category": "Business & economy",
-      "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/",
-      "summary": "China’s official manufacturing survey rose slightly to 49.5 in December, still below the 50 mark that separates expansion from contraction. Production increased, while the survey’s measure of new orders remained in contraction.",
-      "evidence": "Reuters and AFP reported the National Bureau of Statistics survey. No measured viral data."
+      "category": "Africa & trade",
+      "url": "https://www.reuters.com/world/africa/trump-ends-rwanda-south-africas-beneficiary-trade-status-january-1-2026-12-31/",
+      "summary": "A U.S. presidential proclamation removes Rwanda and South Africa from the African Growth and Opportunity Act’s list of eligible countries effective Jan. 1, 2027. The program continues to offer duty-free treatment for qualifying goods from eligible countries through the end of 2028.",
+      "evidence": "Reuters reported the action. The White House proclamation confirms the effective date and the program extension. No measured viral data."
     },
     {
       "id": "snapchat-state-youth-safety-settlement-2026-12-30",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T13:57:28.000Z",
+  "pagesCheckedAt": "2026-12-31T14:57:33.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T13:57:28.000Z",
+    "checkedAt": "2026-12-31T14:57:33.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
