@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T05:57:34.000Z",
+  "updatedAt": "2026-12-31T06:57:42.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T05:57:34.000Z",
+    "checkedAt": "2026-12-31T06:57:42.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T05:57:34.000Z",
+  "trendsCheckedAt": "2026-12-31T06:57:42.000Z",
   "trends": [
     {
       "id": "ashanti-watch-night-patrols-2026-12-30",
@@ -212,14 +212,14 @@
       "evidence": "MyJoyOnline reported on both nights. Mixmag’s Nigeria edition independently reported the expansion, dates and DJ-led format in its preview. No measured viral data."
     },
     {
-      "id": "spacex-lunarlink-fcc-application-2026-12-29",
-      "title": "SpaceX seeks U.S. approval for Lunarlink satellite network",
-      "publisher": "Reuters",
-      "date": "2026-12-29",
-      "category": "Science & space",
-      "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/",
-      "summary": "SpaceX applied for permission to operate 605 satellites. Its plan calls for 288 satellites to serve the lunar surface and 317 to support spacecraft traveling between Earth and the Moon. The filing gives no launch date.",
-      "evidence": "Reuters and The Wall Street Journal independently reported the FCC filing and constellation figures. No measured viral data."
+      "id": "dc-planning-commission-vote-court-ruling-2026-12-30",
+      "title": "Judge allows New Year’s Eve vote on proposed Washington, D.C., projects",
+      "publisher": "Associated Press",
+      "date": "2026-12-30",
+      "category": "U.S. news",
+      "url": "https://apnews.com/article/8f9d35965a289b3a2301c496a3626b12",
+      "summary": "A federal judge declined to block a Dec. 31 meeting of the National Capital Planning Commission after finding that D.C. had not shown standing to stop the meeting at this stage. The panel is due to consider changes to East Potomac Park’s public golf course and a proposed promenade near the Lincoln Memorial.",
+      "evidence": "The Associated Press and NBC4 Washington independently reported the ruling and the panel’s agenda. No measured viral data."
     },
     {
       "id": "utah-miami-fiesta-bowl-playoff-2026-12-30",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T05:57:34.000Z",
+  "pagesCheckedAt": "2026-12-31T06:57:42.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T05:57:34.000Z",
+    "checkedAt": "2026-12-31T06:57:42.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
