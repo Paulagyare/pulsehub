@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T00:57:36.000Z",
+  "updatedAt": "2026-12-31T01:57:25.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T00:57:36.000Z",
+    "checkedAt": "2026-12-31T01:57:25.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T00:57:36.000Z",
+  "trendsCheckedAt": "2026-12-31T01:57:25.000Z",
   "trends": [
     {
       "id": "ghana-safe4all-farm-weather-tools-2026-12-30",
@@ -252,14 +252,14 @@
       "evidence": "The Federal Reserve released the Dec. 8–9 meeting minutes. Reuters and MarketWatch reported the policy discussion and the December vote. No measured viral data."
     },
     {
-      "id": "house-ai-ceo-hearing-announced-2026-12-29",
-      "title": "House panel sets February hearing with five AI executives",
+      "id": "snapchat-state-youth-safety-settlement-2026-12-30",
+      "title": "Snap agrees to new teen safeguards in proposed multistate settlement",
       "publisher": "Reuters",
-      "date": "2026-12-29",
-      "category": "Technology & AI",
-      "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/",
-      "summary": "The House Energy and Commerce Committee plans to hear from the leaders of OpenAI, Anthropic, Alphabet, Meta and SpaceX on Feb. 9, 2027. The hearing will give lawmakers a chance to question the companies about AI safety and possible federal rules.",
-      "evidence": "Reuters and CBS News independently reported the hearing date and witness list from the committee announcement. No measured viral data."
+      "date": "2026-12-30",
+      "category": "Technology & law",
+      "url": "https://www.reuters.com/business/snapchat-parent-settles-with-states-over-claims-harm-teen-mental-health-2026-12-30/",
+      "summary": "Snap reached an agreement with state attorneys general to resolve allegations about Snapchat’s safety for young users. The agreement calls for tighter teen messaging protections and limits on some features. It requires court approval, and litigation in states that did not join continues.",
+      "evidence": "Reuters and the Associated Press independently reported the agreement. California’s attorney general confirmed the safeguards and that court approval is pending. No measured viral data."
     },
     {
       "id": "ghana-primary-care-screening-2026-12-30",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T00:57:36.000Z",
+  "pagesCheckedAt": "2026-12-31T01:57:25.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T00:57:36.000Z",
+    "checkedAt": "2026-12-31T01:57:25.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
