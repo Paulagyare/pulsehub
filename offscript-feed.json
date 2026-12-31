@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T15:58:52.000Z",
+  "updatedAt": "2026-12-31T16:57:36.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T15:58:24.000Z",
+    "checkedAt": "2026-12-31T16:57:36.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T15:58:24.000Z",
+  "trendsCheckedAt": "2026-12-31T16:57:36.000Z",
   "trends": [
     {
       "id": "us-refined-copper-import-tariff-2026-12-31",
@@ -223,13 +223,13 @@
     },
     {
       "id": "auckland-welcomes-2027-sky-tower-2026-12-31",
-      "title": "Auckland and Sydney welcome 2027 with midnight fireworks",
+      "title": "Auckland, Sydney and Seoul ring in 2027",
       "publisher": "Associated Press",
       "date": "2026-12-31",
       "category": "Culture & community",
-      "url": "https://apnews.com/article/8c0870b9549ec039b8c807495641ce02",
-      "summary": "Auckland rang in 2027 with fireworks from Sky Tower. Two hours later, Sydney welcomed the new year with fireworks around its harbour, including at the Harbour Bridge and Opera House.",
-      "evidence": "The Associated Press reported both midnight displays. Auckland Council and the Australian Broadcasting Corporation confirmed the locations and schedules. No measured viral data."
+      "url": "https://apnews.com/article/new-years-eve-fireworks-sydney-australia-8c0870b9549ec039b8c807495641ce02",
+      "summary": "Fireworks marked midnight over Auckland’s Sky Tower and Sydney Harbour. In Seoul, crowds gathered for a traditional bell-ringing ceremony after a countdown featuring K-pop and traditional performances.",
+      "evidence": "The Associated Press reported the celebrations. Auckland Council, the Australian Broadcasting Corporation and the Seoul Metropolitan Government documented the local events. No measured viral data."
     },
     {
       "id": "utah-miami-fiesta-bowl-playoff-2026-12-30",
@@ -262,14 +262,14 @@
       "evidence": "Reuters and the Associated Press independently reported the agreement. California’s attorney general confirmed the safeguards and that court approval is pending. No measured viral data."
     },
     {
-      "id": "ghana-primary-care-screening-2026-12-30",
-      "title": "Ghana Health Service reports more than 700 previously undiagnosed cases through screening",
-      "publisher": "Citi Newsroom",
-      "date": "2026-12-30",
+      "id": "krofrom-community-health-clinic-2026-12-31",
+      "title": "Krofrom receives a new primary-care clinic in Ghana’s Ashanti Region",
+      "publisher": "Graphic Online",
+      "date": "2026-12-31",
       "category": "Ghana & public health",
-      "url": "https://www.citinewsroom.com/2026/12/ghs-detects-over-700-undiagnosed-ncd-cases-through-free-primary-healthcare/",
-      "summary": "Ghana Health Service said community screening under the Free Primary Healthcare initiative identified more than 700 previously undiagnosed cases of noncommunicable disease, including hypertension and diabetes. The agency announced the figure at a Dec. 29 staff meeting in Accra.",
-      "evidence": "Citi Newsroom and Ghana News Agency reported the figure, attributing it to Ghana Health Service. No measured viral data."
+      "url": "https://www.graphic.com.gh/news/general-news/asanko-gold-hands-over-chps-compound-to-krofrom-community.html",
+      "summary": "Asanko Gold Ghana handed over a community health facility with a delivery room, dispensary and nurses’ quarters. Residents had raised concerns about the longer trip to the Abore Health Centre after Krofrom’s access road was diverted.",
+      "evidence": "Graphic Online, Citi Newsroom and Modern Ghana reported the handover and the road diversion. No measured viral data."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T15:58:24.000Z",
+  "pagesCheckedAt": "2026-12-31T16:57:36.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T15:58:24.000Z",
+    "checkedAt": "2026-12-31T16:57:36.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
