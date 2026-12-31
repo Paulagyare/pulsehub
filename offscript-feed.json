@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T04:57:40.000Z",
+  "updatedAt": "2026-12-31T05:57:34.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T04:57:40.000Z",
+    "checkedAt": "2026-12-31T05:57:34.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T04:57:40.000Z",
+  "trendsCheckedAt": "2026-12-31T05:57:34.000Z",
   "trends": [
     {
-      "id": "ghana-safe4all-farm-weather-tools-2026-12-30",
-      "title": "Northern Ghana farmers test local weather tools for crop planning",
-      "publisher": "Ghana News Agency",
+      "id": "ashanti-watch-night-patrols-2026-12-30",
+      "title": "Ashanti police step up patrols ahead of Watch Night services",
+      "publisher": "Citi Newsroom",
       "date": "2026-12-30",
-      "category": "Ghana & climate",
-      "url": "https://gna.org.gh/2026/12/safe4all-climate-tools-help-farmers-make-informed-decisions-in-northern-ghana/",
-      "summary": "Selected communities in northern Ghana are helping test tools that provide local rainfall forecasts and crop advice. The University for Development Studies and the Ghana Meteorological Agency are leading the Ghana work with project partners.",
-      "evidence": "Ghana News Agency reported the community testing. Weather Impact, a project partner, documents the forecast and crop advisory tools. No measured viral data."
+      "category": "Ghana & community",
+      "url": "https://www.citinewsroom.com/2026/12/ashanti-region-police-churches-step-up-security-for-31st-watch-night/",
+      "summary": "Police in Ghana’s Ashanti Region increased patrols ahead of the Dec. 31 church services. The regional command said officers were already deployed in markets and other public spaces and urged residents to secure their homes before leaving.",
+      "evidence": "Citi Newsroom interviewed the regional police spokesperson. MyJoyOnline also reported the patrols. No measured viral data."
     },
     {
       "id": "un-experts-cuba-strikes-response-2026-12-30",
@@ -242,14 +242,14 @@
       "evidence": "The Guardian and Financial Times reported impacts in South America. NOAA and the World Meteorological Organization corroborate the strength and expected duration of El Niño. No measured viral data."
     },
     {
-      "id": "south-korea-annual-inflation-2026-12-31",
-      "title": "South Korea’s annual inflation rises to 2.7% in 2026",
-      "publisher": "Yonhap News Agency",
+      "id": "china-december-factory-survey-2026-12-31",
+      "title": "China’s factory activity contracts for a third straight month",
+      "publisher": "Reuters",
       "date": "2026-12-31",
       "category": "Business & economy",
-      "url": "https://en.yna.co.kr/view/AEN20261231001151320",
-      "summary": "South Korea’s statistics ministry reported that consumer prices rose 2.7% in 2026, up from 2.1% in 2025. Higher petroleum and service costs helped drive the largest annual increase in three years.",
-      "evidence": "Yonhap and Korea JoongAng Daily independently reported the Ministry of Data and Statistics figures. No measured viral data."
+      "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/",
+      "summary": "China’s official manufacturing survey rose slightly to 49.5 in December, still below the 50 mark that separates expansion from contraction. Production increased, while the survey’s measure of new orders remained in contraction.",
+      "evidence": "Reuters and AFP reported the National Bureau of Statistics survey. No measured viral data."
     },
     {
       "id": "snapchat-state-youth-safety-settlement-2026-12-30",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T04:57:40.000Z",
+  "pagesCheckedAt": "2026-12-31T05:57:34.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T04:57:40.000Z",
+    "checkedAt": "2026-12-31T05:57:34.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
