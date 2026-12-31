@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T21:57:47.000Z",
+  "updatedAt": "2026-12-31T22:57:38.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T21:57:47.000Z",
+    "checkedAt": "2026-12-31T22:57:38.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T21:57:47.000Z",
+  "trendsCheckedAt": "2026-12-31T22:57:38.000Z",
   "trends": [
     {
-      "id": "us-markets-year-end-session-2026-12-31",
-      "title": "U.S. stocks close lower on the final trading day of 2026",
-      "publisher": "Associated Press",
+      "id": "us-canada-auto-tariff-increase-2026-12-31",
+      "title": "U.S. announces 35% tariff on Canadian passenger vehicles and core auto parts",
+      "publisher": "Reuters",
       "date": "2026-12-31",
       "category": "Business & economy",
-      "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
-      "summary": "The S&P 500 fell 0.9% on Dec. 31, closing out its fourth consecutive monthly decline. It still gained about 6.1% in 2026, its weakest annual increase since 2022.",
-      "evidence": "The Associated Press and Reuters independently reported the closing and year-end figures. No measured viral data."
+      "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+      "summary": "A Dec. 31 proclamation raises the applicable tariff on Canadian passenger vehicles and core auto parts from 25% to 35%. For qualifying imports under the U.S.–Mexico–Canada Agreement, the tariff applies only to the value of their non-U.S. content.",
+      "evidence": "Reuters and the Associated Press independently reported the increase. The White House fact sheet confirms the rate and how it applies to qualifying imports. No measured viral data."
     },
     {
       "id": "ghana-polystyrene-foam-ban-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T21:57:47.000Z",
+  "pagesCheckedAt": "2026-12-31T22:57:38.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T21:57:47.000Z",
+    "checkedAt": "2026-12-31T22:57:38.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
