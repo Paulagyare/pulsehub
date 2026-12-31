@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:57:26.000Z",
+  "updatedAt": "2026-12-31T12:57:28.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T11:57:26.000Z",
+    "checkedAt": "2026-12-31T12:57:28.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T11:57:26.000Z",
+  "trendsCheckedAt": "2026-12-31T12:57:28.000Z",
   "trends": [
     {
       "id": "ashanti-watch-night-patrols-2026-12-30",
@@ -232,14 +232,14 @@
       "evidence": "Yahoo Sports and the Associated Press separately reported the score, Utah’s advancement and Dampier’s second-half performance. No measured viral data."
     },
     {
-      "id": "el-nino-pacific-impacts-december-2026",
-      "title": "Strong El Niño is expected to persist into early 2027",
-      "publisher": "The Guardian",
+      "id": "prediction-market-trades-cuba-strikes-2026-12-30",
+      "title": "Public records show profitable prediction-market trades ahead of Cuba strikes",
+      "publisher": "Associated Press",
       "date": "2026-12-30",
-      "category": "Climate science",
-      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-      "summary": "Exceptionally warm waters in the tropical Pacific are disrupting rainfall patterns. The Guardian reported flooding and displacement in parts of South America, and NOAA’s Dec. 29 outlook indicated that a strong or very strong El Niño was likely to continue through March 2027.",
-      "evidence": "The Guardian and Financial Times reported impacts in South America. NOAA and the World Meteorological Organization corroborate the strength and expected duration of El Niño. No measured viral data."
+      "category": "Business & technology",
+      "url": "https://apnews.com/article/72afd428d5618f0eb5aa1723fda773da",
+      "summary": "The Associated Press reviewed Polymarket data and found that several accounts placed profitable wagers before the Dec. 28 U.S. strikes in Cuba. The public transaction records establish when the trades occurred. Whether any traders had advance information remains unverified.",
+      "evidence": "The Associated Press analyzed the platform’s transaction records. Reuters separately reported an analytics firm’s findings about trades ahead of the strikes. No measured viral data."
     },
     {
       "id": "china-december-factory-survey-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T11:57:26.000Z",
+  "pagesCheckedAt": "2026-12-31T12:57:28.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T11:57:26.000Z",
+    "checkedAt": "2026-12-31T12:57:28.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
