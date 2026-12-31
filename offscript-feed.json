@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T01:57:25.000Z",
+  "updatedAt": "2026-12-31T02:57:30.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T01:57:25.000Z",
+    "checkedAt": "2026-12-31T02:57:30.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T01:57:25.000Z",
+  "trendsCheckedAt": "2026-12-31T02:57:30.000Z",
   "trends": [
     {
       "id": "ghana-safe4all-farm-weather-tools-2026-12-30",
@@ -222,14 +222,14 @@
       "evidence": "Reuters and The Wall Street Journal independently reported the FCC filing and constellation figures. No measured viral data."
     },
     {
-      "id": "cooper-flagg-mavericks-heat-triple-double-2026-12-30",
-      "title": "Cooper Flagg records a 39-point triple-double against Miami",
-      "publisher": "Reuters",
+      "id": "spurs-knicks-christmas-nielsen-audience-2026-12-30",
+      "title": "Spurs–Knicks draws a record audience for the NBA’s noon Christmas game",
+      "publisher": "ESPN Press Room",
       "date": "2026-12-30",
       "category": "U.S. sports",
-      "url": "https://www.reuters.com/sports/basketball/cooper-flagg-posts-monster-triple-double-mavs-roll-past-heat--flm-2026-12-30/",
-      "summary": "Flagg added 11 rebounds and 10 assists as Dallas beat Miami 115–99 on Dec. 29. It was his second career triple-double and the Mavericks’ fifth straight win.",
-      "evidence": "Reuters and the NBA game recap confirm the score and stat line. No measured viral data."
+      "url": "https://espnpressroom.com/press-release/spurs-vs-knicks-delivered-most-watched-noon-nba-christmas-day-game-ever/",
+      "summary": "Nielsen estimates released Dec. 30 put the average audience for San Antonio’s Christmas Day matchup with New York at 7 million across five TV and streaming outlets. The audience peaked at 8.5 million, and the game set a record for the noon Eastern Christmas slot.",
+      "evidence": "Measured broadcast and streaming audience from Nielsen Big Data + Panel, released by ESPN and also reported by the Associated Press. No measured social virality data."
     },
     {
       "id": "el-nino-pacific-impacts-december-2026",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T01:57:25.000Z",
+  "pagesCheckedAt": "2026-12-31T02:57:30.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T01:57:25.000Z",
+    "checkedAt": "2026-12-31T02:57:30.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
