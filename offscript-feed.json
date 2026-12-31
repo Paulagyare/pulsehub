@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T23:57:21.000Z",
+  "updatedAt": "2026-12-31T00:57:36.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-30T23:57:21.000Z",
+    "checkedAt": "2026-12-31T00:57:36.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-30T23:57:21.000Z",
+  "trendsCheckedAt": "2026-12-31T00:57:36.000Z",
   "trends": [
     {
       "id": "ghana-safe4all-farm-weather-tools-2026-12-30",
@@ -202,14 +202,14 @@
       "evidence": "Reuters reported the experts’ statement. The Associated Press independently reported the strikes and the U.S. rationale. No measured viral data."
     },
     {
-      "id": "kering-apology-gucci-clients-2026-12-30",
-      "title": "Kering chief apologizes for remarks about Gucci customers",
-      "publisher": "AFP",
+      "id": "detty-rave-two-nights-accra-2026-12-30",
+      "title": "Accra’s Detty Rave expands to two nights",
+      "publisher": "MyJoyOnline",
       "date": "2026-12-30",
-      "category": "Fashion & business",
-      "url": "https://www.afp.com/en/gucci-owner-kering-ceo-apologises-over-client-cows-jibe",
-      "summary": "Kering CEO Luca de Meo apologized after video from an internal meeting surfaced showing him disparaging Gucci’s highest-spending customers. His remarks drew scrutiny to how the company treats its most loyal buyers.",
-      "evidence": "AFP and Reuters independently reported the apology and the leaked video. No measured viral data."
+      "category": "Ghana & music",
+      "url": "https://www.myjoyonline.com/detty-rave-2026-delivers-two-nights-of-nonstop-global-dance-culture-in-accra/",
+      "summary": "Mr Eazi’s Dec. 27–28 festival in Accra ran for two nights for the first time. Separate DJ lineups gave each night a different sound, with styles ranging from Afro-house and techno to Afrobeats and amapiano.",
+      "evidence": "MyJoyOnline reported on both nights. Mixmag’s Nigeria edition independently reported the expansion, dates and DJ-led format in its preview. No measured viral data."
     },
     {
       "id": "spacex-lunarlink-fcc-application-2026-12-29",
@@ -291,11 +291,11 @@
       "published": 1,
       "followers": 0,
       "followersLabel": "Followers",
-      "followersAsOf": "2026-12-27",
+      "followersAsOf": "2026-12-29",
       "postAnalyticsAvailable": true,
       "url": "https://www.tiktok.com/@offscript_media/video/7721573026373946637",
       "followersSource": "Metricool account evolution",
-      "followersCheckedAt": "2026-12-28T16:57:49.000Z"
+      "followersCheckedAt": "2026-12-31T00:57:36.000Z"
     },
     {
       "name": "Instagram Reels",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-30T23:57:21.000Z",
+  "pagesCheckedAt": "2026-12-31T00:57:36.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-30T23:57:21.000Z",
+    "checkedAt": "2026-12-31T00:57:36.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
