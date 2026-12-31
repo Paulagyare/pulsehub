@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:05:19.000Z",
+  "updatedAt": "2026-12-31T20:57:40.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T20:05:19.000Z",
+    "checkedAt": "2026-12-31T20:57:40.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T20:05:19.000Z",
+  "trendsCheckedAt": "2026-12-31T20:57:40.000Z",
   "trends": [
     {
       "id": "us-markets-year-end-session-2026-12-31",
@@ -252,14 +252,14 @@
       "evidence": "Reuters reported the action. The White House proclamation confirms the effective date and the program extension. No measured viral data."
     },
     {
-      "id": "snapchat-state-youth-safety-settlement-2026-12-30",
-      "title": "Snap agrees to new teen safeguards in proposed multistate settlement",
-      "publisher": "Reuters",
-      "date": "2026-12-30",
-      "category": "Technology & law",
-      "url": "https://www.reuters.com/business/snapchat-parent-settles-with-states-over-claims-harm-teen-mental-health-2026-12-30/",
-      "summary": "Snap reached an agreement with state attorneys general to resolve allegations about Snapchat’s safety for young users. The agreement calls for tighter teen messaging protections and limits on some features. It requires court approval, and litigation in states that did not join continues.",
-      "evidence": "Reuters and the Associated Press independently reported the agreement. California’s attorney general confirmed the safeguards and that court approval is pending. No measured viral data."
+      "id": "accra-kumasi-expressway-contract-2026-12-31",
+      "title": "Ghana signs construction contract for the Accra–Kumasi Expressway",
+      "publisher": "Graphic Online",
+      "date": "2026-12-31",
+      "category": "Ghana & infrastructure",
+      "url": "https://www.graphic.com.gh/news/general-news/contract-for-actual-construction-of-accra-kumasi-expressway-signed-roads-minister.html",
+      "summary": "Ghana’s roads minister announced that the government had signed the construction contract for the proposed expressway between Accra and Kumasi. The planned route is about 199 kilometres. The signing follows preparatory work on the corridor.",
+      "evidence": "Graphic Online and AdomOnline reported the roads minister’s announcement. Citi Newsroom reported separate confirmation from the finance minister and the planned route length. No measured viral data."
     },
     {
       "id": "krofrom-community-health-clinic-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T20:05:19.000Z",
+  "pagesCheckedAt": "2026-12-31T20:57:40.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T20:05:19.000Z",
+    "checkedAt": "2026-12-31T20:57:40.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
