@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T03:57:22.000Z",
+  "updatedAt": "2026-12-31T04:57:40.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T03:57:22.000Z",
+    "checkedAt": "2026-12-31T04:57:40.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T03:57:22.000Z",
+  "trendsCheckedAt": "2026-12-31T04:57:40.000Z",
   "trends": [
     {
       "id": "ghana-safe4all-farm-weather-tools-2026-12-30",
@@ -222,14 +222,14 @@
       "evidence": "Reuters and The Wall Street Journal independently reported the FCC filing and constellation figures. No measured viral data."
     },
     {
-      "id": "spurs-knicks-christmas-nielsen-audience-2026-12-30",
-      "title": "Spurs–Knicks draws a record audience for the NBA’s noon Christmas game",
-      "publisher": "ESPN Press Room",
-      "date": "2026-12-30",
+      "id": "utah-miami-fiesta-bowl-playoff-2026-12-30",
+      "title": "Utah beats Miami in the Fiesta Bowl to reach the CFP semifinals",
+      "publisher": "Yahoo Sports",
+      "date": "2026-12-31",
       "category": "U.S. sports",
-      "url": "https://espnpressroom.com/press-release/spurs-vs-knicks-delivered-most-watched-noon-nba-christmas-day-game-ever/",
-      "summary": "Nielsen estimates released Dec. 30 put the average audience for San Antonio’s Christmas Day matchup with New York at 7 million across five TV and streaming outlets. The audience peaked at 8.5 million, and the game set a record for the noon Eastern Christmas slot.",
-      "evidence": "Measured broadcast and streaming audience from Nielsen Big Data + Panel, released by ESPN and also reported by the Associated Press. No measured social virality data."
+      "url": "https://ca.sports.yahoo.com/news/live/college-football-playoff-no-2-utah-pulls-away-from-no-7-miami-in-the-second-half-for-fiesta-bowl-victory-040827203.html",
+      "summary": "Utah pulled away in the second half to beat Miami 35–18 on Dec. 30. Quarterback Devon Dampier threw two touchdown passes and ran for another after halftime, helping the Utes reach the College Football Playoff semifinals with a 14–0 record.",
+      "evidence": "Yahoo Sports and the Associated Press separately reported the score, Utah’s advancement and Dampier’s second-half performance. No measured viral data."
     },
     {
       "id": "el-nino-pacific-impacts-december-2026",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T03:57:22.000Z",
+  "pagesCheckedAt": "2026-12-31T04:57:40.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T03:57:22.000Z",
+    "checkedAt": "2026-12-31T04:57:40.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
