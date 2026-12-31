@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T18:57:53.000Z",
+  "updatedAt": "2026-12-31T20:05:19.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T18:57:53.000Z",
+    "checkedAt": "2026-12-31T20:05:19.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T18:57:53.000Z",
+  "trendsCheckedAt": "2026-12-31T20:05:19.000Z",
   "trends": [
     {
-      "id": "us-vehicle-restrictions-2026-12-30",
-      "title": "U.S. law bars Chinese cars through at least 2042",
-      "publisher": "Reuters",
-      "date": "2026-12-30",
-      "category": "U.S. business & trade",
-      "url": "https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/",
-      "summary": "President Donald Trump signed legislation restricting Chinese vehicles in the U.S. market through at least 2042. Reuters reported that the law also allows the Commerce Department to extend the restrictions.",
-      "evidence": "Reuters and the Associated Press independently reported the signing and the long-term restrictions. No measured viral data."
+      "id": "us-markets-year-end-session-2026-12-31",
+      "title": "U.S. stocks fall during the final trading session of 2026",
+      "publisher": "Associated Press",
+      "date": "2026-12-31",
+      "category": "Business & economy",
+      "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+      "summary": "U.S. stocks fell in afternoon trading on Dec. 31 while oil prices and Treasury yields rose. The S&P 500 was still on pace to finish 2026 with a gain despite the late-year declines.",
+      "evidence": "The Associated Press and Reuters independently reported the intraday market moves. No measured viral data."
     },
     {
       "id": "ghana-polystyrene-foam-ban-2026-12-31",
@@ -202,14 +202,14 @@
       "evidence": "Graphic Online reported on preparations by local manufacturers. The EPA’s public notice and Ghana News Agency confirm the scope and Jan. 1 effective date. No measured viral data."
     },
     {
-      "id": "iss-cooling-loop-spacewalk-repair-2026-12-29",
-      "title": "Spacewalk restores a cooling loop on the International Space Station",
-      "publisher": "NASA",
-      "date": "2026-12-29",
-      "category": "Science & space",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
-      "summary": "Astronauts Anil Menon and Joshua Kutryk completed work on a replacement pump during a Dec. 29 spacewalk. The repair restored one of the station’s two external loops, which carry heat away from the orbiting laboratory.",
-      "evidence": "NASA confirmed the repair, and Spaceflight Now independently reported that mission control verified the replacement pump was operating. No measured viral data."
+      "id": "starcloud-orbital-computing-fcc-approval-2026-12-31",
+      "title": "FCC clears Starcloud to deploy up to 88,000 orbital computing satellites",
+      "publisher": "Al Jazeera",
+      "date": "2026-12-31",
+      "category": "Technology & space",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space",
+      "summary": "The U.S. Federal Communications Commission authorized Starcloud to deploy and operate up to 88,000 satellites for computing in low-Earth orbit. The number is the maximum covered by the authorization. Launches and operations are separate milestones.",
+      "evidence": "Al Jazeera and Fox Business reported the FCC approval. Bloomberg Law separately reported the authorization and maximum constellation size. No measured viral data."
     },
     {
       "id": "ukraine-russia-new-year-truce-prisoner-swap-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T18:57:53.000Z",
+  "pagesCheckedAt": "2026-12-31T20:05:19.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T18:57:53.000Z",
+    "checkedAt": "2026-12-31T20:05:19.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
