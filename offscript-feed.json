@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:57:42.000Z",
+  "updatedAt": "2026-12-31T07:57:25.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T06:57:42.000Z",
+    "checkedAt": "2026-12-31T07:57:25.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T06:57:42.000Z",
+  "trendsCheckedAt": "2026-12-31T07:57:25.000Z",
   "trends": [
     {
       "id": "ashanti-watch-night-patrols-2026-12-30",
@@ -212,14 +212,14 @@
       "evidence": "MyJoyOnline reported on both nights. Mixmag’s Nigeria edition independently reported the expansion, dates and DJ-led format in its preview. No measured viral data."
     },
     {
-      "id": "dc-planning-commission-vote-court-ruling-2026-12-30",
-      "title": "Judge allows New Year’s Eve vote on proposed Washington, D.C., projects",
-      "publisher": "Associated Press",
+      "id": "times-square-new-years-eve-preparations-2026-12-30",
+      "title": "New York prepares for the Times Square countdown to 2027",
+      "publisher": "Reuters",
       "date": "2026-12-30",
       "category": "U.S. news",
-      "url": "https://apnews.com/article/8f9d35965a289b3a2301c496a3626b12",
-      "summary": "A federal judge declined to block a Dec. 31 meeting of the National Capital Planning Commission after finding that D.C. had not shown standing to stop the meeting at this stage. The panel is due to consider changes to East Potomac Park’s public golf course and a proposed promenade near the Lincoln Memorial.",
-      "evidence": "The Associated Press and NBC4 Washington independently reported the ruling and the panel’s agenda. No measured viral data."
+      "url": "https://www.reuters.com/world/americas/new-york-increases-times-square-new-years-eve-security-amid-overseas-conflicts-2026-12-30/",
+      "summary": "New York City announced heightened security for the Dec. 31 Times Square celebration. The ball drop is scheduled for midnight Eastern time, and the city published a street-closure notice for Midtown Manhattan.",
+      "evidence": "Reuters reported the city’s announcement. The Times Square Alliance event schedule and New York City’s street-closure notice confirm the timing and preparations. No measured viral data."
     },
     {
       "id": "utah-miami-fiesta-bowl-playoff-2026-12-30",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T06:57:42.000Z",
+  "pagesCheckedAt": "2026-12-31T07:57:25.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T06:57:42.000Z",
+    "checkedAt": "2026-12-31T07:57:25.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
