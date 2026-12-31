@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T17:57:47.000Z",
+  "updatedAt": "2026-12-31T18:57:53.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T17:57:47.000Z",
+    "checkedAt": "2026-12-31T18:57:53.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T17:57:47.000Z",
+  "trendsCheckedAt": "2026-12-31T18:57:53.000Z",
   "trends": [
     {
       "id": "us-vehicle-restrictions-2026-12-30",
@@ -202,14 +202,14 @@
       "evidence": "Graphic Online reported on preparations by local manufacturers. The EPA’s public notice and Ghana News Agency confirm the scope and Jan. 1 effective date. No measured viral data."
     },
     {
-      "id": "nasa-apod-27-florida-launches-2026-12-31",
-      "title": "One Orlando rooftop view captures 27 rocket launches in a single image",
-      "publisher": "NASA Science",
-      "date": "2026-12-31",
+      "id": "iss-cooling-loop-spacewalk-repair-2026-12-29",
+      "title": "Spacewalk restores a cooling loop on the International Space Station",
+      "publisher": "NASA",
+      "date": "2026-12-29",
       "category": "Science & space",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-      "summary": "NASA’s Dec. 31 Astronomy Picture of the Day features a composite by photographer Steven Madow. The image combines trails from 27 separate launches photographed over the course of 2026 from an Orlando rooftop overlooking Lake Eola.",
-      "evidence": "NASA’s original feature and the Astronomy Picture of the Day archive document the composite, its location and the number of launches. No measured viral data."
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+      "summary": "Astronauts Anil Menon and Joshua Kutryk completed work on a replacement pump during a Dec. 29 spacewalk. The repair restored one of the station’s two external loops, which carry heat away from the orbiting laboratory.",
+      "evidence": "NASA confirmed the repair, and Spaceflight Now independently reported that mission control verified the replacement pump was operating. No measured viral data."
     },
     {
       "id": "ukraine-russia-new-year-truce-prisoner-swap-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-26T18:57:20.156Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T17:57:47.000Z",
+  "pagesCheckedAt": "2026-12-31T18:57:53.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T17:57:47.000Z",
+    "checkedAt": "2026-12-31T18:57:53.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
