@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T22:58:00.000Z",
+  "updatedAt": "2027-01-01T23:57:57.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-01T22:58:00.000Z",
+    "checkedAt": "2027-01-01T23:57:57.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-01T22:58:00.000Z",
+  "trendsCheckedAt": "2027-01-01T23:57:57.000Z",
   "trends": [
     {
       "id": "storm-eric-france-2027-01-01",
@@ -202,6 +202,16 @@
       "evidence": "3News reported the authority’s year-end announcement. The commissioner-general described the same plans in an article published by Graphic Online. No measured viral data."
     },
     {
+      "id": "ecowas-biometric-id-border-directive-2027-01-01",
+      "title": "ECOWAS biometric ID travel directive takes effect Jan. 1",
+      "publisher": "MyJoyOnline",
+      "date": "2026-12-13",
+      "category": "West Africa & travel",
+      "url": "https://www.myjoyonline.com/ecowas-biometric-id-card-to-become-valid-travel-document-across-west-africa-from-january-2027/",
+      "summary": "From Jan. 1, the ECOWAS directive calls on member states to accept valid ECOWAS national biometric ID cards at official air, land and sea border crossings. Ghana is among the countries that have introduced the card. Implementation at individual crossings has not been independently verified.",
+      "evidence": "MyJoyOnline reported the directive and Ghana’s rollout. The ECOWAS summit communiqué and Ghana’s Information Services Department confirm the effective date and scope. No measured viral data."
+    },
+    {
       "id": "state-owned-investors-us-asia-shift-2027-01-01",
       "title": "State-owned investors put less money into the U.S. in 2026",
       "publisher": "Reuters",
@@ -220,16 +230,6 @@
       "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
       "summary": "Notre Dame beat Iowa 34–21 in the Cotton Bowl quarterfinal in Arlington, Texas. Iowa tied the game at 21 in the second half before Notre Dame scored the game’s final 13 points.",
       "evidence": "Notre Dame Athletics published its game recap. The Associated Press independently confirmed the score and semifinal berth. No measured viral data."
-    },
-    {
-      "id": "ghana-polystyrene-foam-ban-2026-12-31",
-      "title": "Ghana’s ban on polystyrene foam products takes effect Jan. 1",
-      "publisher": "Graphic Online",
-      "date": "2026-12-31",
-      "category": "Ghana & environment",
-      "url": "https://www.graphic.com.gh/news/general-news/epa-rules-out-grace-period-as-styrofoam-ban-takes-effect-january-1.html",
-      "summary": "Ghana’s Environmental Protection Authority says its nationwide ban covers making, importing, distributing, selling and using polystyrene foam products, including takeaway containers. Local packaging manufacturers are preparing paper-based alternatives.",
-      "evidence": "Graphic Online reported on preparations by local manufacturers. The EPA’s public notice and Ghana News Agency confirm the scope and Jan. 1 effective date. No measured viral data."
     },
     {
       "id": "pasadena-rose-parade-rescheduled-2027-01-01",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-01T22:58:00.000Z",
+  "pagesCheckedAt": "2027-01-01T23:57:57.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-01T22:58:00.000Z",
+    "checkedAt": "2027-01-01T23:57:57.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
