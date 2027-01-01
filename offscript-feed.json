@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T23:57:54.000Z",
+  "updatedAt": "2027-01-01T00:58:02.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2026-12-31T23:57:54.000Z",
+    "checkedAt": "2027-01-01T00:58:02.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2026-12-31T23:57:54.000Z",
+  "trendsCheckedAt": "2027-01-01T00:58:02.000Z",
   "trends": [
     {
       "id": "us-canada-auto-tariff-increase-2026-12-31",
@@ -252,14 +252,14 @@
       "evidence": "Reuters reported the action. The White House proclamation confirms the effective date and the program extension. No measured viral data."
     },
     {
-      "id": "accra-kumasi-expressway-contract-2026-12-31",
-      "title": "Ghana signs construction contract for the Accra–Kumasi Expressway",
-      "publisher": "Graphic Online",
+      "id": "ghana-assisted-secondary-schools-reopen-january-5-2026-12-31",
+      "title": "Ghana directs government-assisted secondary schools to reopen Jan. 5",
+      "publisher": "Ghana News Agency",
       "date": "2026-12-31",
-      "category": "Ghana & infrastructure",
-      "url": "https://www.graphic.com.gh/news/general-news/contract-for-actual-construction-of-accra-kumasi-expressway-signed-roads-minister.html",
-      "summary": "Ghana’s roads minister announced that the government had signed the construction contract for the proposed expressway between Accra and Kumasi. The planned route is about 199 kilometres. The signing follows preparatory work on the corridor.",
-      "evidence": "Graphic Online and AdomOnline reported the roads minister’s announcement. Citi Newsroom reported separate confirmation from the finance minister and the planned route length. No measured viral data."
+      "category": "Ghana & education",
+      "url": "https://gna.org.gh/2026/12/government-directs-schools-to-reopen-on-january-5/",
+      "summary": "Ghana’s Education Ministry has asked heads of government-assisted secondary schools to reopen on Jan. 5, 2027, as scheduled. The ministry also said the government would release funding through the Ghana Education Trust Fund to help schools cover operating costs.",
+      "evidence": "Ghana News Agency, Graphic Online and MyJoyOnline reported the ministry’s directive and funding commitment. No measured viral data."
     },
     {
       "id": "krofrom-community-health-clinic-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2026-12-31T23:57:54.000Z",
+  "pagesCheckedAt": "2027-01-01T00:58:02.000Z",
   "upcoming": {
-    "checkedAt": "2026-12-31T23:57:54.000Z",
+    "checkedAt": "2027-01-01T00:58:02.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
