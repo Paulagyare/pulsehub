@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T00:58:02.000Z",
+  "updatedAt": "2027-01-01T01:57:51.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-01T00:58:02.000Z",
+    "checkedAt": "2027-01-01T01:57:51.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-01T00:58:02.000Z",
+  "trendsCheckedAt": "2027-01-01T01:57:51.000Z",
   "trends": [
     {
       "id": "us-canada-auto-tariff-increase-2026-12-31",
@@ -202,14 +202,14 @@
       "evidence": "Graphic Online reported on preparations by local manufacturers. The EPA’s public notice and Ghana News Agency confirm the scope and Jan. 1 effective date. No measured viral data."
     },
     {
-      "id": "starcloud-orbital-computing-fcc-approval-2026-12-31",
-      "title": "FCC clears Starcloud to deploy up to 88,000 orbital computing satellites",
-      "publisher": "Al Jazeera",
+      "id": "january-2027-nasa-skywatching-2026-12-31",
+      "title": "NASA’s January skywatching guide starts with the Quadrantid meteors",
+      "publisher": "NASA Science",
       "date": "2026-12-31",
-      "category": "Technology & space",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space",
-      "summary": "The U.S. Federal Communications Commission authorized Starcloud to deploy and operate up to 88,000 satellites for computing in low-Earth orbit. The number is the maximum covered by the authorization. Launches and operations are separate milestones.",
-      "evidence": "Al Jazeera and Fox Business reported the FCC approval. Bloomberg Law separately reported the authorization and maximum constellation size. No measured viral data."
+      "category": "Science & space",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "summary": "NASA recommends looking for the Quadrantid meteors before dawn on Jan. 4 in the United States. The January guide also points to Venus near the crescent Moon and the year’s closest full Moon on Jan. 22.",
+      "evidence": "NASA Science and NASA’s Jet Propulsion Laboratory published the viewing guide. The American Meteor Society separately published a Quadrantid forecast. No measured viral data."
     },
     {
       "id": "ukraine-russia-new-year-truce-prisoner-swap-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-01T00:58:02.000Z",
+  "pagesCheckedAt": "2027-01-01T01:57:51.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-01T00:58:02.000Z",
+    "checkedAt": "2027-01-01T01:57:51.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
