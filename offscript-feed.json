@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T02:57:47.000Z",
+  "updatedAt": "2027-01-01T03:57:42.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-01T02:57:47.000Z",
+    "checkedAt": "2027-01-01T03:57:42.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-01T02:57:47.000Z",
+  "trendsCheckedAt": "2027-01-01T03:57:42.000Z",
   "trends": [
     {
-      "id": "us-canada-auto-tariff-increase-2026-12-31",
-      "title": "U.S. announces 35% tariff on Canadian passenger vehicles and core auto parts",
-      "publisher": "Reuters",
+      "id": "us-mortgage-rate-year-end-2026-12-31",
+      "title": "Average U.S. 30-year mortgage rate reaches 7.25%",
+      "publisher": "Associated Press",
       "date": "2026-12-31",
       "category": "Business & economy",
-      "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
-      "summary": "A Dec. 31 proclamation raises the applicable tariff on Canadian passenger vehicles and core auto parts from 25% to 35%. For qualifying imports under the U.S.–Mexico–Canada Agreement, the tariff applies only to the value of their non-U.S. content.",
-      "evidence": "Reuters and the Associated Press independently reported the increase. The White House fact sheet confirms the rate and how it applies to qualifying imports. No measured viral data."
+      "url": "https://apnews.com/article/0a23087bbe2ba052b7a3fb2ff46c5bd3",
+      "summary": "Freddie Mac’s weekly survey put the average 30-year fixed mortgage rate at 7.25% on Dec. 31, up from 7.21% a week earlier. The Associated Press reported it was the highest reading in six weeks.",
+      "evidence": "Freddie Mac’s survey archive confirms both weekly readings. The Associated Press reported the six-week comparison. No measured viral data."
     },
     {
       "id": "ghana-polystyrene-foam-ban-2026-12-31",
@@ -212,14 +212,14 @@
       "evidence": "NASA Science and NASA’s Jet Propulsion Laboratory published the viewing guide. The American Meteor Society separately published a Quadrantid forecast. No measured viral data."
     },
     {
-      "id": "ukraine-russia-new-year-truce-prisoner-swap-2026-12-31",
-      "title": "Russia and Ukraine start New Year truce and exchange prisoners",
-      "publisher": "Reuters",
-      "date": "2026-12-31",
+      "id": "taiwan-china-new-year-addresses-2027-01-01",
+      "title": "Taiwan’s Lai calls for peace in New Year’s address",
+      "publisher": "Associated Press",
+      "date": "2027-01-01",
       "category": "World news",
-      "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/",
-      "summary": "A 48-hour New Year ceasefire began on Dec. 31. Reuters reported that Russia and Ukraine each returned 350 prisoners of war that day, completing the planned two-day exchange.",
-      "evidence": "Reuters reported the completed exchange. The Associated Press separately reported the start of the truce and plans for additional prisoner transfers. No measured viral data."
+      "url": "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67",
+      "summary": "Taiwanese President Lai Ching-te called for peace and for preserving the status quo across the Taiwan Strait on Jan. 1. Chinese President Xi Jinping had called for reunification in his New Year’s Eve address.",
+      "evidence": "The Associated Press reported both addresses. Focus Taiwan separately covered Lai’s speech, and Reuters reported Xi’s remarks. No measured viral data."
     },
     {
       "id": "auckland-welcomes-2027-sky-tower-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-01T02:57:47.000Z",
+  "pagesCheckedAt": "2027-01-01T03:57:42.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-01T02:57:47.000Z",
+    "checkedAt": "2027-01-01T03:57:42.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
