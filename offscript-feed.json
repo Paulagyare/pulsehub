@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T11:57:51.000Z",
+  "updatedAt": "2027-01-01T12:57:34.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-01T11:57:51.000Z",
+    "checkedAt": "2027-01-01T12:57:34.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,17 +179,17 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-01T11:57:51.000Z",
+  "trendsCheckedAt": "2027-01-01T12:57:34.000Z",
   "trends": [
     {
-      "id": "us-december-jobs-report-january-8-2026-12-31",
-      "title": "December U.S. jobs report is due Jan. 8",
+      "id": "us-refined-copper-tariff-2027-01-01",
+      "title": "U.S. tariff on refined copper imports takes effect",
       "publisher": "Reuters",
       "date": "2026-12-31",
       "category": "Business & economy",
-      "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
-      "summary": "The first U.S. monthly jobs report of 2027 will cover December hiring and unemployment. Reuters reported that investors are watching the release for evidence of whether the labor market is weakening ahead of the Federal Reserve’s next policy decision.",
-      "evidence": "Reuters reported the market outlook. The U.S. Bureau of Labor Statistics confirms the Jan. 8 release date. No measured viral data."
+      "url": "https://www.reuters.com/world/us/what-do-trumps-new-copper-tariffs-cover-who-supplies-us-2026-12-31/",
+      "summary": "The U.S. began applying a 15% tariff to covered refined copper imports on Jan. 1. The proclamation sets a 30% rate for those products starting Jan. 1, 2028, and provides exceptions and refund rules for some imports.",
+      "evidence": "Reuters reported the tariff’s scope and timeline. The White House proclamation confirms the rates, effective dates and exceptions. No measured viral data."
     },
     {
       "id": "ghana-polystyrene-foam-ban-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-01T11:57:51.000Z",
+  "pagesCheckedAt": "2027-01-01T12:57:34.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-01T11:57:51.000Z",
+    "checkedAt": "2027-01-01T12:57:34.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
