@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:57:34.000Z",
+  "updatedAt": "2027-01-01T20:57:37.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-01T19:57:34.000Z",
+    "checkedAt": "2027-01-01T20:57:37.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-01T19:57:34.000Z",
+  "trendsCheckedAt": "2027-01-01T20:57:37.000Z",
   "trends": [
     {
       "id": "storm-eric-france-2027-01-01",
@@ -200,6 +200,16 @@
       "url": "https://3news.com/news/gra-leverage-technology-strengthen-revenue-mobilisation",
       "summary": "Ghana’s revenue authority plans to use electronic devices to record VAT as sales happen in 2027. It also plans to expand its digital tax system to make filing and payment easier.",
       "evidence": "3News reported the authority’s year-end announcement. The commissioner-general described the same plans in an article published by Graphic Online. No measured viral data."
+    },
+    {
+      "id": "ghana-new-year-watchnight-celebrations-2027-01-01",
+      "title": "Ghana rings in 2027 with watchnight services and fireworks",
+      "publisher": "MyJoyOnline",
+      "date": "2027-01-01",
+      "category": "Ghana & culture",
+      "url": "https://www.myjoyonline.com/ghana-welcomes-2027-with-fireworks-prayers-and-merry-making/",
+      "summary": "Churches and public spaces across Ghana hosted watchnight gatherings as the year turned. In Accra, one of the major gatherings brought worshippers and gospel performers together at the Accra Sports Stadium and Independence Square.",
+      "evidence": "MyJoyOnline reported on the gatherings in Accra. Ghana News Agency and Citi Newsroom independently reported watchnight services and celebrations across the country. No measured viral data."
     },
     {
       "id": "ghana-polystyrene-foam-ban-2026-12-31",
@@ -240,16 +250,6 @@
       "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/",
       "summary": "A bill tightening U.S. export controls on advanced chips and chipmaking equipment is expected to become law without President Trump’s signature. The measure would further limit Chinese access to some technology used to make or run advanced AI chips.",
       "evidence": "Reuters reported the bill’s status and scope. The Associated Press independently reported the proposed restrictions and the president’s stated intention to let the measure proceed. No measured viral data."
-    },
-    {
-      "id": "ghana-assisted-secondary-schools-reopen-january-5-2026-12-31",
-      "title": "Ghana confirms Jan. 5 reopening for assisted secondary schools",
-      "publisher": "Ghana News Agency",
-      "date": "2026-12-31",
-      "category": "Ghana & education",
-      "url": "https://gna.org.gh/2026/12/government-directs-schools-to-reopen-on-january-5/",
-      "summary": "Ghana’s education ministry and education service told assisted secondary schools to reopen on the approved Jan. 5 date. The ministry said it would release funds through the Ghana Education Trust Fund to help schools cover food and other operating costs.",
-      "evidence": "Ghana News Agency reported the ministry’s statement. Graphic Online and MyJoyOnline separately confirmed the reopening date and the funding commitment. No measured viral data."
     },
     {
       "id": "kenya-sha-hospital-contracts-2026-12-30",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-01T19:57:34.000Z",
+  "pagesCheckedAt": "2027-01-01T20:57:37.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-01T19:57:34.000Z",
+    "checkedAt": "2027-01-01T20:57:37.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
