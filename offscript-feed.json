@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:57:34.000Z",
+  "updatedAt": "2027-01-01T13:57:59.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-01T12:57:34.000Z",
+    "checkedAt": "2027-01-01T13:57:59.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-01T12:57:34.000Z",
+  "trendsCheckedAt": "2027-01-01T13:57:59.000Z",
   "trends": [
     {
       "id": "us-refined-copper-tariff-2027-01-01",
@@ -210,6 +210,16 @@
       "url": "https://gna.org.gh/2026/12/government-directs-schools-to-reopen-on-january-5/",
       "summary": "Ghana’s education ministry and education service told assisted secondary schools to reopen on the approved Jan. 5 date. The ministry said it would release funds through the Ghana Education Trust Fund to help schools cover food and other operating costs.",
       "evidence": "Ghana News Agency reported the ministry’s statement. Graphic Online and MyJoyOnline separately confirmed the reopening date and the funding commitment. No measured viral data."
+    },
+    {
+      "id": "kenya-sha-hospital-contracts-2026-12-30",
+      "title": "Kenya’s public health insurer starts a new hospital contract cycle",
+      "publisher": "The Star",
+      "date": "2026-12-30",
+      "category": "Africa & public health",
+      "url": "https://www.the-star.co.ke/news/2026-12-30-sha-directs-hospitals-to-complete-contract-signing-ahead-of-dec-31-deadline",
+      "summary": "Kenya’s Social Health Authority set a Dec. 31 deadline for providers to sign new contracts. From Jan. 1, facilities without renewed agreements cannot admit new patients funded by the authority under the new contracts. The authority said the change leaves emergency-care protections in place.",
+      "evidence": "The Star reported the contract deadline. Daily Nation and Citizen Digital separately reported the admission change, and Citizen Digital reported the authority’s emergency-care clarification. No measured viral data."
     },
     {
       "id": "us-chipmaking-equipment-export-curbs-2026-12-31",
@@ -260,16 +270,6 @@
       "url": "https://www.fox5atlanta.com/news/peach-bowl-puts-georgia-byu-playoff-path",
       "summary": "Top-seeded Georgia meets No. 8 BYU at 4 p.m. Eastern on New Year’s Day in Atlanta. Georgia had a first-round bye, while BYU advanced with a 31–21 win over defending champion Indiana.",
       "evidence": "FOX 5 Atlanta reported the matchup. The College Football Playoff game center confirms kickoff and BYU Athletics confirms the first-round score. No measured viral data."
-    },
-    {
-      "id": "us-agoa-rwanda-south-africa-2026-12-31",
-      "title": "U.S. ends Rwanda and South Africa’s AGOA trade benefits from Jan. 1",
-      "publisher": "Reuters",
-      "date": "2026-12-31",
-      "category": "Africa & trade",
-      "url": "https://www.reuters.com/world/africa/trump-ends-rwanda-south-africas-beneficiary-trade-status-january-1-2026-12-31/",
-      "summary": "A U.S. presidential proclamation removes Rwanda and South Africa from the African Growth and Opportunity Act’s list of eligible countries effective Jan. 1, 2027. The program continues to offer duty-free treatment for qualifying goods from eligible countries through the end of 2028.",
-      "evidence": "Reuters reported the action. The White House proclamation confirms the effective date and the program extension. No measured viral data."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-01T12:57:34.000Z",
+  "pagesCheckedAt": "2027-01-01T13:57:59.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-01T12:57:34.000Z",
+    "checkedAt": "2027-01-01T13:57:59.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
