@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:57:37.000Z",
+  "updatedAt": "2027-01-01T22:58:00.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-01T21:57:37.000Z",
+    "checkedAt": "2027-01-01T22:58:00.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-01T21:57:37.000Z",
+  "trendsCheckedAt": "2027-01-01T22:58:00.000Z",
   "trends": [
     {
       "id": "storm-eric-france-2027-01-01",
@@ -202,6 +202,16 @@
       "evidence": "3News reported the authority’s year-end announcement. The commissioner-general described the same plans in an article published by Graphic Online. No measured viral data."
     },
     {
+      "id": "state-owned-investors-us-asia-shift-2027-01-01",
+      "title": "State-owned investors put less money into the U.S. in 2026",
+      "publisher": "Reuters",
+      "date": "2027-01-01",
+      "category": "Global economy",
+      "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
+      "summary": "A Global SWF report found that state-owned investors reduced new investment in the United States in 2026, while China and other Asia-Pacific markets attracted more capital. The United States remained the largest destination in the report.",
+      "evidence": "Reuters and The National separately reported figures from the same Global SWF annual report. No measured viral data."
+    },
+    {
       "id": "notre-dame-iowa-cotton-bowl-result-2027-01-01",
       "title": "Notre Dame beats Iowa 34–21 to reach the playoff semifinals",
       "publisher": "Notre Dame Athletics",
@@ -210,16 +220,6 @@
       "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
       "summary": "Notre Dame beat Iowa 34–21 in the Cotton Bowl quarterfinal in Arlington, Texas. Iowa tied the game at 21 in the second half before Notre Dame scored the game’s final 13 points.",
       "evidence": "Notre Dame Athletics published its game recap. The Associated Press independently confirmed the score and semifinal berth. No measured viral data."
-    },
-    {
-      "id": "ghana-new-year-watchnight-celebrations-2027-01-01",
-      "title": "Ghana rings in 2027 with watchnight services and fireworks",
-      "publisher": "MyJoyOnline",
-      "date": "2027-01-01",
-      "category": "Ghana & culture",
-      "url": "https://www.myjoyonline.com/ghana-welcomes-2027-with-fireworks-prayers-and-merry-making/",
-      "summary": "Churches and public spaces across Ghana hosted watchnight gatherings as the year turned. In Accra, one of the major gatherings brought worshippers and gospel performers together at the Accra Sports Stadium and Independence Square.",
-      "evidence": "MyJoyOnline reported on the gatherings in Accra. Ghana News Agency and Citi Newsroom independently reported watchnight services and celebrations across the country. No measured viral data."
     },
     {
       "id": "ghana-polystyrene-foam-ban-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-01T21:57:37.000Z",
+  "pagesCheckedAt": "2027-01-01T22:58:00.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-01T21:57:37.000Z",
+    "checkedAt": "2027-01-01T22:58:00.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
