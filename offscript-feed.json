@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T16:57:35.000Z",
+  "updatedAt": "2027-01-01T17:57:36.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-01T16:57:35.000Z",
+    "checkedAt": "2027-01-01T17:57:36.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-01T16:57:35.000Z",
+  "trendsCheckedAt": "2027-01-01T17:57:36.000Z",
   "trends": [
     {
       "id": "us-refined-copper-tariff-2027-01-01",
@@ -200,6 +200,16 @@
       "url": "https://www.graphic.com.gh/news/general-news/epa-rules-out-grace-period-as-styrofoam-ban-takes-effect-january-1.html",
       "summary": "Ghana’s Environmental Protection Authority says its nationwide ban covers making, importing, distributing, selling and using polystyrene foam products, including takeaway containers. Local packaging manufacturers are preparing paper-based alternatives.",
       "evidence": "Graphic Online reported on preparations by local manufacturers. The EPA’s public notice and Ghana News Agency confirm the scope and Jan. 1 effective date. No measured viral data."
+    },
+    {
+      "id": "pasadena-rose-parade-rescheduled-2027-01-01",
+      "title": "Rose Parade moves to Saturday, and a Georgia school band prepares to march",
+      "publisher": "FOX 5 Atlanta",
+      "date": "2027-01-01",
+      "category": "Culture & community",
+      "url": "https://www.fox5atlanta.com/news/jonesboro-band-prepares-rescheduled-rose-parade",
+      "summary": "A storm forecast pushed Pasadena’s Rose Parade to Saturday, Jan. 2. Jonesboro High School’s marching band is scheduled to perform at the rescheduled event, which starts at 8 a.m. Pacific time.",
+      "evidence": "FOX 5 Atlanta reported the band’s plans. The City of Pasadena and the Tournament of Roses confirmed the new start time, and Reuters separately reported the weather postponement. No measured viral data."
     },
     {
       "id": "quadrantid-meteor-shower-peak-2027-01-01",
@@ -252,16 +262,6 @@
       "evidence": "The Star reported the contract deadline. Daily Nation and Citizen Digital separately reported the admission change, and Citizen Digital reported the authority’s emergency-care clarification. No measured viral data."
     },
     {
-      "id": "us-public-domain-day-classic-horror-2027-01-01",
-      "title": "Classic horror films enter the U.S. public domain",
-      "publisher": "Smithsonian Magazine",
-      "date": "2026-12-29",
-      "category": "Culture & film",
-      "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
-      "summary": "The original 1931 films Dracula and Frankenstein enter the U.S. public domain on Jan. 1, alongside other works first published that year and sound recordings from 1926.",
-      "evidence": "Smithsonian Magazine reported the change. Duke University’s Center for the Study of the Public Domain and the Internet Archive independently document the original films and the Jan. 1 date. No measured viral data."
-    },
-    {
       "id": "georgia-byu-peach-bowl-preview-2026-12-31",
       "title": "Georgia and BYU meet in the Peach Bowl playoff quarterfinal on Jan. 1",
       "publisher": "FOX 5 Atlanta",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-01T16:57:35.000Z",
+  "pagesCheckedAt": "2027-01-01T17:57:36.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-01T16:57:35.000Z",
+    "checkedAt": "2027-01-01T17:57:36.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
