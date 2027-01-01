@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:57:59.000Z",
+  "updatedAt": "2027-01-01T14:57:47.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-01T13:57:59.000Z",
+    "checkedAt": "2027-01-01T14:57:47.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-01T13:57:59.000Z",
+  "trendsCheckedAt": "2027-01-01T14:57:47.000Z",
   "trends": [
     {
       "id": "us-refined-copper-tariff-2027-01-01",
@@ -202,6 +202,16 @@
       "evidence": "Graphic Online reported on preparations by local manufacturers. The EPA’s public notice and Ghana News Agency confirm the scope and Jan. 1 effective date. No measured viral data."
     },
     {
+      "id": "faa-air-space-intelligence-agreement-2026-12-31",
+      "title": "FAA agreement gives U.S. option to invest in air traffic software company",
+      "publisher": "Reuters",
+      "date": "2026-12-31",
+      "category": "Technology & AI",
+      "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/",
+      "summary": "The FAA signed a deal that gives the U.S. an option to acquire a stake in Air Space Intelligence. FAA specialists use the company’s software to recommend flight plans, while air traffic controllers retain responsibility for aircraft separation.",
+      "evidence": "Reuters reported the option to invest. The FAA announcement confirms the agreement, the software’s advisory role and controllers’ safety responsibilities. No measured viral data."
+    },
+    {
       "id": "ghana-assisted-secondary-schools-reopen-january-5-2026-12-31",
       "title": "Ghana confirms Jan. 5 reopening for assisted secondary schools",
       "publisher": "Ghana News Agency",
@@ -220,16 +230,6 @@
       "url": "https://www.the-star.co.ke/news/2026-12-30-sha-directs-hospitals-to-complete-contract-signing-ahead-of-dec-31-deadline",
       "summary": "Kenya’s Social Health Authority set a Dec. 31 deadline for providers to sign new contracts. From Jan. 1, facilities without renewed agreements cannot admit new patients funded by the authority under the new contracts. The authority said the change leaves emergency-care protections in place.",
       "evidence": "The Star reported the contract deadline. Daily Nation and Citizen Digital separately reported the admission change, and Citizen Digital reported the authority’s emergency-care clarification. No measured viral data."
-    },
-    {
-      "id": "us-chipmaking-equipment-export-curbs-2026-12-31",
-      "title": "U.S. chipmaking equipment curbs put China’s reliance on foreign suppliers in focus",
-      "publisher": "Reuters",
-      "date": "2026-12-31",
-      "category": "Technology & AI",
-      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
-      "summary": "Corporate records reviewed by Reuters show that Chinese chipmakers still rely on foreign equipment and technical support. The pending U.S. restrictions would cover some new equipment shipments and the servicing of some machines already in China.",
-      "evidence": "Reuters reviewed company records. The Associated Press separately reported on the coming export restrictions and their implications for semiconductor supply chains. No measured viral data."
     },
     {
       "id": "us-public-domain-day-classic-horror-2027-01-01",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-01T13:57:59.000Z",
+  "pagesCheckedAt": "2027-01-01T14:57:47.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-01T13:57:59.000Z",
+    "checkedAt": "2027-01-01T14:57:47.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
