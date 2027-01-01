@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T08:58:27.000Z",
+  "updatedAt": "2027-01-01T09:57:58.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-01T08:58:27.000Z",
+    "checkedAt": "2027-01-01T09:57:58.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-01T08:58:27.000Z",
+  "trendsCheckedAt": "2027-01-01T09:57:58.000Z",
   "trends": [
     {
       "id": "china-response-us-auto-restrictions-2027-01-01",
@@ -202,14 +202,24 @@
       "evidence": "Graphic Online reported on preparations by local manufacturers. The EPA’s public notice and Ghana News Agency confirm the scope and Jan. 1 effective date. No measured viral data."
     },
     {
-      "id": "new-year-holiday-market-closures-2027-01-01",
-      "title": "Stock exchanges pause for New Year’s Day",
-      "publisher": "Associated Press",
-      "date": "2027-01-01",
-      "category": "Business & economy",
-      "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
-      "summary": "Stock exchanges in several major Asian and European markets closed for the New Year’s Day holiday. Trading in Tokyo and several European markets is scheduled to resume Monday, Jan. 4.",
-      "evidence": "The Associated Press reported the holiday closures and reopening. Newsquawk’s market calendar independently confirms the dates for Japan. No measured viral data."
+      "id": "us-chipmaking-equipment-export-curbs-2026-12-31",
+      "title": "U.S. chipmaking equipment curbs put China’s reliance on foreign suppliers in focus",
+      "publisher": "Reuters",
+      "date": "2026-12-31",
+      "category": "Technology & AI",
+      "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/",
+      "summary": "Corporate records reviewed by Reuters show that Chinese chipmakers still rely on foreign equipment and technical support. The pending U.S. restrictions would cover some new equipment shipments and the servicing of some machines already in China.",
+      "evidence": "Reuters reviewed company records. The Associated Press separately reported on the coming export restrictions and their implications for semiconductor supply chains. No measured viral data."
+    },
+    {
+      "id": "us-public-domain-day-classic-horror-2027-01-01",
+      "title": "Classic horror films enter the U.S. public domain",
+      "publisher": "Smithsonian Magazine",
+      "date": "2026-12-29",
+      "category": "Culture & film",
+      "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
+      "summary": "The original 1931 films Dracula and Frankenstein enter the U.S. public domain on Jan. 1, alongside other works first published that year and sound recordings from 1926.",
+      "evidence": "Smithsonian Magazine reported the change. Duke University’s Center for the Study of the Public Domain and the Internet Archive independently document the original films and the Jan. 1 date. No measured viral data."
     },
     {
       "id": "nasa-authorization-act-signed-2026-12-31",
@@ -230,16 +240,6 @@
       "url": "https://apnews.com/article/fa20009cd3acf4046fdb10996effae67",
       "summary": "Taiwanese President Lai Ching-te called for peace and for preserving the status quo across the Taiwan Strait on Jan. 1. Chinese President Xi Jinping had called for reunification in his New Year’s Eve address.",
       "evidence": "The Associated Press reported both addresses. Focus Taiwan separately covered Lai’s speech, and Reuters reported Xi’s remarks. No measured viral data."
-    },
-    {
-      "id": "auckland-welcomes-2027-sky-tower-2026-12-31",
-      "title": "Nairobi fireworks and the Times Square ball drop mark the start of 2027",
-      "publisher": "Associated Press",
-      "date": "2026-12-31",
-      "category": "Culture & community",
-      "url": "https://apnews.com/article/new-years-eve-fireworks-sydney-australia-8c0870b9549ec039b8c807495641ce02",
-      "summary": "Fireworks lit up Nairobi as Kenya welcomed 2027. Hours later, crowds in New York’s Times Square cheered as the ball dropped at midnight.",
-      "evidence": "The Associated Press reported both celebrations. The Star in Kenya separately covered the Nairobi fireworks, and the Times Square Alliance documented the New York event. No measured viral data."
     },
     {
       "id": "georgia-byu-peach-bowl-preview-2026-12-31",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-01T08:58:27.000Z",
+  "pagesCheckedAt": "2027-01-01T09:57:58.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-01T08:58:27.000Z",
+    "checkedAt": "2027-01-01T09:57:58.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
