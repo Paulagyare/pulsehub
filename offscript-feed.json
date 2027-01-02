@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:57:39.000Z",
+  "updatedAt": "2027-01-02T12:57:41.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-02T11:57:39.000Z",
+    "checkedAt": "2027-01-02T12:57:41.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-02T11:57:39.000Z",
+  "trendsCheckedAt": "2027-01-02T12:57:41.000Z",
   "trends": [
     {
       "id": "us-israel-renew-iran-strikes-2027-01-02",
@@ -242,14 +242,14 @@
       "evidence": "3News, Graphic Online and MyJoyOnline reported the warning from the service’s Dec. 31 statement. No measured viral data."
     },
     {
-      "id": "mtn-ghana-5g-network-trials-2027-01-01",
-      "title": "MTN Ghana begins nationwide 5G network trials",
+      "id": "ghana-national-service-allowance-2027-01-01",
+      "title": "Ghana’s National Service allowance rises to GH₵1,200 a month",
       "publisher": "Ghana News Agency",
       "date": "2027-01-01",
-      "category": "Technology & AI",
-      "url": "https://gna.org.gh/2027/01/mtn-ghana-begins-nationwide-5g-network-trials/",
-      "summary": "MTN Ghana has begun regulator-authorized 5G testing. Customers with compatible phones may see a 5G signal and can use their existing data bundles during the trial. Commercial service has yet to launch.",
-      "evidence": "Ghana News Agency reported the carrier’s announcement. Graphic Online and AdomOnline also reported the trials. No measured viral data."
+      "category": "Ghana & economy",
+      "url": "https://gna.org.gh/2027/01/nsa-lauds-president-mahama-for-increasing-allowance-to-gh%C2%A21200/",
+      "summary": "Ghana’s National Service Authority says the new GH₵1,200 monthly stipend takes effect in January 2027. The increase applies to National Service personnel serving placements in public and private institutions.",
+      "evidence": "Ghana News Agency and Citi Newsroom reported the authority’s announcement. Ghana’s Information Services Department confirms the new amount. No measured viral data."
     },
     {
       "id": "quadrantid-meteor-shower-peak-2027-01-01",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-02T11:57:39.000Z",
+  "pagesCheckedAt": "2027-01-02T12:57:41.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-02T11:57:39.000Z",
+    "checkedAt": "2027-01-02T12:57:41.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
