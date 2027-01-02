@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T00:57:43.000Z",
+  "updatedAt": "2027-01-02T01:57:45.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-02T00:57:43.000Z",
+    "checkedAt": "2027-01-02T01:57:45.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,8 +179,28 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-02T00:57:43.000Z",
+  "trendsCheckedAt": "2027-01-02T01:57:45.000Z",
   "trends": [
+    {
+      "id": "us-israel-renew-iran-strikes-2027-01-02",
+      "title": "U.S. and Israel announce renewed strikes on Iran",
+      "publisher": "Reuters",
+      "date": "2027-01-02",
+      "category": "World news",
+      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+      "summary": "The United States and Israel announced a new round of strikes on Iran after months of stalled talks. Iranian state media reported explosions, and Israel reported incoming missiles from Iran.",
+      "evidence": "Reuters and the Associated Press separately reported the announcements and initial responses. No measured viral data."
+    },
+    {
+      "id": "pasadena-rose-parade-rescheduled-2027-01-01",
+      "title": "Rose Parade and Rose Bowl football game move to Saturday",
+      "publisher": "Associated Press",
+      "date": "2027-01-01",
+      "category": "Sports & culture",
+      "url": "https://apnews.com/article/6e392f4bf79f7eae06686fb62b675eb9",
+      "summary": "A Southern California storm pushed both Pasadena events to Jan. 2. The Rose Parade is scheduled for 8 a.m. Pacific time, and the Texas–Wake Forest playoff quarterfinal is scheduled for 1 p.m. Pacific time.",
+      "evidence": "The Associated Press reported the football postponement. The Tournament of Roses confirmed the kickoff, and the City of Pasadena confirmed the parade time. No measured viral data."
+    },
     {
       "id": "storm-eric-france-2027-01-01",
       "title": "Storm Éric disrupts power and New Year travel in France",
@@ -220,26 +240,6 @@
       "url": "https://www.myjoyonline.com/ecowas-biometric-id-card-to-become-valid-travel-document-across-west-africa-from-january-2027/",
       "summary": "From Jan. 1, the ECOWAS directive calls on member states to accept valid ECOWAS national biometric ID cards at official air, land and sea border crossings. Ghana is among the countries that have introduced the card. Implementation at individual crossings has not been independently verified.",
       "evidence": "MyJoyOnline reported the directive and Ghana’s rollout. The ECOWAS summit communiqué and Ghana’s Information Services Department confirm the effective date and scope. No measured viral data."
-    },
-    {
-      "id": "state-owned-investors-us-asia-shift-2027-01-01",
-      "title": "State-owned investors put less money into the U.S. in 2026",
-      "publisher": "Reuters",
-      "date": "2027-01-01",
-      "category": "Global economy",
-      "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
-      "summary": "A Global SWF report found that state-owned investors reduced new investment in the United States in 2026, while China and other Asia-Pacific markets attracted more capital. The United States remained the largest destination in the report.",
-      "evidence": "Reuters and The National separately reported figures from the same Global SWF annual report. No measured viral data."
-    },
-    {
-      "id": "pasadena-rose-parade-rescheduled-2027-01-01",
-      "title": "Rose Parade moves to Saturday, and a Georgia school band prepares to march",
-      "publisher": "FOX 5 Atlanta",
-      "date": "2027-01-01",
-      "category": "Culture & community",
-      "url": "https://www.fox5atlanta.com/news/jonesboro-band-prepares-rescheduled-rose-parade",
-      "summary": "A storm forecast pushed Pasadena’s Rose Parade to Saturday, Jan. 2. Jonesboro High School’s marching band is scheduled to perform at the rescheduled event, which starts at 8 a.m. Pacific time.",
-      "evidence": "FOX 5 Atlanta reported the band’s plans. The City of Pasadena and the Tournament of Roses confirmed the new start time, and Reuters separately reported the weather postponement. No measured viral data."
     },
     {
       "id": "quadrantid-meteor-shower-peak-2027-01-01",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-02T00:57:43.000Z",
+  "pagesCheckedAt": "2027-01-02T01:57:45.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-02T00:57:43.000Z",
+    "checkedAt": "2027-01-02T01:57:45.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
