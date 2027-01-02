@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T04:57:41.000Z",
+  "updatedAt": "2027-01-02T05:57:29.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-02T04:57:41.000Z",
+    "checkedAt": "2027-01-02T05:57:29.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-02T04:57:41.000Z",
+  "trendsCheckedAt": "2027-01-02T05:57:29.000Z",
   "trends": [
     {
       "id": "us-israel-renew-iran-strikes-2027-01-02",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-02T04:57:41.000Z",
+  "pagesCheckedAt": "2027-01-02T05:57:29.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-02T04:57:41.000Z",
+    "checkedAt": "2027-01-02T05:57:29.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
