@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T10:57:31.000Z",
+  "updatedAt": "2027-01-02T11:57:39.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-02T10:57:31.000Z",
+    "checkedAt": "2027-01-02T11:57:39.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-02T10:57:31.000Z",
+  "trendsCheckedAt": "2027-01-02T11:57:39.000Z",
   "trends": [
     {
       "id": "us-israel-renew-iran-strikes-2027-01-02",
@@ -263,13 +263,13 @@
     },
     {
       "id": "kenya-sha-hospital-contracts-2026-12-30",
-      "title": "Kenya’s public health insurer starts a new hospital contract cycle",
+      "title": "Kenya’s governors warn of hospital access gaps under new health contracts",
       "publisher": "The Star",
-      "date": "2026-12-30",
+      "date": "2027-01-02",
       "category": "Africa & public health",
-      "url": "https://www.the-star.co.ke/news/2026-12-30-sha-directs-hospitals-to-complete-contract-signing-ahead-of-dec-31-deadline",
-      "summary": "Kenya’s Social Health Authority set a Dec. 31 deadline for providers to sign new contracts. From Jan. 1, facilities without renewed agreements cannot admit new patients funded by the authority under the new contracts. The authority said the change leaves emergency-care protections in place.",
-      "evidence": "The Star reported the contract deadline. Daily Nation and Citizen Digital separately reported the admission change, and Citizen Digital reported the authority’s emergency-care clarification. No measured viral data."
+      "url": "https://www.the-star.co.ke/news/2027-01-02-governors-warn-of-disruption-as-most-hospitals-miss-sha-contracts",
+      "summary": "Kenya’s governors say many county health facilities have yet to sign new Social Health Authority contracts and warn that some patients could lose access to covered care at their local facilities. The authority says emergency care remains available and advises patients to confirm that their facility holds an active contract for planned care.",
+      "evidence": "The Star and Daily Nation reported the governors’ warning. KBC and Citizen Digital reported the government’s guidance on covered services. No measured viral data."
     }
   ],
   "pages": [
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-02T10:57:31.000Z",
+  "pagesCheckedAt": "2027-01-02T11:57:39.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-02T10:57:31.000Z",
+    "checkedAt": "2027-01-02T11:57:39.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
