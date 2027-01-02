@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T05:57:29.000Z",
+  "updatedAt": "2027-01-02T06:57:46.000Z",
   "source": "Connector-verified public status snapshot",
   "posts": [
     {
@@ -31,7 +31,7 @@
     "status": "Partial platform data",
     "views": null,
     "comments": null,
-    "checkedAt": "2027-01-02T05:57:29.000Z",
+    "checkedAt": "2027-01-02T06:57:46.000Z",
     "postMetrics": {
       "YouTube Shorts": {
         "url": "https://www.youtube.com/shorts/yGNQbL_OrlE",
@@ -179,7 +179,7 @@
       "summary": "Recent chart report. Confirm against Billboard before scripting; do not use the copyrighted song or music video without permission."
     }
   ],
-  "trendsCheckedAt": "2027-01-02T05:57:29.000Z",
+  "trendsCheckedAt": "2027-01-02T06:57:46.000Z",
   "trends": [
     {
       "id": "us-israel-renew-iran-strikes-2027-01-02",
@@ -232,14 +232,14 @@
       "evidence": "The Associated Press reported the announcement. The Recording Academy and ABC confirmed the ceremony and album dates. No measured viral data."
     },
     {
-      "id": "us-december-jobs-report-january-8-2026-12-31",
-      "title": "U.S. December jobs report is due Jan. 8",
-      "publisher": "Reuters",
-      "date": "2026-12-31",
-      "category": "Business & economy",
-      "url": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-for-us-stocks-2026-12-31/",
-      "summary": "The first U.S. jobs report of 2027 will show how hiring and unemployment changed in December. Investors are watching the release for clues about the Federal Reserve’s next rate decision.",
-      "evidence": "Reuters reported investor expectations. The Bureau of Labor Statistics confirms the Jan. 8 release date. No measured viral data."
+      "id": "nasa-earth-observatory-2027-from-orbit-2027-01-01",
+      "title": "NASA spells out 2027 with Earth images taken from orbit",
+      "publisher": "NASA Earth Observatory",
+      "date": "2027-01-01",
+      "category": "Science & human interest",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "summary": "NASA assembled images taken by satellites and astronauts over nearly two decades into a New Year mosaic. The shapes form 2027, and the story uses them to show what long-running observations can reveal about Earth.",
+      "evidence": "NASA published the mosaic and documented how the images were arranged. Public reporting also covered its countdown series. No measured viral data."
     },
     {
       "id": "mtn-ghana-5g-network-trials-2027-01-01",
@@ -310,9 +310,9 @@
       "followersCheckedAt": "2026-12-31T21:57:47.000Z"
     }
   ],
-  "pagesCheckedAt": "2027-01-02T05:57:29.000Z",
+  "pagesCheckedAt": "2027-01-02T06:57:46.000Z",
   "upcoming": {
-    "checkedAt": "2027-01-02T05:57:29.000Z",
+    "checkedAt": "2027-01-02T06:57:46.000Z",
     "scheduledCount": 0,
     "nextAt": null
   },
